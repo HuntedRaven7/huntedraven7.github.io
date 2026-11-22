@@ -1,0 +1,38 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Quinn',
+  description = 'notes, homelab, and side projects',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1c1a18" />
+    <meta name="description" content={description} />
+    <link rel="icon" href="data:," />
+    <title>{title}</title>
+  </head>
+  <body id="top">
+    <header class="site-header wrap">
+      <nav class="site-nav" aria-label="Main">
+        <a href="/" aria-current="page">home</a>
+        <a href="https://quinn.tarxz.zip/blog/">blog</a>
+        <a href="https://github.com/huntedraven7">github</a>
+      </nav>
+    </header>
+
+    <main class="wrap">
+      <slot />
+    </main>
+  </body>
+</html>

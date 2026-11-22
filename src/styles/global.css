@@ -1,0 +1,92 @@
+:root {
+  color-scheme: dark;
+  --bg: #1c1a18;
+  --bg-soft: #272421;
+  --text: #e6e0d6;
+  --muted: #a0988d;
+  --line: #464039;
+  --accent: #d9b48f;
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --width: 46rem;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-underline-offset: .2em; text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+::selection { color: #f5efe6; background: #57483a; }
+
+.wrap { width: min(100% - 2.5rem, var(--width)); margin-inline: auto; }
+.ascii {
+  font-family: var(--mono);
+  color: var(--muted);
+  letter-spacing: .06em;
+  font-size: .8125rem;
+  line-height: 1.5;
+}
+
+/* header */
+.site-header { padding-top: 2rem; padding-bottom: 1.25rem; }
+.site-nav {
+  font-family: var(--mono);
+  letter-spacing: .04em;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  font-size: .8125rem;
+  display: flex;
+}
+.site-nav a { color: var(--muted); }
+.site-nav a:hover,
+.site-nav a[aria-current="page"] { color: var(--text); text-decoration: none; }
+.site-nav a[aria-current="page"]::before { content: "["; color: var(--line); }
+.site-nav a[aria-current="page"]::after { content: "]"; color: var(--line); }
+
+/* hero */
+.hero {
+  padding: 5rem 0 3rem;
+  min-height: 56vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.hero .kicker {
+  color: var(--muted);
+  font-family: var(--mono);
+  letter-spacing: .08em;
+  font-size: .85rem;
+  margin: 0 0 .5rem;
+}
+.hero h1 {
+  letter-spacing: -.045em;
+  margin: .4rem 0 1rem;
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  line-height: 1.08;
+}
+.hero .tagline {
+  color: #c8c0b5;
+  margin: 0 0 .5rem;
+  font-size: 1.25rem;
+  max-width: 34rem;
+}
+.hero .tagline:last-of-type { margin-bottom: 1.75rem; }
+.hero-links {
+  font-family: var(--mono);
+  font-size: .85rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+.hero-links a::before { content: "-> "; color: var(--muted); }

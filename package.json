@@ -1,14 +1,15 @@
 {
-  "name": "huntedraven7",
-  "private": true,
-  "version": "0.1.0",
+  "name": "quinn-site",
   "type": "module",
+  "version": "0.0.1",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
   },
-  "devDependencies": {
-    "vite": "^7.0.0"
+  "dependencies": {
+    "astro": "^7.4.13"
   }
 }

@@ -1,11 +1,15 @@
-node_modules
-/build
-/dist
-.svelte-kit
-package
+# build output
+dist/
+# dependencies
+node_modules/
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+# environment variables
 .env
-.env.*
-!.env.example
-vite.config.js.timestamp-*
-vite.config.ts.timestamp-*
+.env.production
+# astro
+.astro/
 .DS_Store
