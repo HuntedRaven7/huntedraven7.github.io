@@ -1,0 +1,489 @@
+Package: bootc-dbgsym
+Architecture: amd64
+Version: 1.17.6-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: bootc
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 95052
+Depends: bootc (= 1.17.6-1)
+Filename: pool/testing/bootc-dbgsym_1.17.6-1_amd64.deb
+Size: 85580680
+MD5sum: 8af615f0d59738e83b31d1b29132661e
+SHA1: b8d8c5a2e88a6fb22eece498c989f82f71bf3bf1
+SHA256: 779ca31ce388a2765fa5a310718608cbec639c640db598a0b2eb3bd6ccc2a439
+SHA512: 3e2d2630e9c9761e6618abd6f44654f7f4e0bb8045ff6849c5c28733791546425c00a55d016a6ce354e761d3a724f2cd17a9a7b056c13d6688db0716587f088d
+Description: debug symbols for bootc
+Build-Ids: 5c76de50dd9f8df0a2a050e0547091dd762fc496 5e69a69f9b9a758d629d5508bf44acce7661d6a5 a38487bf80dde6d3a8b077d7f8271a0d0b29fc9f
+
+Package: bootc
+Architecture: amd64
+Version: 1.17.6-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 33457
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.40.0), libostree-1-1 (>= 2025.3), libpcre2-8-0 (>= 10.47), libssl3t64 (>= 3.0.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4), composefs, ostree (>= 2025.3), skopeo, systemd, zstd
+Recommends: bootupd, dracut-core, podman
+Filename: pool/testing/bootc_1.17.6-1_amd64.deb
+Size: 7841760
+MD5sum: 49f70263ca8e25a3e657642cf2334963
+SHA1: 70a1451ab98204ff23057c87dd584fac7e08adbd
+SHA256: 89f668ec1302a8fbbf9736b5e0fd6004e61d58bbaec56766f44ec8365f393435
+SHA512: f818756ad320f5e8e9bd0d947ed4a86b2d886e9f9a20894c792ace8badb32946397bba212b9ba5eb00e778a7044a4aefa900e540cf73f5c9fec7c8208673fc14
+Homepage: https://bootc.dev
+Description: Transactional, in-place OS updates using OCI images
+ bootc applies OCI/Docker container images as bootable host systems and
+ performs transactional, in-place operating system updates.
+ .
+ It installs and manages bootable container images, including systemd
+ units, dracut initramfs integration and the system-reinstall-bootc and
+ bootc-initramfs-setup helpers.
+
+Package: bootupd-dbgsym
+Architecture: amd64
+Version: 0.4.1-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: bootupd
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 22052
+Depends: bootupd (= 0.4.1-1)
+Filename: pool/testing/bootupd-dbgsym_0.4.1-1_amd64.deb
+Size: 21259392
+MD5sum: 95ce3ca26a1ee6acf2ea2e0c945e0684
+SHA1: c82997313413568a64e3cc47d68c1656690d2206
+SHA256: c9e0dcfc300c9e8f0ce86ca0086b64a50867169385c429a00092d9e3e032c0ad
+SHA512: 4bad35dccaa87d0d32f0c99043e196c4453cfe41b1a6a0a7a76dab0809cf2c36c625c8a34f7944c5a9b76526892c0d3ced8a9a04ec0adb198de5d301018b52ab
+Description: debug symbols for bootupd
+Build-Ids: a2ecd5a670eac1aff1ff08a440bed99feaafa64d
+
+Package: bootupd
+Architecture: amd64
+Version: 0.4.1-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 4075
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libssl3t64 (>= 3.0.0), systemd
+Recommends: efibootmgr, grub-common
+Filename: pool/testing/bootupd_0.4.1-1_amd64.deb
+Size: 1303392
+MD5sum: 860f3743a563eccfe4046a8b1625275f
+SHA1: 1cd11c5849de212a7fa09e4f5a4a5cacaf26b1e1
+SHA256: a0329661bb46cf1035ca450bc67e910891ba749253f3cbd67e67dc37f8943401
+SHA512: 818228eec85a95c063fc2208f4632e5f25cf328802431062c9f5885764de42013d8cd0fa88ab1bdd9d5431a8cdffbc16a2ce1ce5a7159de6c5a177b69aa8ba21
+Homepage: https://github.com/coreos/bootupd
+Description: distribution-independent bootloader updater
+ bootupd updates the platform firmware bootloader independently of the host
+ package manager, using an A/B-style update payload for both BIOS and UEFI
+ systems. It also provides the bootupctl command line interface and the
+ varlink service used to trigger updates from the systemd units.
+
+Package: brew-proxy-dbgsym
+Architecture: amd64
+Version: 0.4.0-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: brew-proxy
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 3155
+Depends: brew-proxy (= 0.4.0-1)
+Filename: pool/testing/brew-proxy-dbgsym_0.4.0-1_amd64.deb
+Size: 256220
+MD5sum: 4cbfc487b7b7fb523a67f1c08d41d799
+SHA1: 116c7b22b46f8edaddf01fea4e76e2fcf3980127
+SHA256: 7b6627579a0aa71cfaaff317f3606340d4f6fefc2ecd9fb16c434f3d8a63dca6
+SHA512: e65ce292d211b5ec3f69c418c74be1ee4006a4cd3b99dc8999a24226823d38ace2557de70726780f144f903c4dc82ac57adf8a88386df6ed29edb3d08808893e
+Description: debug symbols for brew-proxy
+Build-Ids: 25e6e9c6782f3752b3c3704c009541464002edc8 52bfd0c79b9734c96fefa91cf8b37a12f51d5d99
+
+Package: brew-proxy
+Architecture: amd64
+Version: 0.4.0-1
+Priority: optional
+Section: utils
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 9467
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), dbus, homebrew, polkit
+Filename: pool/testing/brew-proxy_0.4.0-1_amd64.deb
+Size: 1670808
+MD5sum: 76940c4872e5ae33aaeb17e676c30331
+SHA1: 14cbb02fccb3613c5c7415d7878ec245322f2f7d
+SHA256: ab30f1d23934dcb2304ce65da194e10531e303b1c1ed601817e49191b88eaca5
+SHA512: 834dafdeac37bc14351c43f8b6d839b12effdce1b89cc839a2f20e4ce90b1cfe255d85bb2ef1d35456820e49249f7c70a044695149b4f77dda4a0e76a4f5be54
+Description: D-Bus activated proxy for a safer Homebrew setup
+ brew-proxy runs Homebrew commands through a D-Bus service so that a desktop
+ user does not need to grant the client direct access to the Homebrew prefix.
+ It ships the client, daemon, D-Bus and polkit policy, systemd units, and
+ shell integration from the upstream project.
+
+Package: gir1.2-gtk4layershell-1.0
+Architecture: amd64
+Version: 1.3.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: introspection
+Source: gtk4-layer-shell
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 20
+Filename: pool/testing/gir1.2-gtk4layershell-1.0_1.3.0-1+gems1_amd64.deb
+Size: 6092
+MD5sum: 7e72a21230c4df259e542aae34655719
+SHA1: 30517d51bb9c2c49222088b690a507ae994d63b9
+SHA256: 2606b9adacc705e95f78b8bcf6a2fc61a44b000cfa1e79c55c5e72291a7c7f10
+SHA512: 6a1fc153ebbab694594e644615c9e1f996fb7cbee7611e35bda5c6e42540e243fb2fcd3fa96700b28ea62a2cad8e96f7c51d0acc167b40102b0d7ef400e3e945
+Homepage: https://github.com/wmww/gtk4-layer-shell
+Description: GTK4 layer shell protocol library - GObject introspection data
+ GObject introspection typelib for the Gtk4LayerShell namespace, used by
+ Python and other introspection-based language bindings.
+
+Package: gir1.2-gtk4sessionlock-1.0
+Architecture: amd64
+Version: 1.3.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: introspection
+Source: gtk4-layer-shell
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 17
+Filename: pool/testing/gir1.2-gtk4sessionlock-1.0_1.3.0-1+gems1_amd64.deb
+Size: 5324
+MD5sum: f3531cb8a8c2f80eb9bc1d3895385eb0
+SHA1: 0dec22895195ad6d1e9acd9759015845fad29512
+SHA256: 21180a2f12f3582de651b7858b80dbd23527811433853601541e3b37ca0fc449
+SHA512: 7732e905004ba3b52ec90ec81fcd5a12bb17a8926e6ea22af478fb5fc605aec4b5eaaf5a86cc2647022aabd221ecae999febd210d088263d0de9e523b1da0b27
+Homepage: https://github.com/wmww/gtk4-layer-shell
+Description: GTK4 session lock protocol library - GObject introspection data
+ GObject introspection typelib for the Gtk4SessionLock namespace, used by
+ Python and other introspection-based language bindings.
+
+Package: homebrew
+Architecture: amd64
+Version: 7.0.21-1
+Priority: optional
+Section: utils
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 4758
+Depends: curl, git, procps, sudo, zstd
+Filename: pool/testing/homebrew_7.0.21-1_amd64.deb
+Size: 4835616
+MD5sum: 06e6658b87c22b6b5bf0fd48c8c36d36
+SHA1: 25d8429800ac61f39ad08c17ed3f361189f5a486
+SHA256: d860ae28a23c03d24e0752509bab64a0e688b831292048fbc9d5ae3c3c898e9b
+SHA512: 9536e8978d6f0a7cc2da839dd4b1bf8ff95af1999df5068d54965ed8ffa1c73f357c41bd319b09c41eb3aa904291d5b19369230610540757f5de6773e8bd4aff
+Description: package manager for Linux, prebuilt for bootc images
+ Homebrew is a package manager that installs software without relying on the
+ distribution package manager. This package ships a pinned Homebrew tree and
+ the profile, systemd, and shell integration files used by Universal Blue's
+ Homebrew setup.
+ .
+ The Homebrew prefix is unpacked from /usr/share/homebrew.tar.zst on first
+ boot by the included systemd unit.
+
+Package: libgtk4-layer-shell-dev
+Architecture: amd64
+Version: 1.3.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: gtk4-layer-shell
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 90
+Depends: libgtk4-layer-shell0 (= 1.3.0-1+gems1), gir1.2-gtk4layershell-1.0 (= 1.3.0-1+gems1), gir1.2-gtk4sessionlock-1.0 (= 1.3.0-1+gems1)
+Filename: pool/testing/libgtk4-layer-shell-dev_1.3.0-1+gems1_amd64.deb
+Size: 13556
+MD5sum: 0f5bb048c459623c00e74310bbc9571c
+SHA1: ab91cce78c456ec46d8a94e7bb1a1695c8ed5b01
+SHA256: 458083c60dab63452b9f46a42f77d867cf959529d37f50f708b5ca3bb2cba78f
+SHA512: 6649688166e3815210f660ec604e8726a998a6eb8d6d7684100d0a0010165140b8ab96da65922afcfb72eded2253e40c857abe365f3cfc5bf77ddaf8a08e5a50
+Homepage: https://github.com/wmww/gtk4-layer-shell
+Description: GTK4 layer shell protocol library - development files
+ A library for using the Layer Shell and Session Lock Wayland protocols
+ with GTK4. It is compatible with C, C++ and languages using GObject
+ introspection or Vala bindings.
+ .
+ This package contains the headers, the pkg-config file, the GObject
+ introspection XML and the Vala API files.
+
+Package: libgtk4-layer-shell0-dbgsym
+Architecture: amd64
+Version: 1.3.0-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: gtk4-layer-shell
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 139
+Depends: libgtk4-layer-shell0 (= 1.3.0-1+gems1)
+Filename: pool/testing/libgtk4-layer-shell0-dbgsym_1.3.0-1+gems1_amd64.deb
+Size: 101168
+MD5sum: 5f1e42315c78e7dce8cd51f501b5e284
+SHA1: c54973ef3ce2e95c4ac3f3e55cd00c12dcf50684
+SHA256: 0d5aa7eda224a107351f6ebc00080c80a58418896fd99eb8d88937593d78d129
+SHA512: fe50b678c64a8fe723bc3e5a59e455c1ac582fbc80b9f50c77c25ad62770e030623f8bbab69b6b482fdeb1495ad724f5abd7df58a3416b7f9738dc4bb27c5d7c
+Description: debug symbols for libgtk4-layer-shell0
+Build-Ids: 5a7aca87c24ad4f6d0ab87f24f76d5b43debbad8 781d846bd9793f4ac2d0d85a0ad132e7dbfce4ae
+
+Package: libgtk4-layer-shell0
+Architecture: amd64
+Version: 1.3.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: gtk4-layer-shell
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 119
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.80.0), libgtk-4-1 (>= 4.0.0), libwayland-client0 (>= 1.11.0)
+Filename: pool/testing/libgtk4-layer-shell0_1.3.0-1+gems1_amd64.deb
+Size: 28392
+MD5sum: 0f4a630a228c11e6e6375aaae1cdae36
+SHA1: 6872cde62caf0b2a94982d74a87fd71af7189868
+SHA256: d803fd02337540000f4a07efd081d6b98d907a0dbbfe690b8ebdc1d32da2c644
+SHA512: 3d6dacb4270da4192f4f8751d8edea7ac5bb55ad0fa92478742525444097999c91b8c52c7230fd45eb4b9d1c79f2851316782161e395ec2a8f2325881319dad5
+Homepage: https://github.com/wmww/gtk4-layer-shell
+Description: GTK4 layer shell protocol library - shared library
+ A library for using the Layer Shell and Session Lock Wayland protocols
+ with GTK4. It can anchor windows to an edge or corner of the output,
+ stretch them across it, and build panels, notifications or lock screens.
+ .
+ This package contains the shared libraries and the LD_PRELOAD helper.
+
+Package: ly
+Architecture: amd64
+Version: 1.5.1-1
+Priority: optional
+Section: x11
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 2590
+Depends: libc6 (>= 2.36), libpam0g (>= 0.99.7.1), libxcb1, libpam-runtime, xauth
+Recommends: brightnessctl, xserver-xorg
+Filename: pool/testing/ly_1.5.1-1_amd64.deb
+Size: 780516
+MD5sum: 00fe86bd0c5174a6f7965c8be1934eaa
+SHA1: 1992f196bf3bf74a74e407662981b3339d6f3ecf
+SHA256: b64d5e0528551113575ecebaffe9b89d323f5780c97620eb5a51ec7d757e8840
+SHA512: 4cde18aa16c3e2ccdc0f3370dd0748bbfad59cf456ef6994dbf028768de947563090bdf56c4ec3f21b42fbe3d6ce7b97afd57e546f8f8c17dbf26fe17b243447
+Description: lightweight TUI display manager
+ Ly is a small display manager with a ncurses-like terminal interface. It
+ supports Linux and BSD, can launch X11 and Wayland sessions, and integrates
+ with systemd through ly@.service.
+ .
+ This package includes the Ly binary, systemd units, PAM configuration,
+ default configuration, languages, and custom-session examples.
+
+Package: quickshell-dbgsym
+Architecture: amd64
+Version: 0.3.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: quickshell
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 62746
+Depends: quickshell (= 0.3.2-1)
+Filename: pool/testing/quickshell-dbgsym_0.3.2-1_amd64.deb
+Size: 59401408
+MD5sum: 509032f2ef62076fe97003c87d85e469
+SHA1: 0532b811a6ac9ef01134f240ab122a39ae2429f6
+SHA256: 0d9307df386bfb870c4db094c7fdbc354c81ab983c6b452e0de1d49da6578f98
+SHA512: b1c779b36db714c8f1729dbdd1c22395a7f6338f2e35bc153612031e38e29df414af8c4e3e064839fc0a17327b925822d38ee810851e7e71d1db3ba5d2e62699
+Description: debug symbols for quickshell
+Build-Ids: ba65368f0f0df71e6ec6d515fd5b872fafa0f458
+
+Package: quickshell
+Architecture: amd64
+Version: 0.3.2-1
+Priority: optional
+Section: x11
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 7177
+Depends: libc6 (>= 2.38), libcpptrace1 (>= 1.0.4), libdrm2 (>= 2.4.109), libegl1, libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libjemalloc2 (>= 5.3.0), libopengl0, libpam0g (>= 1.4.0), libpipewire-0.3-0t64 (>= 0.3.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.6.0), libqt6network6 (>= 6.6.0), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.6.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libxcb1, qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), hicolor-icon-theme, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts
+Filename: pool/testing/quickshell_0.3.2-1_amd64.deb
+Size: 1675208
+MD5sum: 60fe950a2bb51691756edc0cc6d7dc13
+SHA1: 7145db0fc78a3ca3b4da92b6612a7b64b0f10cb7
+SHA256: a49191649added43423df4a579efed82f03d9370d00f30e3838ac3e64a7692a9
+SHA512: 11b96f3b1da27a8add1d1930b090f9debe09624830266fb19217b67706383840f526666355b08bb0c787e0504657fba83d9a8cc09da9baeff335509ad78e1175
+Homepage: https://github.com/quickshell-mirror/quickshell
+Description: flexible QtQuick-based desktop shell toolkit
+ Quickshell is a toolkit for building status bars, widgets, lock screens,
+ and other desktop components using Qt 6 and Qt Quick. It supports both
+ Wayland and X11, with integrations for PipeWire, MPRIS, the system tray,
+ PAM, Bluetooth, and compositor-specific features for Hyprland and
+ Sway/i3. Configuration is declarative QML with live hot reloading.
+
+Package: umbriel-dbgsym
+Architecture: amd64
+Version: 1.1.0-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: umbriel
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 80325
+Depends: umbriel (= 1.1.0-1)
+Filename: pool/testing/umbriel-dbgsym_1.1.0-1_amd64.deb
+Size: 78170840
+MD5sum: 8c223f1168fb3fec7e4107176508ad54
+SHA1: f836df8866a164e02fc68261c45170aa1798ef09
+SHA256: 855e84f54bdb4d410a3db4a2a5052c1ff69989c942b2ef2192ba430872a31237
+SHA512: 06f12b5fe4573875436bdadbb0b64cd621540d1cd089920bcaa42f93e41ca7debbae2b228f96c5403efd712f4ace83a91a9113ff080a5046f561ae23f97c25cc
+Description: debug symbols for umbriel
+Build-Ids: 43402d689e70ca83ee96ce6082199811bcbbe8b2
+
+Package: umbriel
+Architecture: amd64
+Version: 1.1.0-1
+Priority: optional
+Section: x11
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 7317
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.129), libegl1, libeis1 (>= 1.3), libgbm1 (>= 7.11~1), libgcc-s1 (>= 13), libgles2, libglib2.0-0t64 (>= 2.12.0), libinput10 (>= 1.29), libjemalloc2 (>= 5.0.0), liblcms2-2 (>= 2.6), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.44.0), libstdc++6 (>= 16.2), libtomlplusplus3t64 (>= 3.2.0), libudev1 (>= 183), libwayland-server0 (>= 1.24), libwlroots-0.20 (>= 0.20.0~), libxcb-icccm4 (>= 0.4.2), libxcb-randr0 (>= 1.3), libxcb-shape0, libxcb1 (>= 1.6), libxkbcommon0 (>= 1.12.3)
+Recommends: xwayland
+Filename: pool/testing/umbriel_1.1.0-1_amd64.deb
+Size: 2089892
+MD5sum: e9ae056283a20be502770931143573c9
+SHA1: b31acc76de46308a4da87461d7cb52d30d8bd8af
+SHA256: 3f6b1c1139bebe0fb69fb43ef69fd1695bfc4e56c066df4762aa387d1b6997cc
+SHA512: 8c2e6fcdadd4710e51b9a44fc8a1ab0a4b65f32256613084978be128f2a81b82b2ee0af9402f10b72d608954dd7157dd1757bced97f7ad745bcfa8f4dce2ce1c
+Homepage: https://github.com/noctalia-dev/umbriel
+Description: Wayland compositor built on wlroots
+ Umbriel is a Wayland compositor built on wlroots, with a configurable
+ tiling layout, workspace management, keybindings, animations and a
+ built-in scene graph and GLES2 renderer (umbrielfx). It ships a session
+ launcher, a Wayland session entry, a default configuration and effect
+ presets.
+ .
+ Start a native session with start-umbriel or select the Umbriel session
+ from a display manager. Optional integrations include Xwayland, a systemd
+ or dinit user manager, and xdg-desktop-portal-umbriel.
+
+Package: uupd-dbgsym
+Architecture: amd64
+Version: 1.5.10-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: uupd
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 2962
+Depends: uupd (= 1.5.10-1)
+Filename: pool/testing/uupd-dbgsym_1.5.10-1_amd64.deb
+Size: 2564820
+MD5sum: 2e8890d2b196ad8002ce1b11a181fdee
+SHA1: 34f1195ee34a08e39e72040a2b6d8a4bc5abda98
+SHA256: 2388147100b3dbdcd7bb466248ddd566092493c34e4f48bbc3389f285f041a1b
+SHA512: cbcd86893f11304c6fed2fe0b82a6e7a120a26cf198e32fbabb956f87c4b63c0264d1d892f1751cf805876d0ac450c1dffaa6d25c98e0c9da82c9074f2b133af
+Description: debug symbols for uupd
+Build-Ids: 00acc4f89826ab2b58e85a9b88bf15f77f8463a0
+
+Package: uupd
+Architecture: amd64
+Version: 1.5.10-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 6715
+Depends: libnotify-bin, systemd
+Recommends: bootc | rpm-ostree, distrobox, flatpak, fwupd, podman, polkitd, skopeo
+Filename: pool/testing/uupd_1.5.10-1_amd64.deb
+Size: 2227700
+MD5sum: 7892016433afcee842e3c5ecdf19f024
+SHA1: 9074f9b0ddbf66f3af70c21b715c145f6d6e73f7
+SHA256: c8d560f0ebd5af9625443cc4ff1524fe07c259e0d4ae2b9e44af35c8884ed485
+SHA512: 9b03a5ac39017d15c866229c71df3579a79863000a2c0a6baf37e371f553823022b5c0ead6bc916f4a16639b1207345bd9ec016a1734fc673162f8f53322f353
+Homepage: https://github.com/ublue-os/uupd
+Description: centralized update service for Universal Blue images
+ uupd performs scheduled and on-demand updates of flatpak applications,
+ distrobox containers, Brew packages, firmware and bootc/rpm-ostree based
+ host systems. The package includes the systemd service and timer units,
+ the polkit rule for unprivileged activation and the default configuration
+ under /usr/lib/uupd, which may be overridden from /etc/uupd/config.json.
+
+Package: voxtype-meetings-gtk4
+Architecture: amd64
+Version: 1.3.2-1
+Priority: optional
+Section: sound
+Source: voxtype
+Maintainer: Peter Jackson <pete@peteonrails.com>
+Installed-Size: 4153
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.0.0), libpango-1.0-0 (>= 1.14.0), voxtype (= 1.3.2-1)
+Filename: pool/testing/voxtype-meetings-gtk4_1.3.2-1_amd64.deb
+Size: 1601748
+MD5sum: 2cd6173137fd338cd4d89bc48efed8cc
+SHA1: b739c79070fb90764a4f0bccee1cef8c781366b7
+SHA256: 20d21c2a8b420c698c9cad81d5c3ae0385be8062127738f91a93c406f9ab6861
+SHA512: 4864978ca844dd88b227d2f362c77cbfde9285cfa41ffbf90aad3b42e51c13c26165ea5ab62736de60bbd161fad569f6d543f21506f99254c444dbfeb9f8da93
+Homepage: https://github.com/peteonrails/voxtype
+Description: GTK4 meetings window for Voxtype
+ The GTK4 meetings window: the live transcript, past meetings, notes and
+ the assistant in a normal window. `voxtype meeting view` opens it on
+ desktops without Quickshell, and uses the Quickshell view when that is
+ installed.
+
+Package: voxtype-osd-gtk4
+Architecture: amd64
+Version: 1.3.2-1
+Priority: optional
+Section: sound
+Source: voxtype
+Maintainer: Peter Jackson <pete@peteonrails.com>
+Installed-Size: 2551
+Depends: libc6 (>= 2.43), libcairo2 (>= 1.10.0), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.0.0), libgtk4-layer-shell0 (>= 1.3.0), voxtype (= 1.3.2-1)
+Filename: pool/testing/voxtype-osd-gtk4_1.3.2-1_amd64.deb
+Size: 821288
+MD5sum: cb2076c758fb77ac16f70f7a9ad0ce9a
+SHA1: 7f991f30337d0a4b6f90abaa263603352875e63e
+SHA256: 17533af9d95f6987a35a2e11783aff1b82a9e35fce2eb26a81e271c3d670f693
+SHA512: 7b6316addf1b03e3caf25679ca8487f9be6859013de47d1a78f940059b0dd741de65db54aa80ca91cd3a0f39f46b70671e3188669c86462b8d4c509adc511602
+Homepage: https://github.com/peteonrails/voxtype
+Description: GTK4 waveform OSD for Voxtype
+ The GTK4 frontend for voxtype-osd: a layer-shell overlay that shows the
+ recording waveform. voxtype-osd uses it automatically when it is
+ installed and falls back to the other frontends when it is not.
+
+Package: voxtype
+Architecture: amd64
+Version: 1.3.2-1
+Priority: optional
+Section: sound
+Maintainer: Peter Jackson <pete@peteonrails.com>
+Installed-Size: 171925
+Depends: libasound2t64 (>= 1.0.29), libc6 (>= 2.43), libgcc-s1 (>= 4.2), libstdc++6 (>= 13), libvulkan1 (>= 1.2.131.2), curl
+Recommends: wtype, wl-clipboard, voxtype-osd-gtk4 (= 1.3.2-1), voxtype-meetings-gtk4 (= 1.3.2-1)
+Suggests: ydotool, libnotify-bin, pipewire
+Filename: pool/testing/voxtype_1.3.2-1_amd64.deb
+Size: 33243056
+MD5sum: 76052a38dbad5b763a89dfed394db9d2
+SHA1: 44dc20766c531ece83a99efc2f3c8f48ae3c0f39
+SHA256: cbfae5de7fd41bf47f6bf49f6fba59baa75d7e08f7270c8ed3ca5b50ca8f051f
+SHA512: 455723b35fc71c97506e3229c9258d0b194f3ba445b61ba9a399baf412cb8094518e3ec3feb7b20741aa16cd648b211c1a0b062b145014af0559ed1247b1270f
+Homepage: https://github.com/peteonrails/voxtype
+Description: Push-to-talk voice-to-text for Linux
+ Voxtype is a push-to-talk voice-to-text daemon for Linux.
+ Optimized for Wayland, works on X11 too.
+ Hold a hotkey while speaking, release to transcribe and output text at
+ your cursor position.
+ .
+ Features:
+  - Works on any Linux desktop using kernel-level input (evdev)
+  - Fully offline transcription using whisper.cpp, plus Parakeet and
+    Cohere GGUF models through transcribe.cpp
+  - On-screen waveform while recording (voxtype-osd)
+  - Fallback chain: wtype (Wayland, CJK support), ydotool (X11), clipboard
+  - Configurable hotkeys, models, and output modes
+ .
+ Note: User must be in the 'input' group for hotkey detection.
+ .
+ This package includes the AVX2 and Vulkan builds, the GGUF
+ workers, the OSD launcher, the Quickshell OSD frontend and its audio
+ bridge, OSD styles and the Omarchy Settings plugin. The GTK4 OSD frontend
+ is in voxtype-osd-gtk4, and the GTK4 meetings window in
+ voxtype-meetings-gtk4.
+

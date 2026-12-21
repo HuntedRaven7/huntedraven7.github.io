@@ -1,0 +1,2924 @@
+Package: bootc-dbgsym
+Architecture: amd64
+Version: 1.17.6-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: bootc
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 95056
+Depends: bootc (= 1.17.6-1)
+Filename: pool/stable/bootc-dbgsym_1.17.6-1_amd64.deb
+Size: 85553460
+MD5sum: e8805390a3aac2702aa92c3b90d2629a
+SHA1: 695d9c8ebc0b716f81118202216a8c5bc7887ca0
+SHA256: d4947cc26ffc41df69b47c61953ff0e30c66c69f0053adc7ebbb713ac75bc31e
+SHA512: 85c7b0eb2148aa1784b823f91059c0f919893809de8c1c09a9e8e71090e0f697536044082e38db49cac3787a0c1bb73110ea0c0823b32017fc74c2213c4f43bd
+Description: debug symbols for bootc
+Build-Ids: 2d7d5e2f18c42af5b15bbd817851042900aee2ba 9db2db843b8fb053bdb64ef58e11cca10bbdecba cb0f4d16f3b9acdb8c7b8be59273d15fa09f84ec
+
+Package: bootc
+Architecture: amd64
+Version: 1.17.6-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 33457
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.40.0), libostree-1-1 (>= 2025.3), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4), composefs, ostree (>= 2025.3), skopeo, systemd, zstd
+Recommends: bootupd, dracut-core, podman
+Filename: pool/stable/bootc_1.17.6-1_amd64.deb
+Size: 7844152
+MD5sum: 59d5a0fc58770f6b9f931e00d8eea38f
+SHA1: 69f8f604b367865edacea03e7a92e89ce2aa78ea
+SHA256: 6023748decd0c1b6f30ba21df1ceb219286da507a0c66e15aab4af4f3940701f
+SHA512: 37d22c97c2db439bccbf2800b8c23f38e76d00094c78dc03bf244cec7b0d54682d7d83f04d9ce7383258c216fa97d091e1e1fb6de2961f7ba8f81921641c69d3
+Homepage: https://bootc.dev
+Description: Transactional, in-place OS updates using OCI images
+ bootc applies OCI/Docker container images as bootable host systems and
+ performs transactional, in-place operating system updates.
+ .
+ It installs and manages bootable container images, including systemd
+ units, dracut initramfs integration and the system-reinstall-bootc and
+ bootc-initramfs-setup helpers.
+
+Package: bootupd-dbgsym
+Architecture: amd64
+Version: 0.4.1-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: bootupd
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 22053
+Depends: bootupd (= 0.4.1-1)
+Filename: pool/stable/bootupd-dbgsym_0.4.1-1_amd64.deb
+Size: 21259424
+MD5sum: 7361d85f7a92b3ac668417ea95d79aa1
+SHA1: 32c0a8468ca611b91e1daceec300a759a6aea347
+SHA256: 85672ef7e1dfd7729d24896135865ba92722563190f9561748411c3c92b29bbf
+SHA512: f6967913081488adcc9027476c267ea90c7428844d66b8e2122b019dd0e46cd38c0f241e23ab2e5eaee88fc6fde3c5bc7c5dd97c58812d9c5d1ff54539fb5787
+Description: debug symbols for bootupd
+Build-Ids: df4a989289c1893fcec785ed8ff77125467e0ce6
+
+Package: bootupd
+Architecture: amd64
+Version: 0.4.1-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 4075
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libssl3t64 (>= 3.0.0), systemd
+Recommends: efibootmgr, grub-common
+Filename: pool/stable/bootupd_0.4.1-1_amd64.deb
+Size: 1303508
+MD5sum: ad216cd1d0c350d51e2ae1901fab12f6
+SHA1: adefa6ef441865a0c4368607abad11c3f7bbf46e
+SHA256: 44ae8a87566e5ed8d16c0911f808e631267db21244efc4099fbcdbe3c240509c
+SHA512: b32b320f0481f87e1143055e2d21f86fb62a36721ff0df12474840e930c42ae02449285ca25b3f9d14e6eccfe65fe749473d947f2dff3126e38a356225194475
+Homepage: https://github.com/coreos/bootupd
+Description: distribution-independent bootloader updater
+ bootupd updates the platform firmware bootloader independently of the host
+ package manager, using an A/B-style update payload for both BIOS and UEFI
+ systems. It also provides the bootupctl command line interface and the
+ varlink service used to trigger updates from the systemd units.
+
+Package: brew-proxy-dbgsym
+Architecture: amd64
+Version: 0.4.0-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: brew-proxy
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 3154
+Depends: brew-proxy (= 0.4.0-1)
+Filename: pool/stable/brew-proxy-dbgsym_0.4.0-1_amd64.deb
+Size: 256288
+MD5sum: 2835987b2013d95c040dca6a8b26fc77
+SHA1: b6f481c4d3fcd3679704038ea763ab38a4dff561
+SHA256: f1639ff5ba934295ee73687c9ce94995c96712d66165d4977f3c599bd938d40e
+SHA512: 58b09880fd78abc56d1182682be76ed83ef2be312d7b410dcef0ab25d871594d5bc766aa87110507585ba93127154db2bd1e4d72f8023500efcd98673513815f
+Description: debug symbols for brew-proxy
+Build-Ids: b845fc42c1723dbdabc098b247a5886ff02ea500 e59edbc1eb13c914f1ba64d7a482edaa3db6f020
+
+Package: brew-proxy
+Architecture: amd64
+Version: 0.4.0-1
+Priority: optional
+Section: utils
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 9467
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), dbus, homebrew, polkit
+Filename: pool/stable/brew-proxy_0.4.0-1_amd64.deb
+Size: 1670556
+MD5sum: 51d566d4b53208fdd38d09b63b69ae39
+SHA1: 1b623ae026919611b59e2572d38f0d4264ef8ef4
+SHA256: b4684273990216ef8829db766b6345ebc4101c8d02ba21b11b920fdea8542242
+SHA512: 1f0c745875b863c5a6043b8b7dd875caac131b6fa49c201bcff8e6f61d692eb8d39bb9bbf29c73ec47593e15d1e7f3791d2b0c9e0931f57492335e99ed80f9a4
+Description: D-Bus activated proxy for a safer Homebrew setup
+ brew-proxy runs Homebrew commands through a D-Bus service so that a desktop
+ user does not need to grant the client direct access to the Homebrew prefix.
+ It ships the client, daemon, D-Bus and polkit policy, systemd units, and
+ shell integration from the upstream project.
+
+Package: composefs-dbgsym
+Architecture: amd64
+Version: 1.0.8-3+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: composefs
+Maintainer: Roland Hieber <rhi@pengutronix.de>
+Installed-Size: 124
+Depends: composefs (= 1.0.8-3+gems1)
+Filename: pool/stable/composefs-dbgsym_1.0.8-3+gems1_amd64.deb
+Size: 69136
+MD5sum: a2dd3ad6fc03cec4851e15abbb6e79cb
+SHA1: 2bfff08e12212e651cc1ac3448fdeb00b8f85cfc
+SHA256: 8e2ddaa597d9ec8ced92e8637f2af1cfe1e86bae9675ebd95c2ac711544b321b
+SHA512: aed7123f3384f8ab0df6d100b88966c1282fe2e5575b3452e4670de185b7d722b667bdec7aa5570e2f5ffcb82d96e819752909fef52ae861ced2afa9e77229f4
+Description: debug symbols for composefs
+Build-Ids: 460c837d586682acdd5f4592d31a39d15d9a6a6d 56634349c8a7e683846f9b4bfb85ee77cb56f201 c3740b833927aa8b7ca65ee6c3888adae51f5903
+
+Package: composefs
+Architecture: amd64
+Version: 1.0.8-3+gems1
+Priority: optional
+Section: utils
+Maintainer: Roland Hieber <rhi@pengutronix.de>
+Installed-Size: 109
+Depends: libc6 (>= 2.38), libcomposefs1 (>= 1.0.8)
+Filename: pool/stable/composefs_1.0.8-3+gems1_amd64.deb
+Size: 31716
+MD5sum: cac9f7fcc30e17720a7b66505221b2d7
+SHA1: edefc62b70d67a1858146265732e46212867f750
+SHA256: 6e001715230351515737fc7f8812c63ac1eee1852f01efc5bd3261ac5e6a7e5a
+SHA512: 986dd05081fe2560a49c6c806a753246e0086d9a205c8d8f3a7ca8e126b4de8c8b7243446ab1d082a47283de7ae486f53ee753f27cbcf076f7f08db05774e27d
+Homepage: https://github.com/containers/composefs
+Description: mechanism for stacking read-only filesystems (tools)
+ composefs combines several underlying Linux features to provide a very
+ flexible mechanism to support read-only mountable filesystem trees, stacking
+ on top of an underlying "lower" Linux filesystem. The key targeted use case
+ for composefs is versioned, immutable executable filesystem trees (i.e.
+ container images and bootable host systems), where some of these filesystems
+ may share *parts* of their storage (i.e. some files may be different, but not
+ all).
+ .
+ The key technologies used by composefs are: overlayfs as the kernel interface,
+ EROFS for a mountable metadata tree, and fs-verity (optional) from the lower
+ filesystems.
+ .
+ This package contains the userspace tools.
+
+Package: gir1.2-gtk4layershell-1.0
+Architecture: amd64
+Version: 1.3.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: introspection
+Source: gtk4-layer-shell
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 20
+Filename: pool/stable/gir1.2-gtk4layershell-1.0_1.3.0-1+gems1_amd64.deb
+Size: 6092
+MD5sum: 94de568e11ea8e4fdd4871586f2c1231
+SHA1: 0ef47c4f07944355cc98548db22c3f992f5de2f1
+SHA256: bbc663775a46891b2f29badabc4a3a5c496372b73b82f98e10146eac6af4accc
+SHA512: e496dae8a49613b4f1f648dd208360bdfe162495b0165bb9d0888bd53c7ac92795e915cc06029c6abbf3bc93484adc2c2f1e1eee143c205b2a5b69180c3e6fc7
+Homepage: https://github.com/wmww/gtk4-layer-shell
+Description: GTK4 layer shell protocol library - GObject introspection data
+ GObject introspection typelib for the Gtk4LayerShell namespace, used by
+ Python and other introspection-based language bindings.
+
+Package: gir1.2-gtk4sessionlock-1.0
+Architecture: amd64
+Version: 1.3.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: introspection
+Source: gtk4-layer-shell
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 17
+Filename: pool/stable/gir1.2-gtk4sessionlock-1.0_1.3.0-1+gems1_amd64.deb
+Size: 5316
+MD5sum: fc54bf72f3a2261905d61ccff637b1dd
+SHA1: 4d7fa424afdb3d285091275fd7d91718dd826879
+SHA256: 7453cb96991c9f2be33ded4e7f1be633f93a26ba87851c47e4c70c324d651ad5
+SHA512: 3c85318018026b4ab2c7475e866110b1e5b10bffc25a06a8af1ef75128beca1f7fafe9333da66484adb506416c9214f4768f7410733e89436837d1f67df266ce
+Homepage: https://github.com/wmww/gtk4-layer-shell
+Description: GTK4 session lock protocol library - GObject introspection data
+ GObject introspection typelib for the Gtk4SessionLock namespace, used by
+ Python and other introspection-based language bindings.
+
+Package: gir1.2-ostree-1.0
+Architecture: amd64
+Version: 2026.7-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: introspection
+Source: ostree
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 108
+Depends: gir1.2-gio-2.0, libostree-1-1 (>= 2026.3)
+Filename: pool/stable/gir1.2-ostree-1.0_2026.7-1+gems1_amd64.deb
+Size: 31072
+MD5sum: 439f97911e4e227f8e1064871ff2b137
+SHA1: 3c15565c54d72f6415702f3816e343102e855599
+SHA256: 6cdd692794c75d4943dc45244989a07a2745f0cbe690f8d35967e588eb98dee6
+SHA512: 84951899cb93f15105fff76a6a21d30cedbfa43019a0bd80f0aaf7897217d3d5119f0cc535f4098fdbc131474696469759a5b04f5b3c3b851ca20a48336d2229
+Homepage: https://github.com/ostreedev/ostree/
+Description: content-addressed filesystem for operating system binaries (introspection)
+ libostree provides a library and tools for managing bootable, immutable,
+ versioned filesystem trees. See the ostree package's description for
+ more details.
+ .
+ This package contains GObject-Introspection metadata, which can be used
+ to generate dynamic bindings into languages such as Python and JavaScript.
+
+Package: gpgme-json-dbgsym
+Architecture: amd64
+Version: 2.3.1-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: gpgme1.0
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Installed-Size: 136
+Depends: gpgme-json (= 2.3.1-1+gems1)
+Filename: pool/stable/gpgme-json-dbgsym_2.3.1-1+gems1_amd64.deb
+Size: 88272
+MD5sum: dd82ff63e668aac8f891e741744da036
+SHA1: 7d309a866c6a58f8ab20c6aa7ffbce334e7016b9
+SHA256: 8ef6f38fd999dc67decd8e322e611632e62c331da23623d2ecf64876717eb2e1
+SHA512: 23a37d909c4cf21da20c60d40703bdb2cb016666538fa754b405be4cd4598eb968dae8b7369ce15f7f7e89276a4d91a13572d394b6767bb9821a3bda68043a15
+Description: debug symbols for gpgme-json
+Build-Ids: 63a7d5804b1018235c2bf42398a7653b903454da
+
+Package: gpgme-json
+Architecture: amd64
+Version: 2.3.1-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: gpgme1.0
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Installed-Size: 332
+Depends: libc6 (>= 2.38), libgpg-error0 (>= 1.50), libgpgme45 (>= 2.2.0)
+Filename: pool/stable/gpgme-json_2.3.1-1+gems1_amd64.deb
+Size: 255740
+MD5sum: c7d8dc2d871c2cdb826ed8ab7fcf3628
+SHA1: 9ac83a1b2ec6877fdf2c540d1054fbbcce748533
+SHA256: 1126c5f1fb6fae95d66bd67c564d92ddc0b74a2e08d9f62ba34a9a6311a4df0c
+SHA512: 961156af5847180305a16e503a167196718ff5978ecdd6a20daf1bf0cba9bba63a073b7d89d8c5cd312f4df8421d3bb285f9fba0055747747c99200446cc473c
+Homepage: https://gnupg.org/software/gpgme/
+Description: Use GnuPG with web browser extensions
+ GPGME is a wrapper library which provides a C API to access some of the
+ GnuPG functions, such as encrypt, decrypt, sign, verify, ...
+ .
+ This package contains the gpgme-json binary to access GPGME over a
+ json based interface (e.g., by browser extensions).
+ .
+ Manifest files enabling GnuPG's use with Mailvelope (https://mailvelope.com)
+ on Chromium and Firefox are also provided in this package.
+
+Package: homebrew
+Architecture: amd64
+Version: 7.0.21-1
+Priority: optional
+Section: utils
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 4758
+Depends: curl, git, procps, sudo, zstd
+Filename: pool/stable/homebrew_7.0.21-1_amd64.deb
+Size: 4835604
+MD5sum: e2d0e37e4d8cbc0e720056b60990fdd9
+SHA1: 3155552ac0167a529a99dfaac4c4140069eb08e1
+SHA256: c3a205991ac52b574400daf042b8758ad23d294ea71efab12456e72da7c126b0
+SHA512: 7b94438360829e82b572b7eec44f4791f1e5f26f039e6c5d7f6df7b11c8d37c2df5372778f81a37a9fe4435bce4aece44a79130db505e45595c1c6d099549119
+Description: package manager for Linux, prebuilt for bootc images
+ Homebrew is a package manager that installs software without relying on the
+ distribution package manager. This package ships a pinned Homebrew tree and
+ the profile, systemd, and shell integration files used by Universal Blue's
+ Homebrew setup.
+ .
+ The Homebrew prefix is unpacked from /usr/share/homebrew.tar.zst on first
+ boot by the included systemd unit.
+
+Package: libcomposefs-dev
+Architecture: amd64
+Version: 1.0.8-3+gems1
+Priority: optional
+Section: libdevel
+Source: composefs
+Maintainer: Roland Hieber <rhi@pengutronix.de>
+Installed-Size: 130
+Depends: libcomposefs1 (= 1.0.8-3+gems1)
+Filename: pool/stable/libcomposefs-dev_1.0.8-3+gems1_amd64.deb
+Size: 35080
+MD5sum: dff7772010504a6431cc14c9c7e48e57
+SHA1: ed29839e883e6ac6d8a18038994a44af281ab0e7
+SHA256: 84e8f80adca98551542247d73d54038727cc83da94ca1677ac7eeebaeccc9f39
+SHA512: 24fd66fbc9069dcf8bde6ba2000f2bdeb81e488379769263101b8b3b6226df2589bfcaff89af70b429df6d108636b8b93918771bdb1e272acd0620f466cd903c
+Homepage: https://github.com/containers/composefs
+Description: mechanism for stacking read-only filesystems (development files)
+ composefs combines several underlying Linux features to provide a very
+ flexible mechanism to support read-only mountable filesystem trees, stacking
+ on top of an underlying "lower" Linux filesystem. The key targeted use case
+ for composefs is versioned, immutable executable filesystem trees (i.e.
+ container images and bootable host systems), where some of these filesystems
+ may share *parts* of their storage (i.e. some files may be different, but not
+ all).
+ .
+ The key technologies used by composefs are: overlayfs as the kernel interface,
+ EROFS for a mountable metadata tree, and fs-verity (optional) from the lower
+ filesystems.
+ .
+ This package contains the development header files that are needed if you want
+ to link against libcomposefs.
+
+Package: libcomposefs1-dbgsym
+Architecture: amd64
+Version: 1.0.8-3+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: composefs
+Maintainer: Roland Hieber <rhi@pengutronix.de>
+Installed-Size: 109
+Depends: libcomposefs1 (= 1.0.8-3+gems1)
+Filename: pool/stable/libcomposefs1-dbgsym_1.0.8-3+gems1_amd64.deb
+Size: 91592
+MD5sum: e47174d5dae416b1a90463b19ce59c75
+SHA1: 62ca216f792e4d129dbf7a024365d14a859a0f2d
+SHA256: f0eaa1327ee87ff23f5316d26cfd2d6778dfd6a76ae91a73a84003b6df19e297
+SHA512: ef07795a28e48d636b6d300aaf557e78a8758d8aa6ed5ce360bdf64efa850c06b8b13416e725f9dde1aff607130c35c37c524832e013996ffe84a847689125e6
+Description: debug symbols for libcomposefs1
+Build-Ids: f69dea585230230ce997ee2f638f4decb5c16e62
+
+Package: libcomposefs1
+Architecture: amd64
+Version: 1.0.8-3+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: composefs
+Maintainer: Roland Hieber <rhi@pengutronix.de>
+Installed-Size: 92
+Depends: libc6 (>= 2.33), libssl3t64 (>= 3.0.0)
+Filename: pool/stable/libcomposefs1_1.0.8-3+gems1_amd64.deb
+Size: 31380
+MD5sum: 6acc0f8134722885ab8555be807ef319
+SHA1: 66f7462d07906ea662d5370894d331c62e7a0e53
+SHA256: 305029ad33c67832a18f407ae656602fd1cc2ce31e47d556a2e54eb33e693ed6
+SHA512: 6ead4063fb93f4f5b6e4e2a9115bae0109b0c28eccab7f790eb0bafd079a638d809376d7b4e9e838bf9624bdf4d122e2f1b2c74d4bfa5f74b159d7e46d6674a8
+Homepage: https://github.com/containers/composefs
+Description: mechanism for stacking read-only filesystems (library)
+ composefs combines several underlying Linux features to provide a very
+ flexible mechanism to support read-only mountable filesystem trees, stacking
+ on top of an underlying "lower" Linux filesystem. The key targeted use case
+ for composefs is versioned, immutable executable filesystem trees (i.e.
+ container images and bootable host systems), where some of these filesystems
+ may share *parts* of their storage (i.e. some files may be different, but not
+ all).
+ .
+ The key technologies used by composefs are: overlayfs as the kernel interface,
+ EROFS for a mountable metadata tree, and fs-verity (optional) from the lower
+ filesystems.
+ .
+ This package contains the library, libcomposefs.
+
+Package: libcpptrace-dev
+Architecture: amd64
+Version: 1.0.4-2+gems1
+Priority: optional
+Section: libdevel
+Source: cpptrace
+Maintainer: Michael Lloyd <michael@micl.dev>
+Installed-Size: 109
+Depends: libcpptrace1 (= 1.0.4-2+gems1), libzstd-dev
+Filename: pool/stable/libcpptrace-dev_1.0.4-2+gems1_amd64.deb
+Size: 45648
+MD5sum: 049331a5c96bd7a4479bffbb8887ceac
+SHA1: 92680359ebccef9e15ce7bb478309a117c79bf3d
+SHA256: 5e45ed19d8c899c5bec422d9be59d7ba1b6f1b7bed1135dec7f49455ac73b6aa
+SHA512: ea3cb74b1812034134ec966eace422bd20a616c0c62e7e8069277767665227e01fd928b3eb1a33e8a6352176b76dbb4156ea9aca6137bc97c060c66b2266e69e
+Homepage: https://github.com/jeremy-rifkin/cpptrace
+Description: simple, portable, and self-contained C++ stacktrace library
+ Cpptrace is a simple and portable C++ stacktrace library supporting
+ C++11 and newer. It provides human-readable stack traces with source
+ file names, line numbers, and function names. It can also capture
+ stack traces from thrown exceptions for debugging and crash diagnostics.
+
+Package: libcpptrace1-dbgsym
+Architecture: amd64
+Version: 1.0.4-2+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: cpptrace
+Maintainer: Michael Lloyd <michael@micl.dev>
+Installed-Size: 3316
+Depends: libcpptrace1 (= 1.0.4-2+gems1)
+Filename: pool/stable/libcpptrace1-dbgsym_1.0.4-2+gems1_amd64.deb
+Size: 3271860
+MD5sum: ea5afaa286bc869ff79b46d6a6b7fc1b
+SHA1: 88cc3e7d4f16cbc876d11f088ac6cab29e262d8f
+SHA256: 4bf3193e8cc6b2fae51a2274607d48a0a4f4499f997a25f0f13a5d34e4ee7ecc
+SHA512: a231465faf4c2f8dd1cab569db71f140482f769fe658e8eb483b347344176cf5cc4fa68ad26aee928d19ed95e73ef22905fabe2ebece8b2cf25a94a239fcd391
+Description: debug symbols for libcpptrace1
+Build-Ids: f8ff2809cd2a1a44a6450848feb7e51ce0493994
+
+Package: libcpptrace1
+Architecture: amd64
+Version: 1.0.4-2+gems1
+Priority: optional
+Section: libs
+Source: cpptrace
+Maintainer: Michael Lloyd <michael@micl.dev>
+Installed-Size: 547
+Depends: libc6 (>= 2.35), libdwarf1 (>= 1:0.11.1), libgcc-s1 (>= 3.0), libstdc++6 (>= 14), libunwind8
+Filename: pool/stable/libcpptrace1_1.0.4-2+gems1_amd64.deb
+Size: 187500
+MD5sum: 36a336f14e5a3c9c109a6ed27c6da52f
+SHA1: c8320fd24e746e4e2686c69be17139a5a6b88dab
+SHA256: 5663eaf1c2923928a7e8ffb00ffa6ac3fd37c991d1f80c7934914e92ba410713
+SHA512: 095cd5c0f88e67f850b85b25b6163912b672cbc94f8075493ac042ae6414231b4454bb43f4cb39a47d853b447ef009a6da6d2d7e65e70c6c53c0aaba0c420b78
+Homepage: https://github.com/jeremy-rifkin/cpptrace
+Description: simple, portable, and self-contained C++ stacktrace library
+ Cpptrace is a simple and portable C++ stacktrace library supporting
+ C++11 and newer. It provides human-readable stack traces with source
+ file names, line numbers, and function names. It can also capture
+ stack traces from thrown exceptions for debugging and crash diagnostics.
+
+Package: libdisplay-info-bin-dbgsym
+Architecture: amd64
+Version: 0.3.0-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: libdisplay-info
+Maintainer: Marc Dequènes (Duck) <Duck@DuckCorp.org>
+Installed-Size: 116
+Depends: libdisplay-info-bin (= 0.3.0-1+gems1)
+Filename: pool/stable/libdisplay-info-bin-dbgsym_0.3.0-1+gems1_amd64.deb
+Size: 74228
+MD5sum: 950d8ae8cab5bd4fa945e27255d6f0bc
+SHA1: 0ece0d6dcd61a2d801c1954f2a2c26253ab5e529
+SHA256: 6b5cee45922a5564d33e5f9141dd061d04fa4ac49ec1c98c6b03691890959adb
+SHA512: d4de2a1d32144dc921b0b70409ba7fb76700a937d1051cd8a25c9c3d4be3832326fdd8f844ad70035f48136ffc084106d40a932e789a906987ca32579df55a8c
+Description: debug symbols for libdisplay-info-bin
+Build-Ids: d2a0e2c6fc06dfe5a3b865a8f44a05cf882bcba9
+
+Package: libdisplay-info-bin
+Architecture: amd64
+Version: 0.3.0-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: video
+Source: libdisplay-info
+Maintainer: Marc Dequènes (Duck) <Duck@DuckCorp.org>
+Installed-Size: 104
+Depends: libc6 (>= 2.34), libdisplay-info3 (>= 0.3.0)
+Filename: pool/stable/libdisplay-info-bin_0.3.0-1+gems1_amd64.deb
+Size: 32568
+MD5sum: eec0dc35dd61d2f895d62ccca7d2b176
+SHA1: 193f6b8f17abd4b43ccc0cc0bec81c26415e1bd4
+SHA256: a2de33817477edd0d1a3414cc98726b53b18cb2eba82beef819c2cfeeeb7a73f
+SHA512: 0bba0572bb2d26332ef2fc2e65de947c2c41f1768244b5e5acaa3093fec8f79f2a65867d906301130e9e0c9fe6ea9aeac05db9335815ea394f2b4b7372fe7a15
+Homepage: https://gitlab.freedesktop.org/emersion/libdisplay-info
+Description: EDID and DisplayID library (utils)
+ This library parse EDID and DisplayID and focus on:
+  * Providing a set of high-level, easy-to-use, opinionated functions as well
+    as low-level functions to access detailed information.
+  * Simplicity and correctness over performance and resource usage.
+  * Well-tested and fuzzed.
+ .
+ This package contains the di-edid-decode binary.
+
+Package: libdisplay-info-dev
+Architecture: amd64
+Version: 0.3.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libdisplay-info
+Maintainer: Marc Dequènes (Duck) <Duck@DuckCorp.org>
+Installed-Size: 142
+Depends: libdisplay-info3 (= 0.3.0-1+gems1)
+Filename: pool/stable/libdisplay-info-dev_0.3.0-1+gems1_amd64.deb
+Size: 29204
+MD5sum: d1161d4cd68989637363a83abbb01a37
+SHA1: 3e2f6dfe895be13378649e4e30809ef33bb9228e
+SHA256: 384cab238b4edb1c47fe2c1ac9d9ad77335b0cf675b03edaaf40fe1104cce7a9
+SHA512: 2e62bb90c0e0098fc03e5d93901a3dd699db15bdd3671f585be51c36217f2dac2e9fc28084fdba7e63c7a032b26a269d8eaf621e15ed4b36f7018a9ff1999c90
+Homepage: https://gitlab.freedesktop.org/emersion/libdisplay-info
+Description: EDID and DisplayID library (development files)
+ This library parse EDID and DisplayID and focus on:
+  * Providing a set of high-level, easy-to-use, opinionated functions as well
+    as low-level functions to access detailed information.
+  * Simplicity and correctness over performance and resource usage.
+  * Well-tested and fuzzed.
+ .
+ This package contains the development files, including headers and
+ pkgconf configuration.
+
+Package: libdisplay-info3-dbgsym
+Architecture: amd64
+Version: 0.3.0-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libdisplay-info
+Maintainer: Marc Dequènes (Duck) <Duck@DuckCorp.org>
+Installed-Size: 163
+Depends: libdisplay-info3 (= 0.3.0-1+gems1)
+Filename: pool/stable/libdisplay-info3-dbgsym_0.3.0-1+gems1_amd64.deb
+Size: 141408
+MD5sum: b09ed99d24b63060257729d329dbc492
+SHA1: 2378bdea8e3c6c9f248412231a81ef678f413049
+SHA256: 64d99651334333e5231407c01131cb25b91e029a5a1681c7f5637d39a0f8c9df
+SHA512: 7b1af9b02593aa3ccecba2848de1d804adb67c0652929acde486755dba066a219394e2db327723abf8637a1240a264dc6b79bffbccf3b0a88ed4261fa4b37c21
+Description: debug symbols for libdisplay-info3
+Build-Ids: 11c0c9ecb5176ee3224b3659a66e11bce373875d
+
+Package: libdisplay-info3
+Architecture: amd64
+Version: 0.3.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdisplay-info
+Maintainer: Marc Dequènes (Duck) <Duck@DuckCorp.org>
+Installed-Size: 263
+Depends: libc6 (>= 2.27)
+Filename: pool/stable/libdisplay-info3_0.3.0-1+gems1_amd64.deb
+Size: 78020
+MD5sum: 68e5cb3c22417fadd7128d09e8efa9df
+SHA1: 432bde83f168b96af163f7d4a791c59416b3846e
+SHA256: c805a789ce37aaa7ad1c65b84edbe571b6c48551207d8d3ca644ad456b277ebb
+SHA512: 3e18afed1876a10a91b39919bc02b108995bc5084afce8e7cbb98a61c04ca19ce01e33aedeebe8a5c80be127a252295e67ee73c9fde19c0e07b42e419dc7059f
+Homepage: https://gitlab.freedesktop.org/emersion/libdisplay-info
+Description: EDID and DisplayID library (shared library)
+ This library parse EDID and DisplayID and focus on:
+  * Providing a set of high-level, easy-to-use, opinionated functions as well
+    as low-level functions to access detailed information.
+  * Simplicity and correctness over performance and resource usage.
+  * Well-tested and fuzzed.
+
+Package: libdrm-amdgpu1-dbgsym
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 80
+Depends: libdrm-amdgpu1 (= 2.4.134-3+gems1)
+Filename: pool/stable/libdrm-amdgpu1-dbgsym_2.4.134-3+gems1_amd64.deb
+Size: 62044
+MD5sum: d260d1812008f6c037461e5ebf3a1832
+SHA1: cfde18158a09637af75d43ce56e03eb08ae40ff7
+SHA256: c4c2930f1e6d4dd47fafa5afbf12f07f984a8534a0266fb0b4aaae2f4722e7f3
+SHA512: e07d67779f94cc4bfa6e33765bdb807089e2e30bd09203d9175c9dac6d983526143b7fe286aacbf58748d8dea9df2fbb80a452d156d4b6529cabd33eaeffadcd
+Description: debug symbols for libdrm-amdgpu1
+Build-Ids: 1c8764a59822bfbaee3754f60f66241dcde9cc0c
+
+Package: libdrm-amdgpu1
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 73
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.108)
+Filename: pool/stable/libdrm-amdgpu1_2.4.134-3+gems1_amd64.deb
+Size: 24856
+MD5sum: d3b8cf451c724506ca91d7798f18e9b2
+SHA1: 05b5dad10bd0c4562471481ac27060c9c6af1515
+SHA256: 24f9b60e6bf03dfa003385c02c7b44810b5dfa3cf8c9909fe0a3daf46b5b1bf8
+SHA512: a41beb56f412c20a0f411c93c35df2f282c5b6c61e9d97798388dcf96ef8adfa3f0424a3187638f528bcbcd37e3de70da81f02c7710e1c400fca27ba3f2af662
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to amdgpu-specific kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+
+Package: libdrm-common
+Architecture: all
+Version: 2.4.134-3+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 43
+Filename: pool/stable/libdrm-common_2.4.134-3+gems1_all.deb
+Size: 9512
+MD5sum: 26f03eba98c8bb3feb4d9dc1c4ea9500
+SHA1: 6e34167bd42775a7dadbebb45ee3b5bfac281a02
+SHA256: 88866cb4e319897dec39267ad0cdf4b22da55baf04dfe6b715810334390ba5b2
+SHA512: 41a473efe98fcd53dbccbf4572211226d3f68b9dcb1122ee4887f817ad505fd38a002ef9f58d4dcd0186fbd66f15eb1783984c1fd6d35dd2e17fce6829eb8d54
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to kernel DRM services -- common files
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+ .
+ This package provides common files for libdrm.
+
+Package: libdrm-dev
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 1506
+Depends: libdrm2 (= 2.4.134-3+gems1), libdrm-intel1 (= 2.4.134-3+gems1), libdrm-radeon1 (= 2.4.134-3+gems1), libdrm-nouveau2 (= 2.4.134-3+gems1), libdrm-amdgpu1 (= 2.4.134-3+gems1), libdrm-freedreno1 (= 2.4.134-3+gems1), libpciaccess-dev
+Filename: pool/stable/libdrm-dev_2.4.134-3+gems1_amd64.deb
+Size: 323988
+MD5sum: 4a41c4562a0b50fead01ba672a25ccdd
+SHA1: 7ddfc7cb73612d9bbf306b9e20e809f2f4693287
+SHA256: 3ff4ee83c1d0acdda7879c8dcfd92eb00d30e189537e4bc505a08c8510bd764e
+SHA512: ccaf28eed592266b0b7a07e58e74a9535413394737c54535e6d6b470b9e889ec06bacac3e7d9e3a3b15eea2820244b7676b658777c225f2335369a74146e0ce3
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to kernel DRM services -- development files
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+ .
+ This package provides the development environment for libdrm.
+
+Package: libdrm-freedreno1-dbgsym
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 70
+Depends: libdrm-freedreno1 (= 2.4.134-3+gems1)
+Filename: pool/stable/libdrm-freedreno1-dbgsym_2.4.134-3+gems1_amd64.deb
+Size: 52228
+MD5sum: 24ffd6ed3bebedf9a93aeedf397afd96
+SHA1: 8d5d8d964b335db883c75a4b35357d35580b795d
+SHA256: 94268c034085e24d3dfc049bab5824d2e9bc969241b965ae62f97cfb1f487cdf
+SHA512: eceb8aecf9a5373a3fcf1ff5eb068b788787eb912a2d000968a8086dca05acb7ec3f14d86a19d7dbaa4aed2b28b14664f9e6f7c2c33ec6870ed9bb57d7d3e77e
+Description: debug symbols for libdrm-freedreno1
+Build-Ids: b89485ea8577f5ff7c09de73c7981ddba2fb9b4f
+
+Package: libdrm-freedreno1
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 67
+Depends: libc6 (>= 2.17), libdrm2 (>= 2.4.108)
+Filename: pool/stable/libdrm-freedreno1_2.4.134-3+gems1_amd64.deb
+Size: 22776
+MD5sum: 62a092cb41462f964412aa660d279842
+SHA1: b6031d39a82418f41a61972c699ca1b66b0d87fd
+SHA256: 7ea55e111e835b5902b9dd9301193251a41040595b2896391231f0c213ed8f30
+SHA512: d0a9fdd96bf43a8286b1c48348695ad7fe67ee4e40e5498aaac43f6042c2041811dc84d4fdcfbe2fc40343573da3dacf052012d4f8fb1b5d239e657f4690acd0
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to msm/kgsl kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+
+Package: libdrm-intel1-dbgsym
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 152
+Depends: libdrm-intel1 (= 2.4.134-3+gems1)
+Filename: pool/stable/libdrm-intel1-dbgsym_2.4.134-3+gems1_amd64.deb
+Size: 130836
+MD5sum: c0c65eb187e28c703652e9f3a0830cd1
+SHA1: 21ea7f1c69b37d23e17101140fcb21fda1d32d1c
+SHA256: 682c4e2d6ef20f0bc4eeeab7b366a16edc56c6ee772f7b8e526ee98acefad1d2
+SHA512: eed2e6d07ce05d00a813f299a82eb1ab68e9ee22d4b6cae12d490353aa866fd0662e29e4e01aa8d156ff2a1e693b03ed8355ba85a90016044d2032f095224008
+Description: debug symbols for libdrm-intel1
+Build-Ids: 8ce8e754204a61f7a7309f509405803455a5457a
+
+Package: libdrm-intel1
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 174
+Depends: libc6 (>= 2.34), libdrm2 (>= 2.4.108), libpciaccess0
+Filename: pool/stable/libdrm-intel1_2.4.134-3+gems1_amd64.deb
+Size: 64920
+MD5sum: ab79c1118182fe3f10438a96cb13fb8f
+SHA1: 0c8d87db84b2778bfae31f12636f22234c2629f1
+SHA256: 901006777e78678a07fdca761fdf020705b9c2e7fd221bc696e6f22035cc0cbc
+SHA512: 94581932cb9975e51742d61a69e307e5217e9454fe45ef03143458d5fd863751645caaab9a20b5ec50a8317bd5050293371ccecbb176a49d3a84e5b9a4662b44
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to intel-specific kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+
+Package: libdrm-nouveau2-dbgsym
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 56
+Depends: libdrm-nouveau2 (= 2.4.134-3+gems1)
+Filename: pool/stable/libdrm-nouveau2-dbgsym_2.4.134-3+gems1_amd64.deb
+Size: 41216
+MD5sum: 9d8e6e24389a4b856aa95814dbd7a67d
+SHA1: 6215f53f4c2ee1028aefb35352cffbc4c0487d80
+SHA256: 8437c8c9c4347f45d34828b36441658f6f35cc3d10042ce2998bf3b1dae08713
+SHA512: 3abf89c53be607ebaf231145601c622835f5c6bcb85106257dcdd6c7d785fa9a47385f03e1e144f6fc14ca3aea6449bc436a13731f6f007e9cdc700326b6a304
+Description: debug symbols for libdrm-nouveau2
+Build-Ids: b6226753be6a75c5975cadf97017222a4cbd2a5e
+
+Package: libdrm-nouveau2
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 63
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.108)
+Filename: pool/stable/libdrm-nouveau2_2.4.134-3+gems1_amd64.deb
+Size: 20704
+MD5sum: 563a1095a7b0d7dc7c3b4f074786da82
+SHA1: 2599573136a2b51cdf1f72e85d860ec9b1d3d787
+SHA256: d8df80220aaae282f5e9535bcbce9aede37e49527fa9c60ecc595bb888047514
+SHA512: 846f56fd1e210d75de6a3f040be2efede0c2cd716b40c8eccebd4351473a99762672261871e23be428093635b537aa9d191d9afa185e4b6cc5930c38da6f251f
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to nouveau-specific kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+
+Package: libdrm-radeon1-dbgsym
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 64
+Depends: libdrm-radeon1 (= 2.4.134-3+gems1)
+Filename: pool/stable/libdrm-radeon1-dbgsym_2.4.134-3+gems1_amd64.deb
+Size: 48884
+MD5sum: e607a7ae81ccfd16f90dcf23c0054cf6
+SHA1: 827f928f8bd82efb43a66df872828702f7f01ac9
+SHA256: 849e0763465899eea4ca488e627183953c0148fc31ad74bfe743fd2330af0cfb
+SHA512: 22a8927488a4d4bc10b9a248bf039156a5ca793bf9e6f946b677ae3061426c883fdbc1e8130721423f18e3c2ee8a1a812c85eca0549b03a39f201662f2b16363
+Description: debug symbols for libdrm-radeon1
+Build-Ids: 4aa9daa61819e2cc5214245b207c1586c4795d37
+
+Package: libdrm-radeon1
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 75
+Depends: libc6 (>= 2.4), libdrm2 (>= 2.4.108)
+Filename: pool/stable/libdrm-radeon1_2.4.134-3+gems1_amd64.deb
+Size: 23372
+MD5sum: 87c9210b239fc9811292e4a19f950982
+SHA1: 15c4d5c8769cef9f5d53bf01393294bb449cc92c
+SHA256: 27c22aecb1f654823649ee6b5598adc5340d24b450ae524fb94fbe9db976bcb6
+SHA512: eaee91222f4da71b348f820864b15642c571ce8732b69ed63811cc54f8e303fdc7cc63ace353bc35f0c1c26a415254ed1aacde4d42067a8147be0268ed94cc82
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to radeon-specific kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+
+Package: libdrm-tests-dbgsym
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 255
+Depends: libdrm-tests (= 2.4.134-3+gems1)
+Filename: pool/stable/libdrm-tests-dbgsym_2.4.134-3+gems1_amd64.deb
+Size: 161544
+MD5sum: 5ee31137b655039301ea76610c5f0bbe
+SHA1: ee79990a760c20aa814e5ff9dbfabd1122c86348
+SHA256: d1b0e82864f787e32f2df0cb211d5888a005a58166757268221772322236ddc5
+SHA512: 3b2f2e4f19da8201ba00c8daafba2a6d0c011c576565032abbb6907a8a5a5b4a0938ed5b3fa350431d37297396090c3182ededccb2f0f7e8764f092749d4176b
+Description: debug symbols for libdrm-tests
+Build-Ids: 0c91fba054e32443c569e25836ee6362daa6dc66 127e737a4273782a9161a5713f39989c1f2aead9 b4a5b6372fadc946d250681d628065f5aa2a187f d7d7cee4ca52a5c4296cab6f2aa56c2e15a2d72b eaa339c0784ba6ada513235c30ea1c248236c36c fc9bad7ed541b121382dc8458e57cdcee4532a4f
+
+Package: libdrm-tests
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 201
+Depends: libdrm2 (= 2.4.134-3+gems1), libc6 (>= 2.38), libdrm-amdgpu1 (>= 2.4.77)
+Filename: pool/stable/libdrm-tests_2.4.134-3+gems1_amd64.deb
+Size: 57692
+MD5sum: b7d2ff81d72b1c42a889f2c2e4e84509
+SHA1: 743d11b44273d22495eaf2e9830ac0d67cd04c21
+SHA256: e7aa4f070ac3c93b8031883740c55ee3b76469624bdffa187f90cf1771e9d170
+SHA512: 87e27f564bc910f469b9893b934c80524b62d7c17257c14e8110d381c113ba634e947cc1239b852dd47df2f080592d255dd0f939e7746e25cf7994c08f781004
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Testing tools from the libdrm project
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+ .
+ This package contains a variety of tools for testing from the libdrm project.
+
+Package: libdrm2-dbgsym
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 127
+Depends: libdrm2 (= 2.4.134-3+gems1)
+Filename: pool/stable/libdrm2-dbgsym_2.4.134-3+gems1_amd64.deb
+Size: 108260
+MD5sum: 66e83a580fe6e4ce23ad0415c4171c1c
+SHA1: c1d86f39b15abd1850fce6999bdf7c51a6bca9f8
+SHA256: a3e615fd87cdcddef1733fc306153d3550de06232bd3d3022e929ccef949b88f
+SHA512: 23e533d138479d6022f10eceb56072280285cd83e69337545398a7434f6042412c4971b9397e08a30f209817629b6bbf5438adfbb8351cd4dd22c91db1d7c96e
+Description: debug symbols for libdrm2
+Build-Ids: 0d998f4ffad97d6f1b570fa505d5ef6686eefa86
+
+Package: libdrm2
+Architecture: amd64
+Version: 2.4.134-3+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdrm
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 120
+Depends: libdrm-common (>= 2.4.134-3+gems1), libc6 (>= 2.38)
+Filename: pool/stable/libdrm2_2.4.134-3+gems1_amd64.deb
+Size: 40200
+MD5sum: 1e3740671051b687dd9424f69296441f
+SHA1: 2e7a0dd1aa268144794debd6200a390d6a0544ac
+SHA256: c7c108d66491e742b45e193a952d1f17a28ec459ae911ae9ada386bd3c36b699
+SHA512: 377129de1270af1ed05056e7fe40e7b46fecb09c4c5643b103db8947d75900bebbe0d924157c1cfa6313d624c24150533625acee8fe8f9bc5babded171f64464
+Homepage: https://gitlab.freedesktop.org/mesa/libdrm/
+Description: Userspace interface to kernel DRM services -- runtime
+ This library implements the userspace interface to the kernel DRM
+ services.  DRM stands for "Direct Rendering Manager", which is the
+ kernelspace portion of the "Direct Rendering Infrastructure" (DRI).
+ The DRI is currently used on Linux to provide hardware-accelerated
+ OpenGL drivers.
+ .
+ This package provides the runtime environment for libdrm.
+
+Package: libgpgme-dev-dbgsym
+Architecture: amd64
+Version: 2.3.1-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: gpgme1.0
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Installed-Size: 127
+Depends: libgpgme-dev (= 2.3.1-1+gems1)
+Filename: pool/stable/libgpgme-dev-dbgsym_2.3.1-1+gems1_amd64.deb
+Size: 86328
+MD5sum: e789e1885641c01244183473a66fc257
+SHA1: dabfc5bc0151cd630eb9e14545aaece3418deede
+SHA256: d1a018a696b0e4de321edcc2e375596696633ff891bf8ec3385b848dd91e5cee
+SHA512: 3fb13e60ba236faa8b6600aec178915819b58a2cd363a0655167cff3d91511c248b6c85400ecde8e7484aa74a0ec1b18ded516b9ab112b456f3749021b945796
+Description: debug symbols for libgpgme-dev
+Build-Ids: 125f5939d136121c6e16d5bb02a5eb0fe8b77c1a
+
+Package: libgpgme-dev
+Architecture: amd64
+Version: 2.3.1-1+gems1
+Priority: optional
+Section: libdevel
+Source: gpgme1.0
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Installed-Size: 1370
+Provides: libgpgme11-dev (= 2.3.1-1+gems1)
+Depends: libassuan-dev, libc6-dev, libgpg-error-dev, libgpgme45 (= 2.3.1-1+gems1), libassuan9 (>= 2.4.2), libc6 (>= 2.38), libgpg-error0 (>= 1.36)
+Breaks: libgpgme11-dev
+Replaces: libgpgme11-dev
+Filename: pool/stable/libgpgme-dev_2.3.1-1+gems1_amd64.deb
+Size: 578500
+MD5sum: c511deaddfa104e9290f6a8a57439033
+SHA1: b48ca2815e088e06d884d468056ff724e4178e2c
+SHA256: 28f6990dcda70ecb30d03f1be03b5c2e87bca3d596eafb86fade2be742dd7fd6
+SHA512: 08b8597e6984acc7ed99645a1d9b8eddf5ec9db2673d171c05216be809b948a0f10befcd7d1fd86df121ead9a49e33674262088bdfb210cdbced4014393cbdec
+Homepage: https://gnupg.org/software/gpgme/
+Description: GPGME - GnuPG Made Easy (development files)
+ GPGME is a wrapper library which provides a C API to access some of the
+ GnuPG functions, such as encrypt, decrypt, sign, verify, ...
+ .
+ This package contains the headers and other files needed to compile
+ against this library.
+
+Package: libgpgme45-dbgsym
+Architecture: amd64
+Version: 2.3.1-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: gpgme1.0
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Installed-Size: 481
+Depends: libgpgme45 (= 2.3.1-1+gems1)
+Filename: pool/stable/libgpgme45-dbgsym_2.3.1-1+gems1_amd64.deb
+Size: 446264
+MD5sum: 2b5dc8b8c51c42fc98503a9339b2b286
+SHA1: b005ad62281b84bb7e1edb865a4e6f5b780afe74
+SHA256: 671f58912b3fb03d4e256b65a1182bb08a695b89aa6e5b2e654afa03f8011968
+SHA512: 0ca7a25953df0fbb2a9af177d96fa64be42e7fa090afa87e3e2c5884b27d6b59024fdb19049fd413a4f202962f089368e5180ea9161fa9f5302d5b4c7fff8be9
+Description: debug symbols for libgpgme45
+Build-Ids: 2af3fa730f2a6e0283883a1a957459d75b6720cd
+
+Package: libgpgme45
+Architecture: amd64
+Version: 2.3.1-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: gpgme1.0
+Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
+Installed-Size: 597
+Depends: gnupg (>= 2.1.21-4) | gpg, libassuan9 (>= 2.4.2), libc6 (>= 2.38), libgpg-error0 (>= 1.50)
+Recommends: dirmngr, gpg-agent, gpg-wks-client, gpgsm
+Filename: pool/stable/libgpgme45_2.3.1-1+gems1_amd64.deb
+Size: 355220
+MD5sum: 247c0d68d204b16f2168af128ec3ec78
+SHA1: 0164099a824cb494cd91355d702d10e3864fb12b
+SHA256: 5d49c1617a2a05dffc5f39d7c9dae91ef9b56afa227908704b1c93cea6ec82f1
+SHA512: d081da63a714466d707327f571b76aba61e757956031860defbca65a83c178ca9f630db87938b518d37964150d5a79eef8e5ada459921be100f80c8d3b20582e
+Homepage: https://gnupg.org/software/gpgme/
+Description: GPGME - GnuPG Made Easy (library)
+ GPGME is a wrapper library which provides a C API to access some of the
+ GnuPG functions, such as encrypt, decrypt, sign, verify, ...
+ .
+ This package contains the library.
+
+Package: libgtk4-layer-shell-dev
+Architecture: amd64
+Version: 1.3.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: gtk4-layer-shell
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 90
+Depends: libgtk4-layer-shell0 (= 1.3.0-1+gems1), gir1.2-gtk4layershell-1.0 (= 1.3.0-1+gems1), gir1.2-gtk4sessionlock-1.0 (= 1.3.0-1+gems1)
+Filename: pool/stable/libgtk4-layer-shell-dev_1.3.0-1+gems1_amd64.deb
+Size: 13556
+MD5sum: 0f5bb048c459623c00e74310bbc9571c
+SHA1: ab91cce78c456ec46d8a94e7bb1a1695c8ed5b01
+SHA256: 458083c60dab63452b9f46a42f77d867cf959529d37f50f708b5ca3bb2cba78f
+SHA512: 6649688166e3815210f660ec604e8726a998a6eb8d6d7684100d0a0010165140b8ab96da65922afcfb72eded2253e40c857abe365f3cfc5bf77ddaf8a08e5a50
+Homepage: https://github.com/wmww/gtk4-layer-shell
+Description: GTK4 layer shell protocol library - development files
+ A library for using the Layer Shell and Session Lock Wayland protocols
+ with GTK4. It is compatible with C, C++ and languages using GObject
+ introspection or Vala bindings.
+ .
+ This package contains the headers, the pkg-config file, the GObject
+ introspection XML and the Vala API files.
+
+Package: libgtk4-layer-shell0-dbgsym
+Architecture: amd64
+Version: 1.3.0-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: gtk4-layer-shell
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 139
+Depends: libgtk4-layer-shell0 (= 1.3.0-1+gems1)
+Filename: pool/stable/libgtk4-layer-shell0-dbgsym_1.3.0-1+gems1_amd64.deb
+Size: 100336
+MD5sum: ae5acc55063ebae6a83833e580ad5436
+SHA1: 5160af3af1625cf13d0530ecd95f14a6ea3d6280
+SHA256: d160c2aae2adf45095dfd115a0bfd78b1b5523828c0ad7a8f12740c015aafe59
+SHA512: 925e56fa24feffd9e52e79fc374d7e838da4d6d240e65eae4ebc4706891e79e6cd0c27da72741eb207e4f529cfb7df5cd99afe70ec6b203c72d729cec4e924c3
+Description: debug symbols for libgtk4-layer-shell0
+Build-Ids: 0663a69566d6816b72816fecc2a06faa4465af11 42d51866e665c0cb07e4233af288eada6041d801
+
+Package: libgtk4-layer-shell0
+Architecture: amd64
+Version: 1.3.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: gtk4-layer-shell
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 119
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.80.0), libgtk-4-1 (>= 4.0.0), libwayland-client0 (>= 1.11.0)
+Filename: pool/stable/libgtk4-layer-shell0_1.3.0-1+gems1_amd64.deb
+Size: 27744
+MD5sum: 3a544376bedab1732e8e91aeed42edef
+SHA1: 2e4608b5732c45997abb9e9a04e556c24cd19968
+SHA256: fcc011e2a729f03e90b031bf3cc44dda576085a9f689bd395a352ee7cedaa439
+SHA512: dd154431574ffee5c1b84a7603e25b940d922a84c8bc9f9bfde95a104bcca9b4de5e282dbc96eec7d62307bb344619adf326b2388a89004928821506558b5b87
+Homepage: https://github.com/wmww/gtk4-layer-shell
+Description: GTK4 layer shell protocol library - shared library
+ A library for using the Layer Shell and Session Lock Wayland protocols
+ with GTK4. It can anchor windows to an edge or corner of the output,
+ stretch them across it, and build panels, notifications or lock screens.
+ .
+ This package contains the shared libraries and the LD_PRELOAD helper.
+
+Package: libinput-bin-dbgsym
+Architecture: amd64
+Version: 1.33.1-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: libinput
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 82
+Depends: libinput-bin (= 1.33.1-1+gems1)
+Filename: pool/stable/libinput-bin-dbgsym_1.33.1-1+gems1_amd64.deb
+Size: 35332
+MD5sum: e02bc92c4b67816d709f098d462f2083
+SHA1: ec16d44655d2e5ad61b3b1f895fd77a94f8ee7a3
+SHA256: 092993d9e2eb10168dd6d47b314363a851a7215e2d9a83293a5c9fb971824b34
+SHA512: c952946f88b158e9cd828373da54cbedce6565169a6bef2a7df43302759450f1b364e2782a76491483ff77a02f4045c7cc414c14f9d71d909bf666c67d3ea234
+Description: debug symbols for libinput-bin
+Build-Ids: 163d3cdc8f2d9f987b9fdcc2d67d0840283ed3bf 4ab4fd8a95d433dc07ad69b7f422fa63a0690c1c 7ee86e86a49598fcd3f60e9118a233a5478fa813
+
+Package: libinput-bin
+Architecture: amd64
+Version: 1.33.1-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: libinput
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 184
+Depends: libc6 (>= 2.38), libevdev2 (>= 1.10.0), libudev1 (>= 183), libwacom9 (>= 2.0.0)
+Filename: pool/stable/libinput-bin_1.33.1-1+gems1_amd64.deb
+Size: 31288
+MD5sum: 5c0c30592839d91859dbc5c3293c70ab
+SHA1: 8ae3e1b817cdaa6ab6b8e2a1c3d7c14a45db8ffd
+SHA256: 55bb32a0c6c678f3d6e669e7865e73539a0922c1eec859f1b033d4d9f0f3bbeb
+SHA512: 317a23345e4aa02974cab1a8e0773b69f9ca9fd80abe0cee719cdb583dbedd12a8d8bfad1b415490d4c0590138c88588682feffa4b7a43bc895fc166ac5e6bf8
+Homepage: https://www.freedesktop.org/wiki/Software/libinput/
+Description: input device management and event handling library - udev quirks
+ libinput is a library that handles input devices for display servers and
+ other applications that need to directly deal with input devices.
+ .
+ It provides device detection, device handling, input device event
+ processing and abstraction to minimize the amount of custom input
+ code the user of libinput needs to provide the common set of
+ functionality that users expect.
+ .
+ This package includes the udev quirks database and helpers.
+
+Package: libinput-dev
+Architecture: amd64
+Version: 1.33.1-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libinput
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 276
+Depends: libinput10 (= 1.33.1-1+gems1), libmtdev-dev (>= 1.1.0), libudev-dev, libevdev-dev (>= 1.10.0), libwacom-dev (>= 0.20)
+Filename: pool/stable/libinput-dev_1.33.1-1+gems1_amd64.deb
+Size: 40624
+MD5sum: 08dcc19b76faed4ed9ccd8b3602edce7
+SHA1: a71034bc69175c4fe3def23406425c5a8f74d861
+SHA256: 793bc71e517c7292a6ad987958f85b365101ccad9db306f0824541f5bfad5883
+SHA512: 437efc1441009fd49925b40d677392272d1623ebecb922bfe3ac106ae45f3e27e39f7faf937764fa90648b97837329de50879367cd56da4667c534e28f690334
+Homepage: https://www.freedesktop.org/wiki/Software/libinput/
+Description: input device management and event handling library - development files
+ libinput is a library that handles input devices for display servers and
+ other applications that need to directly deal with input devices.
+ .
+ It provides device detection, device handling, input device event
+ processing and abstraction to minimize the amount of custom input
+ code the user of libinput needs to provide the common set of
+ functionality that users expect.
+ .
+ This package includes the development headers.
+
+Package: libinput-tools-dbgsym
+Architecture: amd64
+Version: 1.33.1-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: libinput
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 1406
+Depends: libinput-tools (= 1.33.1-1+gems1)
+Filename: pool/stable/libinput-tools-dbgsym_1.33.1-1+gems1_amd64.deb
+Size: 935660
+MD5sum: f0d292bc859a6fce43046c53e2cdeba1
+SHA1: 65d2af99918f51162a9b7f8116d2bcdb294aa2b4
+SHA256: c758752905d3a620ad0b32cdd66721237cf9e42dcfd5fd87d177f44030318107
+SHA512: e72dbb338b99a585b23ae2014ef70e444c05d3bc29574d9f102cadecec30b794486c424903b6b9ef746d2cd7f4671d424cf42c1a39d133ceec84ce70b254d340
+Description: debug symbols for libinput-tools
+Build-Ids: 215b9b32cd884113912aa871d899dc11dd628beb 4b95ccc38b1d1ba2b246222199f19a940448f2ac 4c034f55e352f7682e0d2f7c71d7ec05ec578349 67dd203cad0a97349b95362fb34e6a79183ccfd9 6c7240478db40fc501be6eb6fb972be751797679 7c1b9c599aa8d7e522403dd89a08310617b4a26a 7c455aa39e7078a4af8ebe73e4f016fa364f99d0 8c79d97009e3cd65eb55e66aa51ad10ac0438b86 b0f7f663a15df539c5ae586913336221c0473f00 b32438994015b30beb508abe305c1dd3f0c82f6c f24d94eb9c1cc6ec045dc92bdd292157ace573e5
+
+Package: libinput-tools
+Architecture: amd64
+Version: 1.33.1-1+gems1
+Multi-Arch: allowed
+Priority: optional
+Section: libdevel
+Source: libinput
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 1151
+Depends: libinput10 (= 1.33.1-1+gems1), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libevdev2 (>= 1.10.0), libglib2.0-0t64 (>= 2.30.0), libgtk-3-0t64 (>= 3.19.12), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libx11-6, python3, python3-libevdev, python3-pyudev
+Filename: pool/stable/libinput-tools_1.33.1-1+gems1_amd64.deb
+Size: 176156
+MD5sum: f6caa5039e0e34ae68aeb150a0229266
+SHA1: c18ef9199c02ee1270e38f846c2fed3b63216a89
+SHA256: 9d1803d68413f1c91238c3d982e47a19375e852fa95636ff006ff53ba3845474
+SHA512: 52745f6748b832bd028d5cb2a702cc627a2be9c707ee1b7c610e40095e0cc2e301e0f037d1b88c306828de54df1a416600afa8a06165670d8cf4506910564a01
+Homepage: https://www.freedesktop.org/wiki/Software/libinput/
+Description: input device management and event handling library - command line tools
+ libinput is a library that handles input devices for display servers and
+ other applications that need to directly deal with input devices.
+ .
+ It provides device detection, device handling, input device event
+ processing and abstraction to minimize the amount of custom input
+ code the user of libinput needs to provide the common set of
+ functionality that users expect.
+ .
+ This package includes the command line tools.
+
+Package: libinput10-dbgsym
+Architecture: amd64
+Version: 1.33.1-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libinput
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 742
+Depends: libinput10 (= 1.33.1-1+gems1)
+Filename: pool/stable/libinput10-dbgsym_1.33.1-1+gems1_amd64.deb
+Size: 661792
+MD5sum: 028fed5e265cfecd29ffd7f66d085770
+SHA1: a7ee435d08496c9e66fbf6a05a6cc17e447c1dbc
+SHA256: 5e69df7e907da457202006b4863efbefcfbfd0465e9455920a1f06156dc130c6
+SHA512: 52a647bff61df603582ccc66d0481984e03f3f5800930b024f7c544f1939aef22d5482060d3df19c5037ec744fca94abf1ed32b2b892e6989aa029f523e91d94
+Description: debug symbols for libinput10
+Build-Ids: 2292e7be99d9c27874c1b2cf18cf030265b8e488
+
+Package: libinput10
+Architecture: amd64
+Version: 1.33.1-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libinput
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 496
+Depends: libc6 (>= 2.38), libevdev2 (>= 1.10.0), libmtdev1t64 (>= 1.1.0), libudev1 (>= 183), libwacom9 (>= 2.18.0), libinput-bin (>= 1.33.1-1+gems1)
+Filename: pool/stable/libinput10_1.33.1-1+gems1_amd64.deb
+Size: 166384
+MD5sum: 8daef2b9b693166de3147fb158aba17b
+SHA1: b3efbcc4f2f1fbcc8f60f1efdce814f06b1f556f
+SHA256: 57c1e64e2a352fe181a0a8bec598e52dda184f88c3caec2b342c5684c55ef0b9
+SHA512: 7a623377f42ff3ceb0638258d7830d18d05cadd0e9a44cebe4c23d33fc9ef03a4cbf28f205d871affb416906757182fdc379000f8d9608e83de76a3bc859563a
+Homepage: https://www.freedesktop.org/wiki/Software/libinput/
+Description: input device management and event handling library - shared library
+ libinput is a library that handles input devices for display servers and
+ other applications that need to directly deal with input devices.
+ .
+ It provides device detection, device handling, input device event
+ processing and abstraction to minimize the amount of custom input
+ code the user of libinput needs to provide the common set of
+ functionality that users expect.
+ .
+ This package includes the shared library.
+
+Package: libostree-1-1-dbgsym
+Architecture: amd64
+Version: 2026.7-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ostree
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 1598
+Depends: libostree-1-1 (= 2026.7-1+gems1)
+Filename: pool/stable/libostree-1-1-dbgsym_2026.7-1+gems1_amd64.deb
+Size: 1500940
+MD5sum: 31066ddb30bbe04c53d9e2ada5584e33
+SHA1: 91f15a8c54756f9a60b40dedac9af62d60e1e43c
+SHA256: 4318c580e03231d9ed8c6978ba54d07aca58d703a45efd7074afa29148d722e8
+SHA512: 8af9b0b6492d695f4a047e71727aa18b3e63399e25dcda3c6962f326e9c6095522e4de52cbea77b458936d41fcce45a2f11f937648170272757d4ba30c7552d8
+Description: debug symbols for libostree-1-1
+Build-Ids: 74307706b514733af5e9bdd77261b952573002ec
+
+Package: libostree-1-1
+Architecture: amd64
+Version: 2026.7-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ostree
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 1093
+Depends: libarchive13t64 (>= 3.2.1), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libavahi-glib1 (>= 0.6.16), libc6 (>= 2.36), libcomposefs1 (>= 1.0.8), libcurl4t64 (>= 7.16.3), libglib2.0-0t64 (>= 2.83.0), libgpg-error0 (>= 1.14), libgpgme45 (>= 2.2.0), liblzma5 (>= 5.1.1alpha+20120614), libselinux1 (>= 3.1~), libsystemd0, zlib1g (>= 1:1.1.4)
+Filename: pool/stable/libostree-1-1_2026.7-1+gems1_amd64.deb
+Size: 371140
+MD5sum: 99d8000e8e66361462b31ec01d73ddac
+SHA1: 6258a729eb9eb4729182f0cf78bc85639f2d443e
+SHA256: 754cbe11f163386a2f90b31bfb60810cb95b7066f79041f8d4a6f48b3b0f9227
+SHA512: 81763108c64c76764a367f84d20b736bfa220a8467d5218102ca9e90973f8fb34c98925d893973ca4887b4814cf5186389fc48fcc390465a91cbb235535e3d3c
+Homepage: https://github.com/ostreedev/ostree/
+Description: content-addressed filesystem for operating system binaries (library)
+ libostree is a library for managing bootable, immutable, versioned
+ filesystem trees. It is like git in that it checksums individual files
+ and has a content-addressed object store; unlike git, it "checks out"
+ the files using hardlinks into an immutable directory tree. This
+ can be used to provide atomic upgrades with rollback, history and
+ parallel-installation, particularly useful on "fixed purpose" systems
+ such as embedded devices. It is also used by the Flatpak application
+ runtime system.
+ .
+ This package contains the shared library.
+
+Package: libostree-dev
+Architecture: amd64
+Version: 2026.7-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: ostree
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 1151
+Provides: gir1.2-ostree-1.0-dev (= 2026.7-1+gems1)
+Depends: gir1.2-ostree-1.0 (= 2026.7-1+gems1), libarchive-dev, libavahi-client-dev, libavahi-glib-dev, libcomposefs-dev, libcurl4-openssl-dev | libcurl-dev, libglib2.0-dev, libgpg-error-dev, libgpgme-dev, liblzma-dev, libostree-1-1 (= 2026.7-1+gems1), libselinux-dev, libsystemd-dev, pkgconf, zlib1g-dev, gir1.2-gio-2.0-dev
+Suggests: libostree-doc
+Filename: pool/stable/libostree-dev_2026.7-1+gems1_amd64.deb
+Size: 107944
+MD5sum: b7c57a872439f53225510d17f5d3eee8
+SHA1: f840b4357c21b4d70024404afd1e3257f62228a8
+SHA256: fc6958c7b2d5a0db7cf33c23ec35f325b32a0c82ddaa9cc268f3f1eb819905e3
+SHA512: 8531c0d03d8275d53b4a96b4a9c6d27a547fa94f96cc89681b7eb8c2f49a56ab13b11b65af1d18383ecce19d4816e3a2594ce8b24003c441948d4e903ea68149
+Homepage: https://github.com/ostreedev/ostree/
+Description: Development files for the libostree library
+ libostree is a library for managing bootable, immutable, versioned
+ filesystem trees. It is like git in that it checksums individual files
+ and has a content-addressed object store; unlike git, it "checks out"
+ the files using hardlinks into an immutable directory tree. This
+ can be used to provide atomic upgrades with rollback, history and
+ parallel-installation, particularly useful on "fixed purpose" systems
+ such as embedded devices. It is also used by the Flatpak application
+ runtime system.
+ .
+ This package contains development headers and the pkg-config file for
+ libostree.
+
+Package: libostree-doc
+Architecture: all
+Version: 2026.7-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: ostree
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 1689
+Filename: pool/stable/libostree-doc_2026.7-1+gems1_all.deb
+Size: 118740
+MD5sum: 57afa119f0c1af80fc994ce82929def0
+SHA1: e09b0aea9e477c016fc988e83c019cb8ecb5dfa7
+SHA256: 7d3d54fb580e42511402cd9351eb4d0ab52d8db823334deff72eed1be36366c1
+SHA512: 0a87e9eff876ec079108c924eac3d5bdc5756b520b69142e983bdaf688a0d1727d3ede439accd65cd28a71d3b144e0e8a17ebfff9a467608b9946b55d600f9f5
+Homepage: https://github.com/ostreedev/ostree/
+Description: Development documentation for the libostree library
+ libostree provides a library and tools for managing bootable, immutable,
+ versioned filesystem trees. See the ostree package's description for
+ more details.
+ .
+ This package contains development documentation for libostree.
+
+Package: libpixman-1-0-dbgsym
+Architecture: amd64
+Version: 0.46.4-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: pixman
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 1821
+Depends: libpixman-1-0 (= 0.46.4-1+gems1)
+Filename: pool/stable/libpixman-1-0-dbgsym_0.46.4-1+gems1_amd64.deb
+Size: 1795068
+MD5sum: d80dbb6231849be07381fd72ecdb4291
+SHA1: 1732fc54af3afbc11b9af09e297918077c06ca02
+SHA256: 17ab16e39de4e2223264498abc1083852482325d7e01e61d3543ce2f2c7854de
+SHA512: 4c632f4c37054173febe454a13d0d94e50590399743c2e4ef321c8f387a9a8126030a8618f979ee3a75c50c929f942eea8872c032c5f07b0eb6b23d7a56a0ae6
+Description: debug symbols for libpixman-1-0
+Build-Ids: 73bf52ad7f2cabdec9e89bcd60fb8b089029c007
+
+Package: libpixman-1-0
+Architecture: amd64
+Version: 0.46.4-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: pixman
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 753
+Depends: libc6 (>= 2.29)
+Filename: pool/stable/libpixman-1-0_0.46.4-1+gems1_amd64.deb
+Size: 261632
+MD5sum: 0e2250c6f18ad51a1d8a28f5bcab4ed8
+SHA1: f20c72cddb4f9d74a0f3609578b36cbc9cd21c07
+SHA256: 5f41c43ee687b2ccffdd7665555564a738f82f6f38e944aacf96b7c2ee38a8a7
+SHA512: 72dd0dcb400fdd95a866861dbc32d2fbfe57a21b97c20c26ad4419bc0dbd4d5edc6a70075b6baf7b38662b4954127c95089496d7bab535a256acc8a36890b3d1
+Homepage: http://pixman.org/
+Description: pixel-manipulation library for X and cairo
+ A library for manipulating pixel regions -- a set of Y-X banded
+ rectangles, image compositing using the Porter/Duff model
+ and implicit mask generation for geometric primitives including
+ trapezoids, triangles, and rectangles.
+
+Package: libpixman-1-dev
+Architecture: amd64
+Version: 0.46.4-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: pixman
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 74
+Depends: libpixman-1-0 (= 0.46.4-1+gems1)
+Filename: pool/stable/libpixman-1-dev_0.46.4-1+gems1_amd64.deb
+Size: 11992
+MD5sum: 50788a785d199270bdd97e96fcf8e9cf
+SHA1: 859302617c8e190f332909cc5f020b9062ad1a83
+SHA256: 31fa0f7bf768e24414469cca49535a4eec69ab48982e0f4e72d40c49e04a018f
+SHA512: 3cfeb107b26e2aedd9c7bb1fb06ca9b97d21fd164cda717f850e0fdeeef087145911fd68f7827c72406879c2194c83668f07cd44aadf7b239db368b67819ef7c
+Homepage: http://pixman.org/
+Description: pixel-manipulation library for X and cairo (development files)
+ Development libraries, header files and documentation needed by
+ programs that want to compile with the Cairo/X pixman library.
+
+Package: libwacom-bin-dbgsym
+Architecture: amd64
+Version: 2.20.0-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: libwacom
+Maintainer: Timo Aaltonen <tjaalton@debian.org>
+Installed-Size: 57
+Depends: libwacom-bin (= 2.20.0-1+gems1)
+Breaks: libwacom2-dbg (<< 1.1-2~)
+Replaces: libwacom2-dbg (<< 1.1-2~)
+Filename: pool/stable/libwacom-bin-dbgsym_2.20.0-1+gems1_amd64.deb
+Size: 21404
+MD5sum: c614f215cbac7c132ffe2b5e515f88f5
+SHA1: fd0b0ed806494ad741ff403ad8d62ee3d0f2f6c0
+SHA256: f03001d06131bf09d7e745a644a6a5149a575fe5fccdc02b98306d884b3ca3db
+SHA512: 2463612575092fb4af8dc6a18cdfbd70b4060bbf6598d2fb2bb5b35c677ddf66bc817c61110239ffe86bd924a38f7cfdd62db8b33f034f71df096a27875ff58d
+Description: debug symbols for libwacom-bin
+Build-Ids: 59f2dc7bb48edb764c4bb971ffb95740fabb81f0 bf289be119b8a52cc1e0db219adf6044379d6ebf
+
+Package: libwacom-bin
+Architecture: amd64
+Version: 2.20.0-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: libwacom
+Maintainer: Timo Aaltonen <tjaalton@debian.org>
+Installed-Size: 72
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.28.0), libgudev-1.0-0 (>= 146), libwacom9 (>= 2.14.0), python3:any, python3-libevdev, python3-pyudev
+Filename: pool/stable/libwacom-bin_2.20.0-1+gems1_amd64.deb
+Size: 17404
+MD5sum: 9406bf6446cf04a890a66662c9c7983d
+SHA1: 9e24bc1b4f1d6327d42efef9f9aefc3d1f86cdf9
+SHA256: d828cb6473c31d971fad313afa85c1ba37f8094c955d0d7ef4cf900842340c6b
+SHA512: 65f09c1cbb516c472576aa4e4c4641524c7875b54b332c2cdfb1582adc8a5fe7db9411a6d2b0156d97cf39e5fb7fdcca997672d7aaecadfa7eacbd9b138a4ad5
+Description: Wacom model feature query library -- binaries
+ libwacom is a library to identify wacom tablets and their model-specific
+ features. It provides easy access to information such as "is this a built-in
+ on-screen tablet", "what is the size of this model", etc.
+ .
+ This package contains the utilities which are used by the libraries.
+
+Package: libwacom-common
+Architecture: all
+Version: 2.20.0-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: libwacom
+Maintainer: Timo Aaltonen <tjaalton@debian.org>
+Installed-Size: 1961
+Filename: pool/stable/libwacom-common_2.20.0-1+gems1_all.deb
+Size: 120504
+MD5sum: 0fdeee4cb08f35e55313ad5b83a7ece5
+SHA1: 37826842c5be777023fc9c68ec31a8bc1dff96b7
+SHA256: a445bd520e0f6910c2a1724f1c0e5e42a5e444b7e4c159c99ca356dbba0a7b92
+SHA512: fe448c081a23fffd20b2600b9985b05636ee37f0b0dbffbb71afb3c1e939e7402de001b85f2b40e0d8c8bd51855ff6f03833a2adb589296e26995c03180dd5a3
+Description: Wacom model feature query library (common files)
+ libwacom is a library to identify wacom tablets and their model-specific
+ features. It provides easy access to information such as "is this a built-in
+ on-screen tablet", "what is the size of this model", etc.
+ .
+ This package contains common data files for libwacom.
+
+Package: libwacom-dev
+Architecture: amd64
+Version: 2.20.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libwacom
+Maintainer: Timo Aaltonen <tjaalton@debian.org>
+Installed-Size: 53
+Depends: libwacom9 (= 2.20.0-1+gems1), libevdev-dev, libglib2.0-dev, libgudev-1.0-dev
+Recommends: pkgconf
+Filename: pool/stable/libwacom-dev_2.20.0-1+gems1_amd64.deb
+Size: 11592
+MD5sum: 640d9b2fb4c108028d20fbe980a301f9
+SHA1: c712cb552e484625b540da8fbce9954bb9cf670e
+SHA256: 7867b699fdb50665c56d3321e952c607fb9341ddeebd181ee0398393039d25a7
+SHA512: b0d3328f68ac0ecf71fca6e03c7c7c03d69e5bcbc3e85d49431e34798c070d8dae952abdaa215adf09b6bf5e863c0698c4912973e11bedac2ebe30fcad69122a
+Description: Wacom model feature query library (development files)
+ libwacom is a library to identify wacom tablets and their model-specific
+ features. It provides easy access to information such as "is this a built-in
+ on-screen tablet", "what is the size of this model", etc.
+ .
+ This package contains the development files for libwacom.
+
+Package: libwacom9-dbgsym
+Architecture: amd64
+Version: 2.20.0-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libwacom
+Maintainer: Timo Aaltonen <tjaalton@debian.org>
+Installed-Size: 94
+Depends: libwacom9 (= 2.20.0-1+gems1)
+Breaks: libwacom2-dbg (<< 1.1-2~)
+Replaces: libwacom2-dbg (<< 1.1-2~)
+Filename: pool/stable/libwacom9-dbgsym_2.20.0-1+gems1_amd64.deb
+Size: 74540
+MD5sum: cd62ab28593ce10973aff15930cc66a3
+SHA1: 86d4871be2f6a274905d4b8e3bca43c3f6179824
+SHA256: 7ded7fdf4eb0ebeaf811cef571397b722e7960b15ef9f00c6022f807bde9dc38
+SHA512: a7ad8317a2a7746074eddb13164b93de9809120bb874925cb160659ab593e12081e6a8b4133cdbc52b89dbf59cfc00be96344e714d8d9bce703998e6f40c80ef
+Description: debug symbols for libwacom9
+Build-Ids: 20583aa5c7427559cb3c9934417071b38585a3ec
+
+Package: libwacom9
+Architecture: amd64
+Version: 2.20.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libwacom
+Maintainer: Timo Aaltonen <tjaalton@debian.org>
+Installed-Size: 88
+Depends: libc6 (>= 2.38), libevdev2 (>= 1.6.901), libglib2.0-0t64 (>= 2.68.0), libgudev-1.0-0 (>= 146), libwacom-common
+Suggests: libwacom-bin (= 2.20.0-1+gems1)
+Filename: pool/stable/libwacom9_2.20.0-1+gems1_amd64.deb
+Size: 27352
+MD5sum: b0b74648b52a0f442a949c590aa307ce
+SHA1: bdb8e9444613ae6bde1d409c6dfd71a97c196347
+SHA256: c7c9d98ebaa0e9b08456bd55a14be20b6b833aea8f46c0ffd07cd65bd390ba10
+SHA512: d3f7f346bb73b55cb8d07a38a497c07fda9e64c50a5ad6e5984c099625863220f5b6e011a4ca0434ff48190cd8d12fb195a8f78fdf4b43f271dac9e50e3a3fc5
+Description: Wacom model feature query library
+ libwacom is a library to identify wacom tablets and their model-specific
+ features. It provides easy access to information such as "is this a built-in
+ on-screen tablet", "what is the size of this model", etc.
+
+Package: libwayland-bin-dbgsym
+Architecture: amd64
+Version: 1.26.0-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 93
+Depends: libwayland-bin (= 1.26.0-1+gems1)
+Filename: pool/stable/libwayland-bin-dbgsym_1.26.0-1+gems1_amd64.deb
+Size: 63032
+MD5sum: e93afef2df29749835fdae2ef51d9295
+SHA1: abed647c4f1fa88a6185b0ff1fbfe6a31ea01357
+SHA256: 091660f7804ebb57fb64c685563e07f3ca6441c8868aa4fac56409941eb72d04
+SHA512: 1ecdd403749aa8618ae7b9a921d4b3dfd46e5a3f45cb0ff7141ef1c2bc596a29b40c9ef6c0faa204781fc32a8adc309c209a619c5a2daa1388e1733682e32ccc
+Description: debug symbols for libwayland-bin
+Build-Ids: 2add0793dfee3475d72001ba5d4cbd29f2030c4e
+
+Package: libwayland-bin
+Architecture: amd64
+Version: 1.26.0-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: libdevel
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 68
+Depends: libc6 (>= 2.34), libexpat1 (>= 2.0.1), libxml2-16 (>= 2.14.1)
+Filename: pool/stable/libwayland-bin_1.26.0-1+gems1_amd64.deb
+Size: 22436
+MD5sum: bd69e84cc30d44347255aaddd7b61707
+SHA1: fb965de717119382d27336495031be4fde4b7fb9
+SHA256: 786b5383afa67cf67b544fc2a76b92cb275a5131d2c1628bb4a1e7d9ccd35a53
+SHA512: 1690319019dd30db89e171bc2e7008d5ce3b8c3a518114641b95429fca7521e4184fdb185afad145319e2c0fe38c9aa543032b3d6c2378e65843e4c8df1ecbdb
+Homepage: https://wayland.freedesktop.org/
+Description: wayland compositor infrastructure - binary utilities
+ Wayland is a protocol for a compositor to talk to its clients as well
+ as a C library implementation of that protocol. The compositor can be
+ a standalone display server running on Linux kernel modesetting and
+ evdev input devices, an X application, or a wayland client
+ itself. The clients can be traditional applications, X servers
+ (rootless or fullscreen) or other display servers.
+ .
+ This package contains the development binary utilities
+
+Package: libwayland-client0-dbgsym
+Architecture: amd64
+Version: 1.26.0-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 89
+Depends: libwayland-client0 (= 1.26.0-1+gems1)
+Filename: pool/stable/libwayland-client0-dbgsym_1.26.0-1+gems1_amd64.deb
+Size: 69748
+MD5sum: 558a8fae2b9eeb30d8527c55ce122274
+SHA1: 388f10a70578f54a1af43a9f10406947fd2c733f
+SHA256: c4a93e82407b8c4cece4a5a0cfec9909aa23c9fa6eec490bb36773d9faa9172b
+SHA512: 950979fb3a36a43a405775766f6cd3b583d25c2957dbc5ed24aca6f0b661854bad18ddc711a4d9992b9be3186f4c65869832f2b9dbd5cd306dd40b09e13bb884
+Description: debug symbols for libwayland-client0
+Build-Ids: ad74ca808612f02765a596e70e34048132992342
+
+Package: libwayland-client0
+Architecture: amd64
+Version: 1.26.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 99
+Depends: libc6 (>= 2.38), libffi8 (>= 3.4)
+Filename: pool/stable/libwayland-client0_1.26.0-1+gems1_amd64.deb
+Size: 30244
+MD5sum: 1eb115772464d4d3f3b81e5aa4481e45
+SHA1: 2745e99f4629eea08a2636c873d6f4c103fcb2e2
+SHA256: f813d78d2441bf0593fa086ad28cc96464da762a43003413c7a4bbe70a448736
+SHA512: e81dbb67d2580f88a17aa5876f4175c3ec34a1021c84e9aefc657c5fed91439eac9ff1786c94a08ac3b4732334ab593f2ed51f9331e9531dc5c575ba99066c58
+Homepage: https://wayland.freedesktop.org/
+Description: wayland compositor infrastructure - client library
+ Wayland is a protocol for a compositor to talk to its clients as well
+ as a C library implementation of that protocol. The compositor can be
+ a standalone display server running on Linux kernel modesetting and
+ evdev input devices, an X application, or a wayland client
+ itself. The clients can be traditional applications, X servers
+ (rootless or fullscreen) or other display servers.
+ .
+ This package ships the library that implements the client side of
+ the Wayland protocol.
+
+Package: libwayland-cursor0-dbgsym
+Architecture: amd64
+Version: 1.26.0-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 37
+Depends: libwayland-cursor0 (= 1.26.0-1+gems1)
+Filename: pool/stable/libwayland-cursor0-dbgsym_1.26.0-1+gems1_amd64.deb
+Size: 23480
+MD5sum: 54cf67a1d28d8aef9916cb5c9b310b67
+SHA1: b22a147974d2c6e7d46b2eba3ba6c48218680b5e
+SHA256: c7e446b2e63601bbd45ce2a573f502203bf64ce9a7fb82e319633af80881fa86
+SHA512: f1754f44b9edaa7a84967d42f87799ca19cfa783d950f61a8d20f85020d761a9aaa3abe6557821dafc2654c18dbda222291589b58b1a3e9ea0d163a59f203696
+Description: debug symbols for libwayland-cursor0
+Build-Ids: f35f83aae25e382e2ee367dd5cc1359c13dc23ea
+
+Package: libwayland-cursor0
+Architecture: amd64
+Version: 1.26.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 51
+Depends: libc6 (>= 2.28), libwayland-client0 (>= 1.20.0)
+Filename: pool/stable/libwayland-cursor0_1.26.0-1+gems1_amd64.deb
+Size: 12448
+MD5sum: b8594d4685863da0bbabac228034f705
+SHA1: 947194c0ded163b5cc1c06571911c7feba9af058
+SHA256: b4e63e04054afbc2b11bf5664b55803327f85956f5cdd35298d3efa65d74da66
+SHA512: 6c64bcbc0507f64121fcd1ade2482fa01fd9394a11a71af92a8eb05fba90d0a7b7a609c33d56cf5ce0f97f3247c563e4f8e0842b1f437f9573348f8b7e8326d8
+Homepage: https://wayland.freedesktop.org/
+Description: wayland compositor infrastructure - cursor library
+ Wayland is a protocol for a compositor to talk to its clients as well
+ as a C library implementation of that protocol. The compositor can be
+ a standalone display server running on Linux kernel modesetting and
+ evdev input devices, an X application, or a wayland client
+ itself. The clients can be traditional applications, X servers
+ (rootless or fullscreen) or other display servers.
+ .
+ This package ships a helper library to manage cursors.
+
+Package: libwayland-dev
+Architecture: amd64
+Version: 1.26.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 664
+Depends: libwayland-client0 (= 1.26.0-1+gems1), libwayland-server0 (= 1.26.0-1+gems1), libwayland-cursor0 (= 1.26.0-1+gems1), libwayland-egl1 (= 1.26.0-1+gems1), libwayland-bin (= 1.26.0-1+gems1), libffi-dev
+Suggests: libwayland-doc
+Filename: pool/stable/libwayland-dev_1.26.0-1+gems1_amd64.deb
+Size: 78700
+MD5sum: 15563c2684ba5ceee05d3d8341fdc85a
+SHA1: e484fcdb051619c24d7d58504b9cf401eb41f48c
+SHA256: 5cddfde658e882d2768fbd0faf73933fd693fc7ee7bf13c570417e96422e8c54
+SHA512: 1d52c0b680da7b8f74b1c806ecb126798d1122a5028279da58bb8db4aebd133581e7133c5268551958bf5f3d96647711d67eb863dacaa230a8d4a8da85d140a2
+Homepage: https://wayland.freedesktop.org/
+Description: wayland compositor infrastructure - development files
+ Wayland is a protocol for a compositor to talk to its clients as well
+ as a C library implementation of that protocol. The compositor can be
+ a standalone display server running on Linux kernel modesetting and
+ evdev input devices, an X application, or a wayland client
+ itself. The clients can be traditional applications, X servers
+ (rootless or fullscreen) or other display servers.
+ .
+ This package contains the development headers for the Wayland libraries.
+ Non-developers likely have little use for this package.
+
+Package: libwayland-doc
+Architecture: all
+Version: 1.26.0-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 2326
+Filename: pool/stable/libwayland-doc_1.26.0-1+gems1_all.deb
+Size: 609612
+MD5sum: 9313ab8b2c58d46afd845031288ba91d
+SHA1: cdc92154718c1c5d5f31cbfb926a619b93e3897e
+SHA256: d0db1dd8e857b644fe4775e77f22e7f2c5c0e8ebaf48b710779ed400c391e97b
+SHA512: 99c878cdb3ee8406cddb83421abe8c1ca74f82222e6375326dc9f0f4915df6e7d3e1bf259cdfa973ab6e0ed8269d1369f1c0c7fe0557511b53da499054e7e31b
+Homepage: https://wayland.freedesktop.org/
+Description: wayland compositor infrastructure - documentation files
+ Wayland is a protocol for a compositor to talk to its clients as well
+ as a C library implementation of that protocol. The compositor can be
+ a standalone display server running on Linux kernel modesetting and
+ evdev input devices, an X application, or a wayland client
+ itself. The clients can be traditional applications, X servers
+ (rootless or fullscreen) or other display servers.
+ .
+ This package contains the documentation for the Wayland libraries.
+ Non-developers likely have little use for this package.
+
+Package: libwayland-egl-backend-dev
+Architecture: amd64
+Version: 1.26.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 17
+Filename: pool/stable/libwayland-egl-backend-dev_1.26.0-1+gems1_amd64.deb
+Size: 5260
+MD5sum: 72f4692b18cda4a63a0d0fb7762da600
+SHA1: 9d168cc2969d82c494e4dcef37c9932b2e4b3882
+SHA256: ab52dd9323d533a554472649355b373c62d1fb8ffa162ae0f4100e0c95ef4e53
+SHA512: 9f5e42cb77b321f57f1dd00b37a77aa7500fe77b1ea4f55e08043a0575bfa856dd6d9097d40155f45206454f5a580a3ec85aeea5ab3e1fa6e275df15a19b807d
+Homepage: https://wayland.freedesktop.org/
+Description: wayland compositor infrastructure - EGL backend development files
+ Wayland is a protocol for a compositor to talk to its clients as well
+ as a C library implementation of that protocol. The compositor can be
+ a standalone display server running on Linux kernel modesetting and
+ evdev input devices, an X application, or a wayland client
+ itself. The clients can be traditional applications, X servers
+ (rootless or fullscreen) or other display servers.
+ .
+ This package contains the development headers for the Wayland EGL backend.
+
+Package: libwayland-egl1-dbgsym
+Architecture: amd64
+Version: 1.26.0-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 17
+Depends: libwayland-egl1 (= 1.26.0-1+gems1)
+Filename: pool/stable/libwayland-egl1-dbgsym_1.26.0-1+gems1_amd64.deb
+Size: 3732
+MD5sum: 90b2a8a2ef7e6acfb29cab2aac0f6a3f
+SHA1: b99760a2368e7023a53c8296bef9e0309ba9a46d
+SHA256: ae3e218814f4802e3cedab20cfdb000d841cad54e6fa4dfa7173a6b174bf4efa
+SHA512: c476bf2205a8dc1e0eb2883f0a5fe90859f62b298a2a15593e41ac82a03bb80b87c6ff81c014c1102d994c1cbfff5fe54489f8453c609969f6c1ffade0a2517f
+Description: debug symbols for libwayland-egl1
+Build-Ids: fac8798e472e10de4b91655437b575ddea70db47
+
+Package: libwayland-egl1
+Architecture: amd64
+Version: 1.26.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 31
+Depends: libc6 (>= 2.2.5)
+Filename: pool/stable/libwayland-egl1_1.26.0-1+gems1_amd64.deb
+Size: 6404
+MD5sum: 9ad584641cf290e554246d36fbce7bee
+SHA1: 7c644c1683619dd8da0388655b444013a3283cb8
+SHA256: fad0abad922aea18bfa5ae47065eb61e455f8c5fcfa703228b58d86a90ad728f
+SHA512: 799e5210b53fc9fc43b790dbaa4e6d914edd16d9d272dd552a9de8d1e113d218eac7aac1bc1ff59c1c038b2322784a2e7298fda0b460eee440e584d2d9a10ef6
+Homepage: https://wayland.freedesktop.org/
+Description: wayland compositor infrastructure - EGL library
+ Wayland is a protocol for a compositor to talk to its clients as well
+ as a C library implementation of that protocol. The compositor can be
+ a standalone display server running on Linux kernel modesetting and
+ evdev input devices, an X application, or a wayland client
+ itself. The clients can be traditional applications, X servers
+ (rootless or fullscreen) or other display servers.
+ .
+ This package ships the library that implements the Wayland EGL platform
+ of the Wayland protocol.
+
+Package: libwayland-server0-dbgsym
+Architecture: amd64
+Version: 1.26.0-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 119
+Depends: libwayland-server0 (= 1.26.0-1+gems1)
+Filename: pool/stable/libwayland-server0-dbgsym_1.26.0-1+gems1_amd64.deb
+Size: 95692
+MD5sum: e522cc6a5bf60ac4b8a8cc90323a3edc
+SHA1: 4023933823f91ff3169893de329e4d1919f6cbb7
+SHA256: 5e256dbc049207ea340c0a2f833b62eee110edc1af457c0576d7aab210fb14bc
+SHA512: 0bf759243aba43da0a8f7e7c97c04c51956459dc7f6bd7df2837f4b2dde634f7b46bb7c8e47224de5c9101e048a4aa78090b6424126eaeb8220c584902f051b2
+Description: debug symbols for libwayland-server0
+Build-Ids: 093526f380c01da69a50f834c192186b72fe0394
+
+Package: libwayland-server0
+Architecture: amd64
+Version: 1.26.0-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: wayland
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 117
+Depends: libc6 (>= 2.38), libffi8 (>= 3.4)
+Filename: pool/stable/libwayland-server0_1.26.0-1+gems1_amd64.deb
+Size: 37048
+MD5sum: 601494548df77b4f50983bd7850eefe0
+SHA1: a45c1c74846fee2ca1a33bc506fd44cfb593f444
+SHA256: c0c84d873c4bf89306c2342b9ad384b8a1b62a86f17ecdf1ab6360817d2bb20b
+SHA512: 0f653abb809c230890848b10cc0d1fcb4ac7e409cfd9af5d0cbd002ea5590929ee5b475480c45ed24ca9d8076af4de92333d7995fa64e1a2c926253e45e31632
+Homepage: https://wayland.freedesktop.org/
+Description: wayland compositor infrastructure - server library
+ Wayland is a protocol for a compositor to talk to its clients as well
+ as a C library implementation of that protocol. The compositor can be
+ a standalone display server running on Linux kernel modesetting and
+ evdev input devices, an X application, or a wayland client
+ itself. The clients can be traditional applications, X servers
+ (rootless or fullscreen) or other display servers.
+ .
+ This package ships the library that implements the server side of
+ the Wayland protocol.
+
+Package: libwlroots-0.20-dbgsym
+Architecture: amd64
+Version: 0.20.2-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: wlroots
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 1712
+Depends: libwlroots-0.20 (= 0.20.2-1+gems1)
+Filename: pool/stable/libwlroots-0.20-dbgsym_0.20.2-1+gems1_amd64.deb
+Size: 1495504
+MD5sum: 7cd8c8bd3018d94d8d17d258aa47f63f
+SHA1: 64dcd2a97c53b6ba10327956edf7eb6ba16deb38
+SHA256: cff20eee7e196cdb5edd9534b410826ccbc73da03db77d01f30c1e68e1703abe
+SHA512: 359b4d3e79c96fb77e52e2c366e5561476c1834bf00658a5f8c4db9dd67ae492a548e9cbdf6c386ee3e5deb3702da930f45f711aa30c31bc4ecb3e9272662fba
+Description: debug symbols for libwlroots-0.20
+Build-Ids: c91abaae956f02257814dcf4b7f5f2e6580a4875
+
+Package: libwlroots-0.20-dev
+Architecture: amd64
+Version: 0.20.2-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: wlroots
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 487
+Depends: libcap-dev, libdisplay-info-dev, libdrm-dev (>= 2.4.114), libegl-dev, libgbm-dev, libgles2-mesa-dev, libinput-dev, liblcms2-dev, libliftoff-dev (>= 0.4.0), libpixman-1-dev, libseat-dev, libsystemd-dev, libudev-dev, libvulkan-dev, libwayland-dev (>= 1.22), libwlroots-0.20 (= 0.20.2-1+gems1), libx11-xcb-dev, libxcb-composite0-dev, libxcb-dri3-dev, libxcb-errors-dev, libxcb-ewmh-dev, libxcb-icccm4-dev, libxcb-image0-dev, libxcb-present-dev, libxcb-render-util0-dev, libxcb-render0-dev, libxcb-res0-dev, libxcb-shm0-dev, libxcb-xfixes0-dev, libxcb-xinput-dev, libxcb1-dev, libxkbcommon-dev, wayland-protocols (>= 1.41)
+Filename: pool/stable/libwlroots-0.20-dev_0.20.2-1+gems1_amd64.deb
+Size: 79768
+MD5sum: a9f831d8f18ebe43a800ff14bbf9ac15
+SHA1: 909a98a9f734ade4540e095effa160c0e5af7ddd
+SHA256: abb1bb4b5f7b36e39fccfd677e364f6678fc471c2a8fc6593bfb38ccb9755a60
+SHA512: a88f9ff02c05aec7654f472e6e55b83ced5166fd50a3c3f216581b1ea2fd141f4104ad4ab2f799e57d9cecafc41a3ab24ad20fd84651496f05c91a671343d5f8
+Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
+Description: Modular wayland compositor library - development headers
+ wlroots is a set of pluggable, composable modules to build a Wayland
+ compositor.
+ .
+ This package contains the development headers.
+
+Package: libwlroots-0.20-examples-dbgsym
+Architecture: amd64
+Version: 0.20.2-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: wlroots
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 466
+Depends: libwlroots-0.20-examples (= 0.20.2-1+gems1)
+Filename: pool/stable/libwlroots-0.20-examples-dbgsym_0.20.2-1+gems1_amd64.deb
+Size: 139804
+MD5sum: dd8e9e40df751b099679bc9e2622462c
+SHA1: 4a25be409960bbbd060ac43aafc3571783064eba
+SHA256: e4e6605b1cd714688aff3a3c6e5f0aadea94588cebee85b786f4a6a9bc59855a
+SHA512: c166b8c0293880f645c069a9ef062286a25088f6745ccd6d5586c92fcfce742a2ed18f83b1eb57415a165bfe5c2335f54265c9ef25519bc34df6f52ce22ddda9
+Description: debug symbols for libwlroots-0.20-examples
+Build-Ids: 27d556abbb56a0468826426ccd576e84da654134 40142f237a56ab507226458f1560b9664aabfd6a 419daa82538ad8f3b21a14f7c1b995767086f60a 691b986da18caf9b0101be131d9f3db6b6d03504 94e7d746f17c7bc2f36adf91951adca61a23d59e b96b726d6ed57a186c3cbcb0dec37ce76bd14494 d08664b350a2e0ce564d74eb74fdea50f678b0f3 dbe5b8ac3ad2066619779bd8a0fbdfc09931caf5 eadec0cdb37d8e466a89b330c3be089900cf365a fc4c84051b7bc530ebc697dcd3d2ad0fee7ec0be
+
+Package: libwlroots-0.20-examples
+Architecture: amd64
+Version: 0.20.2-1+gems1
+Priority: optional
+Section: libs
+Source: wlroots
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 433
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libegl1, libgles2, libwayland-client0 (>= 1.24), libwayland-egl1 (>= 1.24), libwayland-server0 (>= 1.24), libwlroots-0.20 (>= 0.20.0~), libxkbcommon0 (>= 1.8.0)
+Filename: pool/stable/libwlroots-0.20-examples_0.20.2-1+gems1_amd64.deb
+Size: 71944
+MD5sum: ece5ed9e3608c5fcd192028e3d9cc9b5
+SHA1: 906be702af0546d1c430b817bb1c557887b0de5b
+SHA256: db95a320ec0ff45afb2b4f5c3f15dd2de08265d43e793983226f4af0d7ef61f1
+SHA512: e55204d1723383b225e416cdbd48cd55eddc9772e1f244d470a60d10a2037e517589ebce0b3ec84a18a26b70851615ecbcc7e90fcdf5416d7efb967048339586
+Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
+Description: Modular wayland compositor library - binaries
+ wlroots is a set of pluggable, composable modules to build a Wayland
+ compositor.
+ .
+ This package contains various examples on how to use wlroots.
+
+Package: libwlroots-0.20
+Architecture: amd64
+Version: 0.20.2-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: wlroots
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 1463
+Depends: libc6 (>= 2.38), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.129), libegl1, libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.24), libwayland-server0 (>= 1.24.0), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-present0, libxcb-render-util0, libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shm0 (>= 1.10), libxcb-xfixes0 (>= 1.15), libxcb-xinput0 (>= 1.17.0), libxcb1, libxkbcommon0 (>= 1.8.0)
+Filename: pool/stable/libwlroots-0.20_0.20.2-1+gems1_amd64.deb
+Size: 436424
+MD5sum: f9cb1e327968c6b3de07e6662fa5fd02
+SHA1: 9fca18613be6db5c003788b1538de6b07590f17f
+SHA256: bdbf04eed24129e38106fe6db51df79a0a74ae7668dfabaeadb5aae83fa40b52
+SHA512: fc8977afda5a687731d0ab00b6395ade6a276c892e1da25e1fd49015760436bb4e51aa84c6ec2780d02d2b6b618bc7ab4bef3c2d706e7740c1ec71abece4b018
+Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
+Description: Modular wayland compositor library - shared library
+ wlroots is a set of pluggable, composable modules to build a Wayland
+ compositor.
+ .
+ This package contains the shared library.
+
+Package: libxkbcommon-dev
+Architecture: amd64
+Version: 1.13.1-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 390
+Depends: libxkbcommon0 (= 1.13.1-1+gems1)
+Filename: pool/stable/libxkbcommon-dev_1.13.1-1+gems1_amd64.deb
+Size: 60216
+MD5sum: 49b5ec6ff6da9cb31b0eb5bab8c3845f
+SHA1: 0fe050cadc0d8aac0e45dd702246ce5438025e4b
+SHA256: fdcc2db22994f6e7228d8fa7928c555be320fba668f92ab7eba101c857b450d3
+SHA512: a87b32aeedb52cdc9eb046ac3442cecdd060c9f296c3dccc747f62bc1cdb17ed0784d84768dc6f407abb1f3889d61dc776914c741b3d57a2471d523d7af6b5e6
+Homepage: https://www.xkbcommon.org/
+Description: library interface to the XKB compiler - development files
+ xkbcommon is a library to handle keyboard descriptions, including loading them
+ from disk, parsing them and handling their state. It's mainly meant for client
+ toolkits, window systems, and other system applications; currently that
+ includes Wayland, kmscon, GTK+, Clutter, and more.
+ .
+ This package contains the development headers for the library found in
+ libxkbcommon0. Non-developers likely have little use for this package.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxkbcommon-doc
+Architecture: all
+Version: 1.13.1-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 3652
+Filename: pool/stable/libxkbcommon-doc_1.13.1-1+gems1_all.deb
+Size: 323204
+MD5sum: a74b112a91fb4d9c92eece5c2b96160a
+SHA1: 41e0d72b984fe0cda36e487d6a13b17fec89b826
+SHA256: d65260936e1ff756dc238f9f862446cb431fb09e244820e60745b7c309c0f76c
+SHA512: 6fccbb57b4e2205840003d461860d2060b5aee7b50d9d9d50df8d5f2fc75d0fe131ae379994ec6a389792efbe642a44e7171e4de584d50ecc49a6328e90e7cc9
+Homepage: https://www.xkbcommon.org/
+Description: library interface to the XKB compiler - documentation
+ xkbcommon is a library to handle keyboard descriptions, including loading them
+ from disk, parsing them and handling their state. It's mainly meant for client
+ toolkits, window systems, and other system applications; currently that
+ includes Wayland, kmscon, GTK+, Clutter, and more.
+ .
+ This package contains the documentation files for the library found in
+ libxkbcommon0. Non-developers likely have little use for this package.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxkbcommon-tools-dbgsym
+Architecture: amd64
+Version: 1.13.1-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 579
+Depends: libxkbcommon-tools (= 1.13.1-1+gems1)
+Filename: pool/stable/libxkbcommon-tools-dbgsym_1.13.1-1+gems1_amd64.deb
+Size: 340624
+MD5sum: 8bdc4ff96e717e55a65e1c27ff912eef
+SHA1: 2f30723d9c42fada01d4d22d4c34294a371f95a3
+SHA256: e4ea81a1f02ac871cba070143efd377c9911e9173c59803fd2da2f154ca402b8
+SHA512: c2bb19c55066de432ca4d61afb11b943eb10ff619d909ef145ee5e8760c0486532736aba9bc33ffb605d27c60e6b3d2e08f12ea5b675a59000b643e569212f73
+Description: debug symbols for libxkbcommon-tools
+Build-Ids: 36d3e8524115252213410a577ee9eda73d256817 57917421205f323d9f9d9ee830fd47582173e7e0 6bdecf1b69f77da180580fbf8fca1a16602f168d 72edf457665ec17c71671b5ade345552c83a73de 779a4ccb75c2fbbb956ac3d82175ebb9bcea3c7c 9ea7683ca116f2f37282c5dc7d4a90420b6a47e6 a7cd919794c84751d7ec6144763f03edb71a2943 ae47a33cc40ad0535b1de1f14aa5619e81d243b3 c153b68a3d8ea20538c6cfaa9af8e68a72fdcaf0 c96b80802018cfaaed0141421f30a55734b3f887 e673c8e59d0d86a987a807b72b988162f2689870 eb9596e0bc32c13dcbe3f682234733accd07b3e1
+
+Package: libxkbcommon-tools
+Architecture: amd64
+Version: 1.13.1-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: graphics
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 464
+Depends: libc6 (>= 2.38), libwayland-client0 (>= 1.20.0), libxcb-xkb1, libxcb1, libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 1.12.3), libxkbregistry0 (>= 1.12.3)
+Filename: pool/stable/libxkbcommon-tools_1.13.1-1+gems1_amd64.deb
+Size: 71916
+MD5sum: 567bdc9ee072276a0a463e2b5494fe13
+SHA1: 9691e465d95a9ea452421d81c37a4a991517e82e
+SHA256: d272259ed852a7f87787323199683a1ec1170d84aad2d23592d462b10a2b5b8d
+SHA512: 45121d6435475fe75b5966cf79795135259dc8d005e5075c2c72df0d5948d51f6ff2edf6bd9192ab2e2401d71b370d573d5cb5996a90810acc4de77372fa81e1
+Homepage: https://www.xkbcommon.org/
+Description: library interface to the XKB compiler - tools
+ xkbcommon is a library to handle keyboard descriptions, including loading them
+ from disk, parsing them and handling their state. It's mainly meant for client
+ toolkits, window systems, and other system applications; currently that
+ includes Wayland, kmscon, GTK+, Clutter, and more.
+ .
+ This package contains the xkbcli tool to interact with XKB keymaps.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxkbcommon-x11-0-dbgsym
+Architecture: amd64
+Version: 1.13.1-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 85
+Depends: libxkbcommon-x11-0 (= 1.13.1-1+gems1)
+Filename: pool/stable/libxkbcommon-x11-0-dbgsym_1.13.1-1+gems1_amd64.deb
+Size: 65228
+MD5sum: abe898334e9d1c353881910893ff2c37
+SHA1: f5dc73c1879e9f919d4d710de7a26c2a17cce1f6
+SHA256: 64df5a1e7a8b1945bfb4965f198f5f9a053f347e0a8a3c116fdff523092fcc48
+SHA512: 2d5417392d452943618ebf6e2110d35900e554b3e4963f0cce04529ebc192da44f4c9a0d9ea9dba05dd34450b8e3c34e0dcd9d120ddab1cbb28c9b5766a58351
+Description: debug symbols for libxkbcommon-x11-0
+Build-Ids: 8337996d4cb1f18a525e4529fa7459796a510d30
+
+Package: libxkbcommon-x11-0
+Architecture: amd64
+Version: 1.13.1-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 70
+Depends: libxkbcommon0 (= 1.13.1-1+gems1), libc6 (>= 2.38), libxcb-xkb1, libxcb1 (>= 1.6)
+Filename: pool/stable/libxkbcommon-x11-0_1.13.1-1+gems1_amd64.deb
+Size: 21100
+MD5sum: cd439de244f7c518d0025f8ea34177ef
+SHA1: 3bf971e8f88f77b5bebf7a2068b289d58b56dcb8
+SHA256: a5bba745dd4b6e7f9da8e17057b06b16d4ad98138465c6a84912c7371c6df4a0
+SHA512: c5bc073366915e5bd60b863ac679e806ad634083f808112c231a2844bc675c33c646c21c5dac1e60996f636c4933359a264cec6792845c15718993653c0defd0
+Homepage: https://www.xkbcommon.org/
+Description: library to create keymaps with the XKB X11 protocol
+ This package provides an add-on library called xkbcommon-x11, to support
+ creating keymaps with the XKB X11 protocol, by querying the X server directly.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxkbcommon-x11-dev
+Architecture: amd64
+Version: 1.13.1-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 28
+Depends: libxkbcommon-x11-0 (= 1.13.1-1+gems1), libxkbcommon-dev (= 1.13.1-1+gems1), libxcb1-dev, libxcb-xkb-dev
+Filename: pool/stable/libxkbcommon-x11-dev_1.13.1-1+gems1_amd64.deb
+Size: 7248
+MD5sum: e03854fc34bfb7493bb5d9ddf025adff
+SHA1: 569d68bc4811cb8f6dbe5a405252be22a8f51a0e
+SHA256: 3e6d6749d07e0c149383f4758f067e404f23f44f2711827ada2c501c7322de8d
+SHA512: 27c9535a3c1a50cb1cdf1e7fdd858a9b194d409a8012fd16300794d9093bc8158b0fbebd9f4c29267dfe93e9123cd7b58d2c544debc86f821a83b9a60924fa4e
+Homepage: https://www.xkbcommon.org/
+Description: library to create keymaps with the XKB X11 protocol - development files
+ This package provides an add-on library called xkbcommon-x11, to support
+ creating keymaps with the XKB X11 protocol, by querying the X server directly.
+ .
+ This package contains the development headers for the library found in
+ libxkbcommon-x11-0. Non-developers likely have little use for this package.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxkbcommon0-dbgsym
+Architecture: amd64
+Version: 1.13.1-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 388
+Depends: libxkbcommon0 (= 1.13.1-1+gems1)
+Filename: pool/stable/libxkbcommon0-dbgsym_1.13.1-1+gems1_amd64.deb
+Size: 362860
+MD5sum: 8ecd38fcf9afe8cb449f93ca106f0143
+SHA1: 2706d33f23e229f90bc8950054db71f32446e9fb
+SHA256: e01468cf2fb97f4059d12e5112455c627cd81722f56084361d8bcbbc532a0f2b
+SHA512: 714bcba8b20a82314e32ab188f2795de4fa6c9c4a507964fceb3d4fbc881ceae7c57e17499963cb32863bbb609c9cbd28f9a4e44e7187b9f9541c4315a9c4223
+Description: debug symbols for libxkbcommon0
+Build-Ids: 5506807ad12ece634f94b6cb7ea9fec06a87176c
+
+Package: libxkbcommon0
+Architecture: amd64
+Version: 1.13.1-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 402
+Depends: xkb-data, libc6 (>= 2.38)
+Filename: pool/stable/libxkbcommon0_1.13.1-1+gems1_amd64.deb
+Size: 147292
+MD5sum: 87bcf8f8064dd5d5a6c869a29ea66907
+SHA1: b8d623ad0ea23ff63a11b0cd4411da77b054352f
+SHA256: de6d7cac0204fde9d563547e98247313ac24aaebe228e4e12936fc667a0ad0ca
+SHA512: 42adaf5df935ab45a8c2524c894c1318783abd2a6abf2e917db425c6c7ba8c5459e1584fe3390e4dda8c0e5b0b7e6d6e5c9253ae0f4878aa49686dfe47039324
+Homepage: https://www.xkbcommon.org/
+Description: library interface to the XKB compiler - shared library
+ This package provides a library to handle keyboard descriptions, including
+ loading them from disk, parsing them and handling their state. It's mainly
+ meant for client toolkits, window systems, and other system applications;
+ currently that includes Wayland, kmscon, GTK+, Clutter, and more.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxkbregistry-dev
+Architecture: amd64
+Version: 1.13.1-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 44
+Depends: libxkbcommon-dev (= 1.13.1-1+gems1), libxkbregistry0 (= 1.13.1-1+gems1), libxml2-dev
+Filename: pool/stable/libxkbregistry-dev_1.13.1-1+gems1_amd64.deb
+Size: 9812
+MD5sum: 75120a39f346b9536109f4491e7d69d3
+SHA1: b714038fcd99b6db78a3d085f3ddecf8820b7224
+SHA256: 72c4063337f79faebe1179b9db7f554f7362c1c144077bac82598ea39def36f7
+SHA512: d78797c4629324d40cf1619ac0a46c47bb37267534aca6f995cf245119c19d1fb89aead985f9c19fe442718d65fdd1462e9cb7dc46d4a12f4a96d051174d9d80
+Homepage: https://www.xkbcommon.org/
+Description: library to query available RMLVO - development files
+ This package provides an add-on library called xkbregistry, which is used
+ to query the available RMLVO instead of parsing evdev.xml directly.
+ .
+ This package contains the development headers for the library found in
+ libxkbregistry0. Non-developers likely have little use for this package.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxkbregistry0-dbgsym
+Architecture: amd64
+Version: 1.13.1-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 70
+Depends: libxkbregistry0 (= 1.13.1-1+gems1)
+Filename: pool/stable/libxkbregistry0-dbgsym_1.13.1-1+gems1_amd64.deb
+Size: 53512
+MD5sum: 16e6554953649784beb96700d0fdab94
+SHA1: 2fc21e1dcd964fc211e9efb797c4fb5517acc55b
+SHA256: 679c6fb029cc973abeb5d28e86b7689b3d9eba3855aca0275b9537f15787c2d1
+SHA512: ff9697103f694d76169eb2e4edac6d21bb4db6898690473a8a92c6bcaf4255ff4ed56e8d8d2bf6ba256ae597e9fda5d51bf7ff5b77120603fc547466951bc1b7
+Description: debug symbols for libxkbregistry0
+Build-Ids: c4a69f2e85a77e25882659059e5ad567aaecb055
+
+Package: libxkbregistry0
+Architecture: amd64
+Version: 1.13.1-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libxkbcommon
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 59
+Depends: libxkbcommon0 (= 1.13.1-1+gems1), libc6 (>= 2.38), libxml2-16 (>= 2.14.1)
+Filename: pool/stable/libxkbregistry0_1.13.1-1+gems1_amd64.deb
+Size: 17380
+MD5sum: 19d48debd05523ee0d950d45d63fc25a
+SHA1: d4fb0e1f1f86905314dcee039fdf9ef9b755f170
+SHA256: eb44b145d1d9b28bf73452fe93d5a652eb3346fc9ae7f84d7f05be5a1788fe2d
+SHA512: 95ed9dfa2935685da2f6175181f8156ba1a155c896c0e690445d87ded89fb29ac355cc170d03b0af9d64ec8e3f3f83d5309005615cecbd0c2dbaf9d8675dfd93
+Homepage: https://www.xkbcommon.org/
+Description: library to query available RMLVO
+ This package provides an add-on library called xkbregistry, which is used
+ to query available RMLVO instead of parsing evdev.xml directly.
+ .
+ More information about X.Org can be found at:
+ <URL:http://www.X.org>
+ .
+ This module can be found at
+ https://github.com/xkbcommon/libxkbcommon.git
+
+Package: libxml2-16-dbgsym
+Architecture: amd64
+Version: 2.15.4+dfsg-1+gems1
+Auto-Built-Package: debug-symbols
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libxml2
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Installed-Size: 1694
+Depends: libxml2-16 (= 2.15.4+dfsg-1+gems1)
+Filename: pool/stable/libxml2-16-dbgsym_2.15.4+dfsg-1+gems1_amd64.deb
+Size: 1626212
+MD5sum: 66c75506f69b5ffdd8605848feb40c93
+SHA1: 25cc57dcc4fe483b182a762d8f9a7abadd4da206
+SHA256: 8dffd6a96632d8dc2d2a403203930a4c1e5e4ecb9367683a71addc761175f1af
+SHA512: 9f19faa1457cb7f1e1df3176999f812cd4a1ffa4fce823bf5ea47ee953bb125d3ce326d68e1e7c76fdea5c8075f3d555d6a6bd92c5e773e7ef35d1ee74aa1934
+Description: debug symbols for libxml2-16
+Build-Ids: 04d79fdb39c175c3f322b8822aee2464f94e72a9
+
+Package: libxml2-16
+Architecture: amd64
+Version: 2.15.4+dfsg-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libxml2
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Installed-Size: 1609
+Depends: libc6 (>= 2.38), zlib1g (>= 1:1.2.2.3)
+Conflicts: w3c-dtd-xhtml
+Breaks: libxml-libxml-perl (<< 2.0207+dfsg+really+2.0134-3~)
+Filename: pool/stable/libxml2-16_2.15.4+dfsg-1+gems1_amd64.deb
+Size: 634896
+MD5sum: 3c1144a785f9e3ffe6f16cbeb4ca8673
+SHA1: 311503b14adf616bd72a99a83107559b83e74b3b
+SHA256: b975da07fafda0d2f087a79a6c5c709bf1a291dd19cfbac7c0b484aa4eea52b5
+SHA512: 491669b1dd92cdec98413c7416975cc5ca15711c1007835aa35d4993058db1fcf49d57c74539a3d6a00c7a1183c8973800489d0b15d20bdc0c12f569b755ef53
+Homepage: http://xmlsoft.org
+Description: GNOME XML library
+ XML is a metalanguage to let you design your own markup language.
+ A regular markup language defines a way to describe information in
+ a certain class of documents (eg HTML). XML lets you define your
+ own customized markup languages for many classes of document. It
+ can do this because it's written in SGML, the international standard
+ metalanguage for markup languages.
+ .
+ This package provides a library providing an extensive API to handle
+ such XML data files.
+
+Package: libxml2-dev
+Architecture: amd64
+Version: 2.15.4+dfsg-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libxml2
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Installed-Size: 2849
+Depends: liblzma-dev, libxml2-16 (= 2.15.4+dfsg-1+gems1), zlib1g-dev
+Suggests: pkgconf
+Filename: pool/stable/libxml2-dev_2.15.4+dfsg-1+gems1_amd64.deb
+Size: 740236
+MD5sum: d861c85d5d8766f4eeb0a76ef449b569
+SHA1: 78e2ddcec7001e85f186d7f6379d84274939afd5
+SHA256: db6fa5951fead8f132249bdaf0a0892fbc6cfbb49ace12385d6dd2a32e1aed9a
+SHA512: 03a88afd27a2c073accd4870da6b8428ac157111053a0e5059735a5dc0c471faf1b82fed39067ab3a3285d7a91087d16945da9d21278d10727aeca80a246bbf3
+Homepage: http://xmlsoft.org
+Description: GNOME XML library - development files
+ XML is a metalanguage to let you design your own markup language.
+ A regular markup language defines a way to describe information in
+ a certain class of documents (eg HTML). XML lets you define your
+ own customized markup languages for many classes of document. It
+ can do this because it's written in SGML, the international standard
+ metalanguage for markup languages.
+ .
+ Install this package if you wish to develop your own programs using
+ the GNOME XML library.
+
+Package: libxml2-doc
+Architecture: all
+Version: 2.15.4+dfsg-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: libxml2
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Installed-Size: 6534
+Suggests: devhelp
+Filename: pool/stable/libxml2-doc_2.15.4+dfsg-1+gems1_all.deb
+Size: 465164
+MD5sum: 4e72902df1155671e1e117d10df68511
+SHA1: 144437820686a09363388a69a9ead322887590d6
+SHA256: 8db62e2181554c459187db7f65c779a80342d3242e5574aebcd4f6a8d64dbd0f
+SHA512: d1267d48cbc3cb028940548c156db7636d252d28dedc4bc0ae6476c2f6260fe69e422706a736ca1ddf00febfa68532f6cbbd889525dd54e90c3980411c552577
+Homepage: http://xmlsoft.org
+Description: GNOME XML library - documentation
+ XML is a metalanguage to let you design your own markup language.
+ A regular markup language defines a way to describe information in
+ a certain class of documents (eg HTML). XML lets you define your
+ own customized markup languages for many classes of document. It
+ can do this because it's written in SGML, the international standard
+ metalanguage for markup languages.
+ .
+ This package contains general information about the GNOME XML library
+ and more specific API references.
+
+Package: libxml2-source
+Architecture: all
+Version: 2.15.4+dfsg-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: libxml2
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Installed-Size: 2406
+Filename: pool/stable/libxml2-source_2.15.4+dfsg-1+gems1_all.deb
+Size: 2454656
+MD5sum: dcaf9bb399bf5a9c569939cfc07da742
+SHA1: 53f12517b8d017382b67273c2b00695d76a7b82d
+SHA256: 2cb7519d6429e99efc916ef7230ca0f05d6284e9d84b408be4f1acf89b9e31d3
+SHA512: 71ffc8050f39fa9312660e9a68f847e610f2f7787189b5ba527ba4e4f41c4afc1decfff512de45b09f69dee7e72cc178c4230f36d15b89167c57b0981ff3d906
+Homepage: http://xmlsoft.org
+Description: GNOME XML library - source code
+ XML is a metalanguage to let you design your own markup language.
+ A regular markup language defines a way to describe information in
+ a certain class of documents (eg HTML). XML lets you define your
+ own customized markup languages for many classes of document. It
+ can do this because it's written in SGML, the international standard
+ metalanguage for markup languages.
+ .
+ This package contains the source code, with the Debian patches applied.
+
+Package: libxml2-utils-dbgsym
+Architecture: amd64
+Version: 2.15.4+dfsg-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: libxml2
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Installed-Size: 167
+Depends: libxml2-utils (= 2.15.4+dfsg-1+gems1)
+Filename: pool/stable/libxml2-utils-dbgsym_2.15.4+dfsg-1+gems1_amd64.deb
+Size: 114944
+MD5sum: 25f71b770f2140263f6816fbf7734524
+SHA1: c3277e9cb3679e3958204ae341fdfd8b229cba78
+SHA256: 4440cd824d3efc82ec20e638ec108b2e8107396f99c4b986b709c95701ca9524
+SHA512: a8b58024c2737f8deddb305ae80c5f42affc5f2cc48ce7cb2dc1bddb6912f07e08e2247f4a0016a42586bff6cd5a07ea277357260a9f15f65ea6638f680f2f26
+Description: debug symbols for libxml2-utils
+Build-Ids: 4e2a11966273f61f9c8d9b85fe98dd81510ee37c f48b1a0d99a11e1c11c1f4dfac224fe34ab4ea82
+
+Package: libxml2-utils
+Architecture: amd64
+Version: 2.15.4+dfsg-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: text
+Source: libxml2
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Installed-Size: 219
+Depends: libc6 (>= 2.34), libreadline8t64 (>= 6.0), libxml2-16 (>= 2.14.1), zlib1g (>= 1:1.2.3.4)
+Filename: pool/stable/libxml2-utils_2.15.4+dfsg-1+gems1_amd64.deb
+Size: 127452
+MD5sum: 7110c3d70ad45d8b9ff62f8af899047f
+SHA1: faac076ed37044d729922baa01a3c456ccc6ebd9
+SHA256: 1f46666bab81b29d92194490286d3f61a03e9f87ea843a8ca193d4b168b1b7e0
+SHA512: fc3184c22496f80f34e83917472901708b17620eb45739a27e91313498d3564d67232ebbc7e1ba94c0a96410e85325c2daade15844d8e659a7b8b6c606922131
+Homepage: http://xmlsoft.org
+Description: GNOME XML library - utilities
+ XML is a metalanguage to let you design your own markup language.
+ A regular markup language defines a way to describe information in
+ a certain class of documents (eg HTML). XML lets you define your
+ own customized markup languages for many classes of document. It
+ can do this because it's written in SGML, the international standard
+ metalanguage for markup languages.
+ .
+ This package provides xmllint, a tool for validating and reformatting
+ XML documents, and xmlcatalog, a tool to parse and manipulate XML or
+ SGML catalog files.
+
+Package: ly
+Architecture: amd64
+Version: 1.5.1-1
+Priority: optional
+Section: x11
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 2562
+Depends: libc6 (>= 2.36), libpam0g (>= 0.99.7.1), libxcb1, libpam-runtime, xauth
+Recommends: brightnessctl, xserver-xorg
+Filename: pool/stable/ly_1.5.1-1_amd64.deb
+Size: 779176
+MD5sum: 96f35d60a4ea03ef177c2ec731efafec
+SHA1: 2c08daff28506da4c23beeb57022a7c269c01c2b
+SHA256: c0c607b6c3b43d97169021535a1244d3053ec9cc2744805ef6e13ee66f3f1bfa
+SHA512: 92ca2dd8c8bbbebe66230fa8bff18630c98cd0f95be3bcbfc64baa348bcce651fb4e3a67da43d5cdd957c5de7f0425ad7369a95bd09ef4884c16ea4605bcf163
+Description: lightweight TUI display manager
+ Ly is a small display manager with a ncurses-like terminal interface. It
+ supports Linux and BSD, can launch X11 and Wayland sessions, and integrates
+ with systemd through ly@.service.
+ .
+ This package includes the Ly binary, systemd units, PAM configuration,
+ default configuration, languages, and custom-session examples.
+
+Package: ostree-boot-dbgsym
+Architecture: amd64
+Version: 2026.7-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ostree
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 256
+Depends: ostree-boot (= 2026.7-1+gems1)
+Filename: pool/stable/ostree-boot-dbgsym_2026.7-1+gems1_amd64.deb
+Size: 179824
+MD5sum: 3600257e56f8e388cf3897da71c120dc
+SHA1: 7d8a60e733fb3e65123cd0a1613efb6a928188a8
+SHA256: 9fbdd5cc8a4ee3ee0938e26a3501a37563ec702b52995a7b6b34ac772c2d6cdd
+SHA512: 67228d8a7d7551f58c783969e446856550353fee0a46d48a48be3bfbee154f7e0cd0c3115b9fbacd08fce5faf18dc373fdb1096824b53a792f6a9ba8b0128f48
+Description: debug symbols for ostree-boot
+Build-Ids: 35005c05e4770e92da58e3c755db6db39a5b4c5e a529009ffe49f59a9b9fb356c282befbc9d3dcea d748a076c0f36e792d7ac7fd0af558d30cd6e371
+
+Package: ostree-boot
+Architecture: amd64
+Version: 2026.7-1+gems1
+Priority: optional
+Section: admin
+Source: ostree
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 233
+Provides: ostree-grub2 (= 2026.7-1+gems1)
+Depends: ostree (= 2026.7-1+gems1), libc6 (>= 2.34), libcomposefs1 (>= 1.0.8), libglib2.0-0t64 (>= 2.68.0), libostree-1-1 (>= 2016.4), libselinux1 (>= 3.1~), libsystemd0
+Recommends: dracut, grub-efi-amd64 | grub-pc | extlinux | syslinux | u-boot
+Breaks: ostree (<< 2026.7-1+gems1), ostree-grub2 (<< 2026.7-1+gems1)
+Replaces: ostree (<< 2026.7-1+gems1), ostree-grub2 (<< 2026.7-1+gems1)
+Filename: pool/stable/ostree-boot_2026.7-1+gems1_amd64.deb
+Size: 55836
+MD5sum: 082f5fa4ee57fd1e5a0e6a32069b98a1
+SHA1: 3abf00b66579fb3962bbf4bb2375102c308212d2
+SHA256: 6de4c87bc02f675e4517fd52e13efe8cec491a65eb672da2fe44f4ba52c36553
+SHA512: 0d59549e1280ccbc08da014f6c90580de6492f49af406abd2df9a542fd7bdc7893590a60be7bad0b1ce7e37a65e0b5a9e19383c549336943da268d2e9b62ddc5
+Homepage: https://github.com/ostreedev/ostree/
+Description: libostree boot loader and initramfs integration
+ libostree provides a library and tools for managing bootable, immutable,
+ versioned filesystem trees. See the ostree package's description for
+ more details.
+ .
+ This package contains configuration snippets and executables needed to
+ boot a Debian derivative from a libostree filesystem deployment. This
+ integration currently has some limitations:
+ .
+  - the initramfs must have been made using dracut
+  - the boot loader must be one that is supported by libostree, currently
+    GNU GRUB 2, syslinux/extlinux or Das U-Boot
+
+Package: ostree-dbgsym
+Architecture: amd64
+Version: 2026.7-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ostree
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 630
+Depends: ostree (= 2026.7-1+gems1)
+Filename: pool/stable/ostree-dbgsym_2026.7-1+gems1_amd64.deb
+Size: 481652
+MD5sum: 3df27edca2b591b9b8efbd4fb273b0bb
+SHA1: d9e8f5c9dfbd775e0892b360dcd2cce2790effaa
+SHA256: 109595ce0e1c2de0fd876496beb19321a907cb8d0df32bf25c066ecc8f773d57
+SHA512: 834c6e683ad8be617234fe153505154ba4356b76b51067f4bf823ca13eda7ba1fc6a120414c507f29cae93af0958c44f77f0d89a997537911ff1286b33e48b80
+Description: debug symbols for ostree
+Build-Ids: 0088d461b954d8b2e62b7fa0527cbeaa67f49e3d c49ce79ff69e38d00686c243e6e3745dc18254a7
+
+Package: ostree-tests-dbgsym
+Architecture: amd64
+Version: 2026.7-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ostree
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 1950
+Depends: ostree-tests (= 2026.7-1+gems1)
+Filename: pool/stable/ostree-tests-dbgsym_2026.7-1+gems1_amd64.deb
+Size: 1280972
+MD5sum: 8fab6478072449e2a6ed4c61612dce20
+SHA1: 637bfc383c708fabcb24a5923271e3b4e1162bb9
+SHA256: f7f1b890d7225a5bc5776c145eceaac75cd27b78f71c1b8d688f490430b25550
+SHA512: e77cfc935b299d45f5398cf8c83af22f1ae1884e9f0c2c227ba22a4c2695ae2b821129f646aa510062209b608d472f26dc93d6d452407eab4bd0fb3e84ce9d60
+Description: debug symbols for ostree-tests
+Build-Ids: 02370c25067440cada88a4765a22c1c404667ad8 0cd71446355da0f346c2d937d97e0efd3d8fd588 15741cf4c7821ebc0539c5c30aaf6c447a13076e 16006d16710a8f1c466602b03d5ef532f6c693c5 383e2b155a24d021e44ef027e969ef5a9fafd2f5 4dc9069947cef396630d3827bb6ec75857c274d1 501ce80d995a5e155b41e88ace033ac28306a22c 5eec7e53cdb4e047c83050d323a182b4337c9a51 61c151939d6858984de21fde59e9d1e2c100b8ed 71e20db28926b590f93887e477a2eed37c54ccbf 7a5ae3acbd72bfb8c0d0065984d1c69494165c79 7f99497e3ecc09ea841314bd7d0991e99a33b570 86b7fc9af140c04fd0ab944b9c727cefcdebdd6b 87a3e3017dde51e60de16b716c086ed5053c8da7 98aab8f9df665d6b7e4ca19b50eaf75467388258 99a50744ad9cdcd52f63fb2f075debf7014a76c3 9b5f3b7d8f0bc2c5871803c95812757a8fc5dea7 9ca07a1819ed130fcf02c462765728b4f5b4a325 9e98273a00e6ea4573caf022e6acaaafb76b3806 a6a4f1071d5c7f6d68adf44a4015f792f095e5bf a6fd2f90caad141976961d16cd448719c014d6da a83dc362caac3b522d95ac326196e36da645c25e b1dbc12e38c7b242d18bbda38c2eb31896fd5485 bafb3f7c903d4ac2806fc6015dffc15e1bfd015c c1dd029bef63751db9d8964aa9c42c31ac317785 c59b64612b94c1b5e3d74c9c6821c6b2e201ee2f c68f0d6775caa837aff0ad2606ad22d9b3611442 ea495d4cfd48f6081784195c32e66c72997f2c31 f19bf48540b385d70ee8d8b4dfcd0b6d175f4380 f4af4b90344a964edb741500ac4affe6aa727463 f7fa53db543033e8531b33685bbf7facd221fb2b
+
+Package: ostree-tests
+Architecture: amd64
+Version: 2026.7-1+gems1
+Priority: optional
+Section: admin
+Source: ostree
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 3383
+Depends: attr, bsdextrautils, ca-certificates, composefs, cpio, fuse3, gir1.2-ostree-1.0, gjs, gnupg, jq, ostree, python3, python3-yaml, xz-utils, libarchive13t64 (>= 3.0.4), libavahi-common3 (>= 0.6.16), libc6 (>= 2.34), libcomposefs1 (>= 1.0.8), libglib2.0-0t64 (>= 2.68.0), libgpgme45 (>= 2.2.0), liblzma5 (>= 5.1.1alpha+20120614), libostree-1-1 (>= 2025.3), libsoup-3.0-0 (>= 3.0.3), libsystemd0, zlib1g (>= 1:1.1.4)
+Filename: pool/stable/ostree-tests_2026.7-1+gems1_amd64.deb
+Size: 1431512
+MD5sum: c2a1458422452cd08bd2407815eabfd2
+SHA1: c09328dee3e351a75e7bb499c26e0a0f63bd86d8
+SHA256: c83735dd920deb9ac45fa3d777fd36a7f8d395e6608171bd38204d7498c8aa8c
+SHA512: bde9079f01ebd7ec30b059caf0bbbc38dd6e68c732905b1565cd782b7319b6f9cdf23f8c45bcda656eb490bf5a9985abd6b129aec722b11d847ee8c9fb824d1b
+Homepage: https://github.com/ostreedev/ostree/
+Description: content-addressed filesystem for operating system binaries - tests
+ libostree provides a library and tools for managing bootable, immutable,
+ versioned filesystem trees. See the ostree package's description for
+ more details.
+ .
+ This package contains automated tests.
+
+Package: ostree
+Architecture: amd64
+Version: 2026.7-1+gems1
+Priority: optional
+Section: admin
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 573
+Depends: libarchive13t64 (>= 3.0.4), libc6 (>= 2.38), libfuse3-4 (>= 3.17.2), libglib2.0-0t64 (>= 2.68.0), libgpg-error0 (>= 1.14), libgpgme45 (>= 1.1.6), libostree-1-1 (>= 2026.3)
+Breaks: flatpak-builder (<< 1.2.1-2~)
+Filename: pool/stable/ostree_2026.7-1+gems1_amd64.deb
+Size: 205548
+MD5sum: cdbe3c79a8d4f3a559ca7fc868f51f31
+SHA1: 051d46a995f5fdfc42fdc77b43294d88f823ea6f
+SHA256: 259562f5be6587ad8a485468a11aff8fc50cc8db103b9cbc67379b27fe14b333
+SHA512: 24c842bdfc23fd09b2a5f7f5db25aad77888358c6085416099b540e8a986b8d2f20892d4dafab71f460f129151759ba343024fe4011e147c75223c1abaf57630
+Homepage: https://github.com/ostreedev/ostree/
+Description: content-addressed filesystem for operating system binaries
+ libostree provides a library and tools for managing bootable, immutable,
+ versioned filesystem trees. It is like git in that it checksums
+ individual files and has a content-addressed object store; unlike git,
+ it "checks out" the files using hardlinks into an immutable directory
+ tree. This can be used to provide atomic upgrades with rollback, history
+ and parallel-installation, particularly useful on "fixed purpose"
+ systems such as embedded devices.
+ .
+ This package contains the executables used to manage and create
+ filesystem trees. It does not affect the boot process for the system
+ on which it is installed.
+
+Package: python3-libxml2-dbgsym
+Architecture: amd64
+Version: 2.15.4+dfsg-1+gems1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: libxml2
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Installed-Size: 539
+Depends: python3-libxml2 (= 2.15.4+dfsg-1+gems1)
+Filename: pool/stable/python3-libxml2-dbgsym_2.15.4+dfsg-1+gems1_amd64.deb
+Size: 407144
+MD5sum: f88d83f7bdea1d5da695213966e49ec2
+SHA1: db6d05dbffdd09c3c7ab73bb3ac11fc7fa3cf504
+SHA256: c2b86552c609d3614526f683263293f0574cb76f6f2594afe3cd30667508c7c4
+SHA512: 4234be628ffb713f5220c400ed0518406b16fe3bd82a89086debb23c1789f2e9966d97679ae9609fee5b0fd4e05972438a5dfb4248317aace12fc6eafd971013
+Description: debug symbols for python3-libxml2
+Build-Ids: 489742aea4ceca3bd18003d6775cf34b79953f57 a76e6ee2ba59eb4c68b8c4a5f619cdf9b8842abb
+
+Package: python3-libxml2
+Architecture: amd64
+Version: 2.15.4+dfsg-1+gems1
+Priority: optional
+Section: python
+Source: libxml2
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Installed-Size: 1112
+Depends: python3 (<< 3.16), python3 (>= 3.14~), python3:any, libc6 (>= 2.28), libxml2-16 (>= 2.15.2)
+Filename: pool/stable/python3-libxml2_2.15.4+dfsg-1+gems1_amd64.deb
+Size: 196832
+MD5sum: 272c7420454bce9fa9684c0ca07e5939
+SHA1: cd8224cef01167c939addb0a8e1af1552c28a47f
+SHA256: e87f1b35c6e572383470d98de56631333d3eeae8766bcfea9eff0c0de4e6e7f5
+SHA512: 24a8d17c4ad3b400f3d238fb4d16a744f0233105e16ad847e872c4fa09a9f752455abf33bf80e6a822eeaa8781c2482cd9853a6cdaf5d5eb1b8bf409e18a624a
+Homepage: http://xmlsoft.org
+Description: GNOME XML library - Python3 bindings
+ XML is a metalanguage to let you design your own markup language.
+ A regular markup language defines a way to describe information in
+ a certain class of documents (eg HTML). XML lets you define your
+ own customized markup languages for many classes of document. It
+ can do this because it's written in SGML, the international standard
+ metalanguage for markup languages.
+ .
+ This package contains the files needed to use the GNOME XML library
+ in Python3 programs.
+
+Package: quickshell-dbgsym
+Architecture: amd64
+Version: 0.3.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: quickshell
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 57622
+Depends: quickshell (= 0.3.2-1)
+Filename: pool/stable/quickshell-dbgsym_0.3.2-1_amd64.deb
+Size: 53915120
+MD5sum: bd3e11eb8dd72ccc80d456528cdd888c
+SHA1: 158841c294ef3eb982be48c559c702905109f9b4
+SHA256: c857e87fc23cf689d6e2eef01893f3490c0a2c98b660ce23761043113b91394b
+SHA512: e51ef303a413f23d04bcb179c6f3ee71cd6215cde0e7ceb40c767206992c96ade7d92f581cfcb8a7b991e3306e42c819b845b409490ee16ccfcf22ddf360847a
+Description: debug symbols for quickshell
+Build-Ids: 2a500cddcd1c467d8491f5470a2b7e0907dc44e4
+
+Package: quickshell
+Architecture: amd64
+Version: 0.3.2-1
+Priority: optional
+Section: x11
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 6973
+Depends: libc6 (>= 2.38), libcpptrace1 (>= 1.0.4), libdrm2 (>= 2.4.109), libegl1, libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libjemalloc2 (>= 5.3.0), libopengl0, libpam0g (>= 1.4.0), libpipewire-0.3-0t64 (>= 0.3.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.6.0), libqt6network6 (>= 6.6.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6waylandclient6 (>= 6.6.0), libqt6widgets6 (>= 6.6.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libxcb1, qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2), qt6-waylandclient-private-abi (= 6.8.2), hicolor-icon-theme, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts
+Filename: pool/stable/quickshell_0.3.2-1_amd64.deb
+Size: 1595868
+MD5sum: b22bac46cfdbf3eb765522f0bb62abec
+SHA1: f214326b5c03d6122fb284de05f0159266a708c1
+SHA256: 5f4d92028213ee43b1bd58b209f98c215eb41a00f97a2f05a5529f2558f7fab4
+SHA512: 9b5de38704db67d421354447cbdf3dbd48a68e7c42910d304f46db8854b097f81d8853c8f6dec5cd9b001b7baf5a13f4817686d02918870ea8fd7fed84210d82
+Homepage: https://github.com/quickshell-mirror/quickshell
+Description: flexible QtQuick-based desktop shell toolkit
+ Quickshell is a toolkit for building status bars, widgets, lock screens,
+ and other desktop components using Qt 6 and Qt Quick. It supports both
+ Wayland and X11, with integrations for PipeWire, MPRIS, the system tray,
+ PAM, Bluetooth, and compositor-specific features for Hyprland and
+ Sway/i3. Configuration is declarative QML with live hot reloading.
+
+Package: umbriel-dbgsym
+Architecture: amd64
+Version: 1.1.0-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: umbriel
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 75768
+Depends: umbriel (= 1.1.0-1)
+Filename: pool/stable/umbriel-dbgsym_1.1.0-1_amd64.deb
+Size: 73041448
+MD5sum: cd7c6edd7135ebb42cb79a1abbaa6cc7
+SHA1: 334bd006e1d2cdee3a1783214c7ff9717cfc1de7
+SHA256: 53899aaa97d85d514754dca20741c98c07dd859b46a57e7875c2e47506454e09
+SHA512: 6a957a8bc3115f97dc8502fe6fcf0aa49101673d7e998c32ac69a59f6db4e00e2d8f888d94b32b0d49eba66b058a0d63d6ccd7a74387d61254495b9f6dbf4ca3
+Description: debug symbols for umbriel
+Build-Ids: c56606314098643673788bdbb9572487eb9716e1
+
+Package: umbriel
+Architecture: amd64
+Version: 1.1.0-1
+Priority: optional
+Section: x11
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 6850
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.129), libegl1, libeis1 (>= 1.3), libgbm1 (>= 7.11~1), libgcc-s1 (>= 4.3), libgles2, libglib2.0-0t64 (>= 2.12.0), libinput10 (>= 1.29), libjemalloc2 (>= 5.0.0), liblcms2-2 (>= 2.6), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.44.0), libstdc++6 (>= 14), libtomlplusplus3t64 (>= 3.2.0), libudev1 (>= 183), libwayland-server0 (>= 1.24), libwlroots-0.20 (>= 0.20.0~), libxcb-icccm4 (>= 0.4.2), libxcb-randr0 (>= 1.3), libxcb-shape0, libxcb1 (>= 1.6), libxkbcommon0 (>= 1.12.3)
+Recommends: xwayland
+Filename: pool/stable/umbriel_1.1.0-1_amd64.deb
+Size: 1943404
+MD5sum: 82821f7625d1caf488d5478d47bed9d5
+SHA1: 23f0c65d0e683e27f90608aef8128c792a7b3f82
+SHA256: 994e4c01fa0fb9770a788518fee5dbdb3eea790153ee3acc4a2700a1dc25e793
+SHA512: d518c2e53c838d7d565539da579acf390927c2aac282a8d47566b0c77875dc6b04e0317b56256767a6bbf363b558b3d68e6f9b002abe5c4f90b7c8272a0833e7
+Homepage: https://github.com/noctalia-dev/umbriel
+Description: Wayland compositor built on wlroots
+ Umbriel is a Wayland compositor built on wlroots, with a configurable
+ tiling layout, workspace management, keybindings, animations and a
+ built-in scene graph and GLES2 renderer (umbrielfx). It ships a session
+ launcher, a Wayland session entry, a default configuration and effect
+ presets.
+ .
+ Start a native session with start-umbriel or select the Umbriel session
+ from a display manager. Optional integrations include Xwayland, a systemd
+ or dinit user manager, and xdg-desktop-portal-umbriel.
+
+Package: uupd-dbgsym
+Architecture: amd64
+Version: 1.5.10-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: uupd
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 2962
+Depends: uupd (= 1.5.10-1)
+Filename: pool/stable/uupd-dbgsym_1.5.10-1_amd64.deb
+Size: 2564820
+MD5sum: d9c0304e4187af096959bb88f51ca3e0
+SHA1: 3c8e3b96ac7dd9d3bd27c93baf0c35010649ed88
+SHA256: ffc783e65fdf655ce4fb7447d9263bdd0a56738155d6de3b6bac0c214836ce38
+SHA512: 763215c6dc1f338396ad288328ac9abed5b20ed70a96e755f6e9e6ba75f37b888f6ad0a5aa61b451ac20c2f69c9e5e4467098c9f01d89ef7b7178c0d46a9f3f0
+Description: debug symbols for uupd
+Build-Ids: 00acc4f89826ab2b58e85a9b88bf15f77f8463a0
+
+Package: uupd
+Architecture: amd64
+Version: 1.5.10-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 6715
+Depends: libnotify-bin, systemd
+Recommends: bootc | rpm-ostree, distrobox, flatpak, fwupd, podman, polkitd, skopeo
+Filename: pool/stable/uupd_1.5.10-1_amd64.deb
+Size: 2227716
+MD5sum: ecf9af02780018c4e7a48bd02be4b8dc
+SHA1: 54d37bbaa2e1fe56457f36fe3a5ca7b85b599432
+SHA256: 3f12e0f872157113628e1af2cc2cf65b501a2df177d513a6188803f10c5e421a
+SHA512: 220fdc2ff6d47ff7ea721cfdf7b74881407280d00c77544733caef3abf2f39fe095ada24c89435696da60e366a9aabd340c56b94028a4cd4237ac75b9161055a
+Homepage: https://github.com/ublue-os/uupd
+Description: centralized update service for Universal Blue images
+ uupd performs scheduled and on-demand updates of flatpak applications,
+ distrobox containers, Brew packages, firmware and bootc/rpm-ostree based
+ host systems. The package includes the systemd service and timer units,
+ the polkit rule for unprivileged activation and the default configuration
+ under /usr/lib/uupd, which may be overridden from /etc/uupd/config.json.
+
+Package: voxtype-meetings-gtk4
+Architecture: amd64
+Version: 1.3.2-1
+Priority: optional
+Section: sound
+Source: voxtype
+Maintainer: Peter Jackson <pete@peteonrails.com>
+Installed-Size: 4085
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.0.0), libpango-1.0-0 (>= 1.14.0), voxtype (= 1.3.2-1)
+Filename: pool/stable/voxtype-meetings-gtk4_1.3.2-1_amd64.deb
+Size: 1558468
+MD5sum: ab993dc115f3e42241805ff2e2fe63f7
+SHA1: bc79ea4e722e6f2f817543435b8aaa2c7c147939
+SHA256: 248dfa587447db0f3f01ac5852111925c5891f05c8e78f0c8b26e1ddc78bfdfe
+SHA512: ba4158a4da88edcac67fc70c543c0d52feea97a44dd9cb6b006691559277484d3071f4fb559ed9179421d2a47939a4e1c20bcbaa4c2dc1dfe25886580c30f728
+Homepage: https://github.com/peteonrails/voxtype
+Description: GTK4 meetings window for Voxtype
+ The GTK4 meetings window: the live transcript, past meetings, notes and
+ the assistant in a normal window. `voxtype meeting view` opens it on
+ desktops without Quickshell, and uses the Quickshell view when that is
+ installed.
+
+Package: voxtype-osd-gtk4
+Architecture: amd64
+Version: 1.3.2-1
+Priority: optional
+Section: sound
+Source: voxtype
+Maintainer: Peter Jackson <pete@peteonrails.com>
+Installed-Size: 2551
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.0.0), libgtk4-layer-shell0 (>= 1.3.0), voxtype (= 1.3.2-1)
+Filename: pool/stable/voxtype-osd-gtk4_1.3.2-1_amd64.deb
+Size: 820104
+MD5sum: 34faa0d490e8aabc810b3ccd7b12d204
+SHA1: 2edd7d6ae0bc0d8eff2eacfffab738b60fa765ec
+SHA256: 36a7b81272b495b8d70777c7e142828d76b198b3fb2de32625d491abd314982c
+SHA512: 80abaf7335aeeb36206e159b9f38b90c071e6144872b8dd91326bc6d808ea5011deb91e127819a1d520d803511a5c24cd812d0cef650ad15677543b8f9248136
+Homepage: https://github.com/peteonrails/voxtype
+Description: GTK4 waveform OSD for Voxtype
+ The GTK4 frontend for voxtype-osd: a layer-shell overlay that shows the
+ recording waveform. voxtype-osd uses it automatically when it is
+ installed and falls back to the other frontends when it is not.
+
+Package: voxtype
+Architecture: amd64
+Version: 1.3.2-1
+Priority: optional
+Section: sound
+Maintainer: Peter Jackson <pete@peteonrails.com>
+Installed-Size: 169250
+Depends: libasound2t64 (>= 1.0.29), libc6 (>= 2.39), libgcc-s1 (>= 4.2), libstdc++6 (>= 12), libvulkan1 (>= 1.2.131.2), init-system-helpers (>= 1.52), curl
+Recommends: wtype, wl-clipboard, voxtype-osd-gtk4 (= 1.3.2-1), voxtype-meetings-gtk4 (= 1.3.2-1)
+Suggests: ydotool, libnotify-bin, pipewire
+Filename: pool/stable/voxtype_1.3.2-1_amd64.deb
+Size: 32963892
+MD5sum: 05fb32304316db5b150d8bc63d892d0b
+SHA1: 347009f002a2faffd3e5e73a3e5714066bd76b3c
+SHA256: 51096518548250b5daff659443032edb30340f27f74bf0a63bfc12bcdcc50dac
+SHA512: 32113b7bb89342b62d003d8cac852927a3e9e1cb469616f980fbb9608ff4bc15523b60a4795a989211d34b67f710bccd39b7e85b26cc4b4e471524a44a3f3734
+Homepage: https://github.com/peteonrails/voxtype
+Description: Push-to-talk voice-to-text for Linux
+ Voxtype is a push-to-talk voice-to-text daemon for Linux.
+ Optimized for Wayland, works on X11 too.
+ Hold a hotkey while speaking, release to transcribe and output text at
+ your cursor position.
+ .
+ Features:
+  - Works on any Linux desktop using kernel-level input (evdev)
+  - Fully offline transcription using whisper.cpp, plus Parakeet and
+    Cohere GGUF models through transcribe.cpp
+  - On-screen waveform while recording (voxtype-osd)
+  - Fallback chain: wtype (Wayland, CJK support), ydotool (X11), clipboard
+  - Configurable hotkeys, models, and output modes
+ .
+ Note: User must be in the 'input' group for hotkey detection.
+ .
+ This package includes the AVX2 and Vulkan builds, the GGUF
+ workers, the OSD launcher, the Quickshell OSD frontend and its audio
+ bridge, OSD styles and the Omarchy Settings plugin. The GTK4 OSD frontend
+ is in voxtype-osd-gtk4, and the GTK4 meetings window in
+ voxtype-meetings-gtk4.
+
+Package: wayland-protocols
+Architecture: all
+Version: 1.50-1+gems1
+Multi-Arch: foreign
+Priority: optional
+Section: libdevel
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 1153
+Filename: pool/stable/wayland-protocols_1.50-1+gems1_all.deb
+Size: 137992
+MD5sum: 180fbe641e16bb45a9c3175ec940c9b1
+SHA1: 150f2506bb0044fcbf1efcdcc472b3afb04968dd
+SHA256: 1440c9c3b08b7d579e4cf358c57e9834a8aa93020b8e74c11ead2fbd1975bf32
+SHA512: 453f4c9ef1b3610e41e74635359ae41c1790c6616528be10744b046133832849ae78f456e06908dd8e7c43418032fd4c9020b02d1de9ac4ef0f85add3e8ccbe1
+Homepage: https://wayland.freedesktop.org/
+Description: wayland compositor protocols
+ Wayland protocols that add functionality not available in the Wayland core
+ protocol. Such protocols either add completely new functionality, or extend
+ the functionality of some other protocol either in Wayland core, or some other
+ protocol in wayland-protocols.
+

@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: sid
+Components: main
+Date: Mon, 21 Dec 2026 17:56:27 +0000
+Description: Gems prebuilt Debian packages (sid)
+Label: Gems
+Origin: Gems
+Suite: sid
+MD5Sum:
+ fe87a1ec9732176e97e2161f0c5ae627            23012 main/binary-amd64/Packages
+ 1d737501aa07e61e3aa6e0e9d33e3b33             8857 main/binary-amd64/Packages.gz
+ 5c14a546ec8905a497dab3ca229ca2e6             8320 main/binary-amd64/Packages.xz
+SHA1:
+ 16c2a66f4828a313432649be6bef127e822cc4ab            23012 main/binary-amd64/Packages
+ 6703b797295143c9e4cccc0c9522fa054dccdc5a             8857 main/binary-amd64/Packages.gz
+ 289fdc14396c47da316141e56a5bf3b85fdcf109             8320 main/binary-amd64/Packages.xz
+SHA256:
+ f06d4c3cf424694ac6ca96d5c23e772a11dcddcc9cbe81eed1e80dff1e46491b            23012 main/binary-amd64/Packages
+ 20f72febc23a55a8a518bc7982432cb1e7e08939c55d528e53db44061f0e40a5             8857 main/binary-amd64/Packages.gz
+ a5fdff8cfd18abbc3e9a64dd2896eda5bba4f4e0af88dfed20a8cbd7bf4f0098             8320 main/binary-amd64/Packages.xz
+SHA512:
+ d49c95723e8628f11750bb517749dedec1e4f7c1fe91f36936ed001001ad4324b1e6733313d60573f01bb8ec246d941d102e23cef50b21adf0c9f6c1ca455768            23012 main/binary-amd64/Packages
+ cd1433c4a30892fe20b2167a9a5bce015f4d7af7f6cce6994643a148fe5ae567d5b973ec47755b7b46185de4d53711ba694a6fa12f7e53c6d3c0bea896d8eeb8             8857 main/binary-amd64/Packages.gz
+ 7cf311e3a5505bd26a5e99cae944ef8b954dc29aa1b967bbddfc62bab1d434a1f926e8e33d760505761ea2f7654fe8a25b79fd78210ae44f71360591b287b395             8320 main/binary-amd64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRlKsy1HcK/NxWLfjUOy9sXrun45wUCayloSwAKCRAOy9sXrun4
+51ONAP90GhDC4uNzyLeJSTNrG4boYznL+/7/maX6565JJ5QqEwEAgA0S/wwsrtmj
+nxYRs8BvULGTwyvqWyyHrqDK952/JAY=
+=VoN8
+-----END PGP SIGNATURE-----

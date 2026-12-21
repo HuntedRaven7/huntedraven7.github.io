@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Mon, 21 Dec 2026 17:56:22 +0000
+Description: Gems prebuilt Debian packages (stable)
+Label: Gems
+Origin: Gems
+Suite: stable
+MD5Sum:
+ 80cacecf1b058111ee2e97f92d052724           132830 main/binary-amd64/Packages
+ a0c7916c1df7c45bc697bd834127699d            40350 main/binary-amd64/Packages.gz
+ 8b729e18d0b2e5d07b5b46e882ab4a84            34416 main/binary-amd64/Packages.xz
+SHA1:
+ d4ead676abc1f210dee8e0da5bee2ed899d4de76           132830 main/binary-amd64/Packages
+ d991d75c011a7f3d30d54e052297e7c2826bb058            40350 main/binary-amd64/Packages.gz
+ 92112b990cab73886434e9ccfd577183fb12bd38            34416 main/binary-amd64/Packages.xz
+SHA256:
+ d20bbaf2b1cd414d6667f35ab67b37da87215bafd61e0b6fe69f523b08baedd0           132830 main/binary-amd64/Packages
+ dd25992a3ad30f78207ceea63a70209cb0934a481dbdd4824d57509629a2aa04            40350 main/binary-amd64/Packages.gz
+ 029564dae64af392bf2569ce999b35a443174d332ff9c370e60f8d04bd19f3ac            34416 main/binary-amd64/Packages.xz
+SHA512:
+ 6a01b1d92d54db579754640c6ed133048b271db38e1e260ae9bef097710bd407bf44117d8fc07c4827a5454495dd4bcba01be8138c04e6320ea71c29e4d6331a           132830 main/binary-amd64/Packages
+ 75dec63fba9fb9844dc17f382f2d5e8be070d40f12c5e76a1f4bd75394c42fa49a92118f94cff63a92924d6c05d199db16adc1033f06e25a804f8ab68df7f982            40350 main/binary-amd64/Packages.gz
+ 116b26131607bddb7b081f92100a39fd86aecde79bd8ce93c9d191254ba46ccd84e151a52da92203a066f6a96bf0f5fa99a9e1ccf60206fa9a75815c7cd26d19            34416 main/binary-amd64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRlKsy1HcK/NxWLfjUOy9sXrun45wUCayloRgAKCRAOy9sXrun4
+5+mhAP9+7/8bsVCGbQgA6L/U3lcUZ/OKH8U6SYgD26t2/WLyLAD6A6ERXf3TbqtS
+ZlbHg+uJIBnmrFP7OXJtdfqzQmQt4gA=
+=i3R3
+-----END PGP SIGNATURE-----
