@@ -19,6 +19,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Restore Gems APT repository
+        run: |
+          if git fetch --no-tags origin gems-artifacts 2>/dev/null; then
+            mkdir -p public/gems
+            git archive FETCH_HEAD | tar -x -C public/gems
+          else
+            echo "No Gems artifacts branch yet; skipping"
+          fi
       - uses: actions/setup-node@v4
         with:
           node-version: 22
