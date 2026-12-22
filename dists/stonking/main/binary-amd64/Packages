@@ -1,0 +1,266 @@
+Package: bootc
+Architecture: amd64
+Version: 1.17.6-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 33026
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.40.0), libostree-1-1 (>= 2025.3), libpcre2-8-0 (>= 10.22), libssl4 (>= 4.0.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4), composefs, ostree (>= 2025.3), skopeo, systemd, zstd
+Recommends: bootupd, dracut-core, podman
+Filename: pool/stonking/bootc_1.17.6-1_amd64.deb
+Size: 8362374
+MD5sum: 74b34ed724e5b40cf60640aebb517b6c
+SHA1: 4a0d54796154d025bfc13ba8e537f8199f1b3183
+SHA256: abaf329a603d1e3eb625b8ca72283c96f11de81b77414beb2b02522a8d627887
+SHA512: a707bef3880c21acb0e9860424d4c99097ece15bf3963afeed105fefc53940b8cfd3ea2a333cb424189bf9c15fd3a756a46e6d1ccdc92a3b9aead7cfb19479ba
+Homepage: https://bootc.dev
+Description: Transactional, in-place OS updates using OCI images
+ bootc applies OCI/Docker container images as bootable host systems and
+ performs transactional, in-place operating system updates.
+ .
+ It installs and manages bootable container images, including systemd
+ units, dracut initramfs integration and the system-reinstall-bootc and
+ bootc-initramfs-setup helpers.
+
+Package: bootupd
+Architecture: amd64
+Version: 0.4.1-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 4013
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libssl4 (>= 4.0.0), systemd
+Recommends: efibootmgr, grub-common
+Filename: pool/stonking/bootupd_0.4.1-1_amd64.deb
+Size: 1404514
+MD5sum: b6a0669ac8899a52bf1dda028fc5caef
+SHA1: c67dab2e44294ee3ab8ba27bd871925892481a4d
+SHA256: 2e54f29c2c0b4150d2cc781ecd97b88860a6531a0bff7d7897917f75037f2ac5
+SHA512: ba6a3a4b657d85dd0f03473793705130576d80fc08d86e963f58891a33b2dd0077b556208d8c553dd150e1ae74cd5f63692b8f38901c26d51f82e11db8d4d0b1
+Homepage: https://github.com/coreos/bootupd
+Description: distribution-independent bootloader updater
+ bootupd updates the platform firmware bootloader independently of the host
+ package manager, using an A/B-style update payload for both BIOS and UEFI
+ systems. It also provides the bootupctl command line interface and the
+ varlink service used to trigger updates from the systemd units.
+
+Package: brew-proxy
+Architecture: amd64
+Version: 0.4.0-1
+Priority: optional
+Section: utils
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 9316
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), dbus, homebrew, polkit
+Filename: pool/stonking/brew-proxy_0.4.0-1_amd64.deb
+Size: 1822604
+MD5sum: 032e1dbe340629712800c97baebbe2e6
+SHA1: 903260014dd632e9dd500ecd359ff124930109c1
+SHA256: 18288e8d8d3aa42cbaa9cb04821f58328b7a922b470ce86a243fcbd00953418d
+SHA512: c0bb7dca5d54e4810b6c61053f8cd1a01b64e1bc229f77764a370f0280b87fbdc9803437c901aaf3c458cf2b8933716db90b4b1654d6d97fae3696090460fd27
+Description: D-Bus activated proxy for a safer Homebrew setup
+ brew-proxy runs Homebrew commands through a D-Bus service so that a desktop
+ user does not need to grant the client direct access to the Homebrew prefix.
+ It ships the client, daemon, D-Bus and polkit policy, systemd units, and
+ shell integration from the upstream project.
+
+Package: homebrew
+Architecture: amd64
+Version: 7.0.21-1
+Priority: optional
+Section: utils
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 4748
+Depends: curl, git, procps, sudo, zstd
+Filename: pool/stonking/homebrew_7.0.21-1_amd64.deb
+Size: 4826928
+MD5sum: 5da246d76ca35b925c719c56db234c65
+SHA1: 0b810bc5df50650719e49a801d8a7d3635ae8fe1
+SHA256: ead25e8cf2a66d2f266ebf7c85e691d25b33208f5e0fb118cc389e4afb3727b2
+SHA512: 85086971b253da2a43ae8361fca26d538846ef2b910fff37664ecf5c2bfb604c976b2ec8e3cb212b6355a9bb5780979e723455af02af82ad9f415c7b4104941e
+Description: package manager for Linux, prebuilt for bootc images
+ Homebrew is a package manager that installs software without relying on the
+ distribution package manager. This package ships a pinned Homebrew tree and
+ the profile, systemd, and shell integration files used by Universal Blue's
+ Homebrew setup.
+ .
+ The Homebrew prefix is unpacked from /usr/share/homebrew.tar.zst on first
+ boot by the included systemd unit.
+
+Package: ly
+Architecture: amd64
+Version: 1.5.1-1
+Priority: optional
+Section: x11
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 2560
+Depends: libc6 (>= 2.44), libpam0g (>= 0.99.7.1), libxcb1, libpam-runtime, xauth
+Recommends: brightnessctl, xserver-xorg
+Filename: pool/stonking/ly_1.5.1-1_amd64.deb
+Size: 825664
+MD5sum: 50fea17828aac3cc48f77c56a16ff34b
+SHA1: 5856f8b5e2f9d6ab801228374ce312331306508f
+SHA256: a2bb03fb3d5077017719414a3b5f62d8a07c299b85d35a953029761554160f1e
+SHA512: dc98de28cd8bbc0012d68e67c1d5e1f1dcdfad9fba1c17cda3ecd05a5f81d8f29df078663cf702b4dd689c6cc068f21ecdeecde922eca1dfcd9a6e07a8c4abf4
+Description: lightweight TUI display manager
+ Ly is a small display manager with a ncurses-like terminal interface. It
+ supports Linux and BSD, can launch X11 and Wayland sessions, and integrates
+ with systemd through ly@.service.
+ .
+ This package includes the Ly binary, systemd units, PAM configuration,
+ default configuration, languages, and custom-session examples.
+
+Package: quickshell
+Architecture: amd64
+Version: 0.3.2-1
+Priority: optional
+Section: x11
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 6509
+Depends: libc6 (>= 2.38), libcpptrace1 (>= 1.0.4), libdrm2 (>= 2.4.109), libegl1, libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.80.0), libjemalloc2 (>= 5.3.0), libopengl0, libpam0g (>= 1.4.0), libpipewire-0.3-0t64 (>= 0.3.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.6.0), libqt6network6 (>= 6.6.0), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.6.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libxcb1, qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), hicolor-icon-theme, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts
+Filename: pool/stonking/quickshell_0.3.2-1_amd64.deb
+Size: 1695478
+MD5sum: 502a9eba8e2e2edf4db16c0f3b3ffcf6
+SHA1: 529a582db943c6c6bf8282a1c7809e3f0ca09de6
+SHA256: 1f27cbad26e9f2cb176a91a208e026895c91e5b54d8fd44a029001b9dec87aa1
+SHA512: 39e67d1676e59900503f9beef49dfc7c1dcdae4ad319b1c9db23f90dd48b0331810937a8db4e9098f68a54a82dc61b5085aaace764e7f783a07555332d514514
+Homepage: https://github.com/quickshell-mirror/quickshell
+Description: flexible QtQuick-based desktop shell toolkit
+ Quickshell is a toolkit for building status bars, widgets, lock screens,
+ and other desktop components using Qt 6 and Qt Quick. It supports both
+ Wayland and X11, with integrations for PipeWire, MPRIS, the system tray,
+ PAM, Bluetooth, and compositor-specific features for Hyprland and
+ Sway/i3. Configuration is declarative QML with live hot reloading.
+
+Package: umbriel
+Architecture: amd64
+Version: 1.1.0-1
+Priority: optional
+Section: x11
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 6026
+Depends: libc6 (>= 2.44), libcairo2 (>= 1.2.4), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.129), libegl1, libeis1 (>= 1.3), libgbm1 (>= 7.11~1), libgcc-s1 (>= 4.3), libgles2, libglib2.0-0t64 (>= 2.12.0), libinput10 (>= 1.29), libjemalloc2 (>= 5.0.0), liblcms2-2 (>= 2.6), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.44.0), libstdc++6 (>= 14), libtomlplusplus3t64 (>= 3.2.0), libudev1 (>= 183), libwayland-server0 (>= 1.24), libwlroots-0.20 (>= 0.20.0~), libxcb-icccm4 (>= 0.4.2), libxcb-randr0 (>= 1.3), libxcb-shape0, libxcb1 (>= 1.6), libxkbcommon0 (>= 1.12.3)
+Recommends: xwayland
+Filename: pool/stonking/umbriel_1.1.0-1_amd64.deb
+Size: 1914092
+MD5sum: 9dc484690b8e65bd46910b8a25e90285
+SHA1: 355fdd3fd3b2346d0e318249ef33d2aec2bea02b
+SHA256: b4216b6d2616e5379b326e52c1be19980b876cb61f9e090393c22187bdafc658
+SHA512: aff76285b9599380aca4e8e577e954f8efd19874676eb42cb464d313d0a131502ede6ae58af4d6c681dacd6c3fe6f872e7aa133184042d8654d25bbb0f13a178
+Homepage: https://github.com/noctalia-dev/umbriel
+Description: Wayland compositor built on wlroots
+ Umbriel is a Wayland compositor built on wlroots, with a configurable
+ tiling layout, workspace management, keybindings, animations and a
+ built-in scene graph and GLES2 renderer (umbrielfx). It ships a session
+ launcher, a Wayland session entry, a default configuration and effect
+ presets.
+ .
+ Start a native session with start-umbriel or select the Umbriel session
+ from a display manager. Optional integrations include Xwayland, a systemd
+ or dinit user manager, and xdg-desktop-portal-umbriel.
+
+Package: uupd
+Architecture: amd64
+Version: 1.5.10-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 7125
+Depends: libnotify-bin, systemd
+Recommends: bootc | rpm-ostree, distrobox, flatpak, fwupd, podman, polkitd, skopeo
+Filename: pool/stonking/uupd_1.5.10-1_amd64.deb
+Size: 2593130
+MD5sum: 07f0da61556a16322f5dba01c1b2044a
+SHA1: 062d49d0daa6303d78b5acc9862b03c0bb920512
+SHA256: dc1f437cea070775e0f3b02e39a4b50b62a9a86522db05dd54b203edbf9c2460
+SHA512: 8393f92ecb2a492295145e07fcd7eaed8bbb3f906e673988055e221c7b2ffe25557b3bbc64bbb891bb329f7827d2703701dedb29edb143aa24897b5eb63af81f
+Homepage: https://github.com/ublue-os/uupd
+Description: centralized update service for Universal Blue images
+ uupd performs scheduled and on-demand updates of flatpak applications,
+ distrobox containers, Brew packages, firmware and bootc/rpm-ostree based
+ host systems. The package includes the systemd service and timer units,
+ the polkit rule for unprivileged activation and the default configuration
+ under /usr/lib/uupd, which may be overridden from /etc/uupd/config.json.
+
+Package: voxtype-meetings-gtk4
+Architecture: amd64
+Version: 1.3.2-1
+Priority: optional
+Section: sound
+Source: voxtype
+Maintainer: Peter Jackson <pete@peteonrails.com>
+Installed-Size: 4093
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.0.0), libpango-1.0-0 (>= 1.14.0), voxtype (= 1.3.2-1)
+Filename: pool/stonking/voxtype-meetings-gtk4_1.3.2-1_amd64.deb
+Size: 1669684
+MD5sum: 276bb57e8c016bf7cbbc80227925d707
+SHA1: 6e54a475a0bc38dd78cb0a312e0814571861d1dc
+SHA256: e68204527cdf39aea85afc0def6206fd98c3561d24164a9ee40f1f2bb3309473
+SHA512: ce5f726806862bb84fcdc0ffd521b617133932d3a51a671027d62dcb8f14244854dc711b8201187571708b5fff44905d394a4c378f5b4ff068d9329b9dbb105e
+Homepage: https://github.com/peteonrails/voxtype
+Description: GTK4 meetings window for Voxtype
+ The GTK4 meetings window: the live transcript, past meetings, notes and
+ the assistant in a normal window. `voxtype meeting view` opens it on
+ desktops without Quickshell, and uses the Quickshell view when that is
+ installed.
+
+Package: voxtype-osd-gtk4
+Architecture: amd64
+Version: 1.3.2-1
+Priority: optional
+Section: sound
+Source: voxtype
+Maintainer: Peter Jackson <pete@peteonrails.com>
+Installed-Size: 2552
+Depends: libc6 (>= 2.43), libcairo2 (>= 1.10.0), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.0.0), libgtk4-layer-shell0 (>= 1.0.2), voxtype (= 1.3.2-1)
+Filename: pool/stonking/voxtype-osd-gtk4_1.3.2-1_amd64.deb
+Size: 889616
+MD5sum: 2f9b316bc3ab4abafb94379964db93e3
+SHA1: 6eaaef8dd9b28bf85d80cc804982e22a698de338
+SHA256: 2f981f93345b1700977a900baca657e62c9fcd0efc23fa10caacbe1d34e112ff
+SHA512: 4c3b9d9e5f4224c1e5131de85db32b9da7b0bb3ec0f03c0a7a38d35cc089278114112189747c932a1e439817e8cb2c81be21d028cf5e2247f649bc1befd3725b
+Homepage: https://github.com/peteonrails/voxtype
+Description: GTK4 waveform OSD for Voxtype
+ The GTK4 frontend for voxtype-osd: a layer-shell overlay that shows the
+ recording waveform. voxtype-osd uses it automatically when it is
+ installed and falls back to the other frontends when it is not.
+
+Package: voxtype
+Architecture: amd64
+Version: 1.3.2-1
+Priority: optional
+Section: sound
+Maintainer: Peter Jackson <pete@peteonrails.com>
+Installed-Size: 169832
+Depends: libasound2t64 (>= 1.0.29), libc6 (>= 2.43), libgcc-s1 (>= 4.2), libstdc++6 (>= 12), libvulkan1 (>= 1.2.131.2), curl
+Recommends: wtype, wl-clipboard, voxtype-osd-gtk4 (= 1.3.2-1), voxtype-meetings-gtk4 (= 1.3.2-1)
+Suggests: ydotool, libnotify-bin, pipewire
+Filename: pool/stonking/voxtype_1.3.2-1_amd64.deb
+Size: 36374316
+MD5sum: 480069d3e24c0b9474d28a16a1927b84
+SHA1: 129ab7de3ac02d99960fede7b1ecb9f420c8c703
+SHA256: 2461b432084fe7b29ed9e5691522941c42ef1bdbc3ee58d5a30f99efa4717ae9
+SHA512: cd80a0f0afa037e95660d06d0116055519c7d6ec938256755881f6657be2e61f6db2943ebee8a9a6f87541727a499cd12acb50ef3c4a3a548e6045b73d569d6a
+Homepage: https://github.com/peteonrails/voxtype
+Description: Push-to-talk voice-to-text for Linux
+ Voxtype is a push-to-talk voice-to-text daemon for Linux.
+ Optimized for Wayland, works on X11 too.
+ Hold a hotkey while speaking, release to transcribe and output text at
+ your cursor position.
+ .
+ Features:
+  - Works on any Linux desktop using kernel-level input (evdev)
+  - Fully offline transcription using whisper.cpp, plus Parakeet and
+    Cohere GGUF models through transcribe.cpp
+  - On-screen waveform while recording (voxtype-osd)
+  - Fallback chain: wtype (Wayland, CJK support), ydotool (X11), clipboard
+  - Configurable hotkeys, models, and output modes
+ .
+ Note: User must be in the 'input' group for hotkey detection.
+ .
+ This package includes the AVX2 and Vulkan builds, the GGUF
+ workers, the OSD launcher, the Quickshell OSD frontend and its audio
+ bridge, OSD styles and the Omarchy Settings plugin. The GTK4 OSD frontend
+ is in voxtype-osd-gtk4, and the GTK4 meetings window in
+ voxtype-meetings-gtk4.
+

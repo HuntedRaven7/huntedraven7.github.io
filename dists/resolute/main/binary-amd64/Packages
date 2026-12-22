@@ -1,0 +1,378 @@
+Package: bootc
+Architecture: amd64
+Version: 1.17.6-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 33027
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.40.0), libostree-1-1 (>= 2025.3), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4), composefs, ostree (>= 2025.3), skopeo, systemd, zstd
+Recommends: bootupd, dracut-core, podman
+Filename: pool/resolute/bootc_1.17.6-1_amd64.deb
+Size: 8363406
+MD5sum: 7a5823c473a97a697e35c00df5d80282
+SHA1: b0993877a0051254466316650b1434f0d8867ed6
+SHA256: 806a9345d07ff67e08f4d36a97ad0146f94be62877f3783653154dab2f166553
+SHA512: 2f196df621455e3eedc087cbaa57ba567b698abc64d5862e057c5e06324faf8cf80e4131e651c0666c3e9b2893db6f17503f48046d55c26625d613d6ed8ee8a2
+Homepage: https://bootc.dev
+Description: Transactional, in-place OS updates using OCI images
+ bootc applies OCI/Docker container images as bootable host systems and
+ performs transactional, in-place operating system updates.
+ .
+ It installs and manages bootable container images, including systemd
+ units, dracut initramfs integration and the system-reinstall-bootc and
+ bootc-initramfs-setup helpers.
+
+Package: bootupd
+Architecture: amd64
+Version: 0.4.1-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 4013
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libssl3t64 (>= 3.0.0), systemd
+Recommends: efibootmgr, grub-common
+Filename: pool/resolute/bootupd_0.4.1-1_amd64.deb
+Size: 1404516
+MD5sum: 72a43f384a7d1ad253a2192c88b77e05
+SHA1: dbdffe49b9e5f05fcc94ee9137cc3f42d5ffc102
+SHA256: 0cc2301be38d5f49a9ba563cfd09e8577ff545059309857fd370fb1af148927f
+SHA512: 489d1de0c1137aa0d68ce5df1bc31c680d095f8f3eeeba6637205c21db4ae392aa9e835adf2ebe190bd8b7c6afbbf7b067e3bfea2aeab96c6e4eabbc8d51ba76
+Homepage: https://github.com/coreos/bootupd
+Description: distribution-independent bootloader updater
+ bootupd updates the platform firmware bootloader independently of the host
+ package manager, using an A/B-style update payload for both BIOS and UEFI
+ systems. It also provides the bootupctl command line interface and the
+ varlink service used to trigger updates from the systemd units.
+
+Package: brew-proxy
+Architecture: amd64
+Version: 0.4.0-1
+Priority: optional
+Section: utils
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 9316
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), dbus, homebrew, polkit
+Filename: pool/resolute/brew-proxy_0.4.0-1_amd64.deb
+Size: 1822902
+MD5sum: 517ef245ecf364569a4c1df73a88635b
+SHA1: e03e31d4813be883e19353800e6f36185fe09153
+SHA256: 7b27d644f5c8d6a7ed051f14295a94dc6103218bf9b7e2a339d02d9440e5d084
+SHA512: 0bd8055e7ca36a3479bfe3b85e30aa5b29faa95c624f08e0bae98485294b47f535e3a133651c8b723959c22bf1781c4a6c6bd78956926b0ae797fd3a9c6abd99
+Description: D-Bus activated proxy for a safer Homebrew setup
+ brew-proxy runs Homebrew commands through a D-Bus service so that a desktop
+ user does not need to grant the client direct access to the Homebrew prefix.
+ It ships the client, daemon, D-Bus and polkit policy, systemd units, and
+ shell integration from the upstream project.
+
+Package: homebrew
+Architecture: amd64
+Version: 7.0.21-1
+Priority: optional
+Section: utils
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 4757
+Depends: curl, git, procps, sudo, zstd
+Filename: pool/resolute/homebrew_7.0.21-1_amd64.deb
+Size: 4833004
+MD5sum: a62fc3477c20f0d8c5c8cd5aa84f4cba
+SHA1: 3350194beb285400757071e747303e77651c8cc7
+SHA256: 2b3f373e81d38b9666f2ee76ca7e1b772c78fa540f9c7cb62253cc0cf393d92d
+SHA512: 32def3283fa8cf9c18e8c808f2a65e8ac577e6f3904f09ca19f8ca567863cdb4c96295c6c4a8107ce7ee285ba903db641ef8245fb0580b5da1a293f5e07037ba
+Description: package manager for Linux, prebuilt for bootc images
+ Homebrew is a package manager that installs software without relying on the
+ distribution package manager. This package ships a pinned Homebrew tree and
+ the profile, systemd, and shell integration files used by Universal Blue's
+ Homebrew setup.
+ .
+ The Homebrew prefix is unpacked from /usr/share/homebrew.tar.zst on first
+ boot by the included systemd unit.
+
+Package: libcpptrace-dev
+Architecture: amd64
+Version: 1.0.4-2+gems1
+Priority: optional
+Section: libdevel
+Source: cpptrace
+Maintainer: Michael Lloyd <michael@micl.dev>
+Installed-Size: 100
+Depends: libcpptrace1 (= 1.0.4-2+gems1), libzstd-dev
+Filename: pool/resolute/libcpptrace-dev_1.0.4-2+gems1_amd64.deb
+Size: 37124
+MD5sum: e192b5308822059312c85d0bc4b7c370
+SHA1: 8633df6376942885ca2f390034149dca78f123c7
+SHA256: c09ccfce96e83595b0c2f589465a62cae0c8bef2d94c979c0cc20aaaa634ec73
+SHA512: 36d00bef02bfbdbb34edace49543ae82613134489749292bd8b4e3d3e2beb277dd6aaf9657acaaf700acfa354899e21d9d011bb0c750c69806c1c6eb81f23bff
+Homepage: https://github.com/jeremy-rifkin/cpptrace
+Description: simple, portable, and self-contained C++ stacktrace library
+ Cpptrace is a simple and portable C++ stacktrace library supporting
+ C++11 and newer. It provides human-readable stack traces with source
+ file names, line numbers, and function names. It can also capture
+ stack traces from thrown exceptions for debugging and crash diagnostics.
+
+Package: libcpptrace1
+Architecture: amd64
+Version: 1.0.4-2+gems1
+Priority: optional
+Section: libs
+Source: cpptrace
+Maintainer: Michael Lloyd <michael@micl.dev>
+Installed-Size: 462
+Depends: libc6 (>= 2.35), libdwarf1 (>= 1:0.11.1), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14), libunwind8
+Filename: pool/resolute/libcpptrace1_1.0.4-2+gems1_amd64.deb
+Size: 171966
+MD5sum: aa3eeecd1fdd36aba54464d7107a3bcc
+SHA1: 172a704ddb321c10827a93e92ee129800ef8e906
+SHA256: 50c1cc177d4b754192b3e2240900e95627669f2ebddf43ed2c55bb93407952ef
+SHA512: 5ddd55cec07bb50bf37063fd17230fdf9d2f419d3f0cea27ca1429187047f6681613eb49176df1bdddc9bdbe41460f7c5a004ac969f731b9cb1ccb843eb195e9
+Homepage: https://github.com/jeremy-rifkin/cpptrace
+Description: simple, portable, and self-contained C++ stacktrace library
+ Cpptrace is a simple and portable C++ stacktrace library supporting
+ C++11 and newer. It provides human-readable stack traces with source
+ file names, line numbers, and function names. It can also capture
+ stack traces from thrown exceptions for debugging and crash diagnostics.
+
+Package: libwlroots-0.20-dev
+Architecture: amd64
+Version: 0.20.2-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: wlroots
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 484
+Depends: libcap-dev, libdisplay-info-dev, libdrm-dev (>= 2.4.114), libegl-dev, libgbm-dev, libgles2-mesa-dev, libinput-dev, liblcms2-dev, libliftoff-dev (>= 0.4.0), libpixman-1-dev, libseat-dev, libsystemd-dev, libudev-dev, libvulkan-dev, libwayland-dev (>= 1.22), libwlroots-0.20 (= 0.20.2-1+gems1), libx11-xcb-dev, libxcb-composite0-dev, libxcb-dri3-dev, libxcb-errors-dev, libxcb-ewmh-dev, libxcb-icccm4-dev, libxcb-image0-dev, libxcb-present-dev, libxcb-render-util0-dev, libxcb-render0-dev, libxcb-res0-dev, libxcb-shm0-dev, libxcb-xfixes0-dev, libxcb-xinput-dev, libxcb1-dev, libxkbcommon-dev, wayland-protocols (>= 1.41)
+Filename: pool/resolute/libwlroots-0.20-dev_0.20.2-1+gems1_amd64.deb
+Size: 77088
+MD5sum: 008f38ec0717d9b22cdc812175d7c1e4
+SHA1: b2525b3662da84d6090297b9035b2c7e9f079efd
+SHA256: 02a85439cdbcc90cba4d0c6d52b31800435605ba52119b99b81b70d3aee17e60
+SHA512: 5180222f6345b98d1885ef40a00dc3684b64a18ccd22edb58f4541270ac9bbad1f6eed7346c25b91020988f1cc5bc4ebce6e859cdc6f1755bd18f6c0c3a86e7e
+Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
+Description: Modular wayland compositor library - development headers
+ wlroots is a set of pluggable, composable modules to build a Wayland
+ compositor.
+ .
+ This package contains the development headers.
+
+Package: libwlroots-0.20-examples
+Architecture: amd64
+Version: 0.20.2-1+gems1
+Priority: optional
+Section: libs
+Source: wlroots
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 430
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libegl1, libgles2, libwayland-client0 (>= 1.24), libwayland-egl1 (>= 1.24), libwayland-server0 (>= 1.24), libwlroots-0.20 (>= 0.20.0~), libxkbcommon0 (>= 1.8.0)
+Filename: pool/resolute/libwlroots-0.20-examples_0.20.2-1+gems1_amd64.deb
+Size: 69216
+MD5sum: cf155d38a205c480a2b460776043a3fa
+SHA1: 6819f7b18d02eee43026a9b223078c6f7de3e6d3
+SHA256: 5053c9333ff1a483142d0f805daef479b9e762dcab687ad25d8d71de0bfe527d
+SHA512: 8ece3945cb2595053ccdb084eb04bc8a04e05bb66dacd8f6c080404589b3956d06d08dbccd810d3f2ec2e992cb227b7b1c32bbfdaf74daec75c132ac776535da
+Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
+Description: Modular wayland compositor library - binaries
+ wlroots is a set of pluggable, composable modules to build a Wayland
+ compositor.
+ .
+ This package contains various examples on how to use wlroots.
+
+Package: libwlroots-0.20
+Architecture: amd64
+Version: 0.20.2-1+gems1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: wlroots
+Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
+Installed-Size: 1416
+Depends: libc6 (>= 2.38), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.129), libegl1, libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.24), libwayland-server0 (>= 1.24.0), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-present0, libxcb-render-util0, libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shm0 (>= 1.10), libxcb-xfixes0 (>= 1.15), libxcb-xinput0 (>= 1.17.0), libxcb1, libxkbcommon0 (>= 1.8.0)
+Filename: pool/resolute/libwlroots-0.20_0.20.2-1+gems1_amd64.deb
+Size: 434928
+MD5sum: 614c5d45b1da762037e81d43a67b9b8e
+SHA1: 31764df651e3c6187b9a0bfd39c91d40b7e51f2d
+SHA256: 17f3673caacda40ea87c97a7f3bb517f1e2aa7590ec4907129db7eee83d28933
+SHA512: dae94eef06adea5744837b7bb8db41465521d5506a4359918fd7b2a535596ecb739525c1b79c7f8f81d55377835bf87d2af12c119e82ea9bdc44871083958366
+Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
+Description: Modular wayland compositor library - shared library
+ wlroots is a set of pluggable, composable modules to build a Wayland
+ compositor.
+ .
+ This package contains the shared library.
+
+Package: ly
+Architecture: amd64
+Version: 1.5.1-1
+Priority: optional
+Section: x11
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 2590
+Depends: libc6 (>= 2.36), libpam0g (>= 0.99.7.1), libxcb1, libpam-runtime, xauth
+Recommends: brightnessctl, xserver-xorg
+Filename: pool/resolute/ly_1.5.1-1_amd64.deb
+Size: 837502
+MD5sum: 5bcbcf1f746c9391b9cf476661326d37
+SHA1: 664759cabe8e8459c1d8c495c947b6f680178ccd
+SHA256: 926f3e8e4762690e5e532c574cbe079325b61534fa0bc14ecdb971e07bf16438
+SHA512: 605a2aab172ffe5017994dbf00bfb9349ba448effd1a34d90e1688e57b2b4f11e7bb90a1491e419d5aff7783d32af480bb147f10d99c9fdaa8ecbbce9c88e392
+Description: lightweight TUI display manager
+ Ly is a small display manager with a ncurses-like terminal interface. It
+ supports Linux and BSD, can launch X11 and Wayland sessions, and integrates
+ with systemd through ly@.service.
+ .
+ This package includes the Ly binary, systemd units, PAM configuration,
+ default configuration, languages, and custom-session examples.
+
+Package: quickshell
+Architecture: amd64
+Version: 0.3.2-1
+Priority: optional
+Section: x11
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 6485
+Depends: libc6 (>= 2.38), libcpptrace1 (>= 1.0.4), libdrm2 (>= 2.4.109), libegl1, libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.80.0), libjemalloc2 (>= 5.3.0), libopengl0, libpam0g (>= 1.4.0), libpipewire-0.3-0t64 (>= 0.3.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.6.0), libqt6network6 (>= 6.6.0), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.6.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libxcb1, qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), hicolor-icon-theme, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts
+Filename: pool/resolute/quickshell_0.3.2-1_amd64.deb
+Size: 1689736
+MD5sum: 259ab1fdf39fc1c47e83dfa62b117421
+SHA1: be56057eb26ef580766da3559efcb58567018a8a
+SHA256: 12ff2b28bc0901df23ef0490fc790d7edfe90e966f75c966881311de10b51060
+SHA512: 9e4dfa7d790a97ddd90cdde18f2716ce862d4f8a7d9b44ee0caf3418e571cdf4f6feb542d2037209a37885c0717d9f704bb4a97b84dbeaffaf4e34b53e4d305f
+Homepage: https://github.com/quickshell-mirror/quickshell
+Description: flexible QtQuick-based desktop shell toolkit
+ Quickshell is a toolkit for building status bars, widgets, lock screens,
+ and other desktop components using Qt 6 and Qt Quick. It supports both
+ Wayland and X11, with integrations for PipeWire, MPRIS, the system tray,
+ PAM, Bluetooth, and compositor-specific features for Hyprland and
+ Sway/i3. Configuration is declarative QML with live hot reloading.
+
+Package: umbriel
+Architecture: amd64
+Version: 1.1.0-1
+Priority: optional
+Section: x11
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 6026
+Depends: libc6 (>= 2.43), libcairo2 (>= 1.2.4), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.129), libegl1, libeis1 (>= 1.3), libgbm1 (>= 7.11~1), libgcc-s1 (>= 4.3), libgles2, libglib2.0-0t64 (>= 2.12.0), libinput10 (>= 1.29), libjemalloc2 (>= 5.0.0), liblcms2-2 (>= 2.6), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.44.0), libstdc++6 (>= 14), libtomlplusplus3t64 (>= 3.2.0), libudev1 (>= 183), libwayland-server0 (>= 1.24), libwlroots-0.20 (>= 0.20.0~), libxcb-icccm4 (>= 0.4.2), libxcb-randr0 (>= 1.3), libxcb-shape0, libxcb1 (>= 1.6), libxkbcommon0 (>= 1.12.3)
+Recommends: xwayland
+Filename: pool/resolute/umbriel_1.1.0-1_amd64.deb
+Size: 1913820
+MD5sum: de7788b4ce8a3a3078a71c5eb276f326
+SHA1: 1110222a5e2c04454a2f432febc862d022880037
+SHA256: ed58959e8a21c6b3926220421b613d411a9ce21e253ea2bac9b00c0b4c0eb610
+SHA512: 7d7e6f0b15b9f1ae07cb87f262cb550dcdd92caf56bdf0767ea0ce77f152adcdcafa4c2ee0152c7539476782df8fe6c91d133815752be8961b1d8574454789e1
+Homepage: https://github.com/noctalia-dev/umbriel
+Description: Wayland compositor built on wlroots
+ Umbriel is a Wayland compositor built on wlroots, with a configurable
+ tiling layout, workspace management, keybindings, animations and a
+ built-in scene graph and GLES2 renderer (umbrielfx). It ships a session
+ launcher, a Wayland session entry, a default configuration and effect
+ presets.
+ .
+ Start a native session with start-umbriel or select the Umbriel session
+ from a display manager. Optional integrations include Xwayland, a systemd
+ or dinit user manager, and xdg-desktop-portal-umbriel.
+
+Package: uupd
+Architecture: amd64
+Version: 1.5.10-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 7125
+Depends: libnotify-bin, systemd
+Recommends: bootc | rpm-ostree, distrobox, flatpak, fwupd, podman, polkitd, skopeo
+Filename: pool/resolute/uupd_1.5.10-1_amd64.deb
+Size: 2593136
+MD5sum: a6e657e890797804ca09e637926e83a9
+SHA1: 022b5c9f70f851e68f39c0c24c1eed1fac410f02
+SHA256: a5b450a73ed7674cb57ec7ac850df9abba52eb7ea6990627c1683d7013dbe01b
+SHA512: 61429412c3407115665524e9c1de6183ac371000a6d643ab901def90ecc4e623a37fa0ce2bc84e3e0e6961d6cb0d8dd98ae58ff54e0c64acffb86186ec3361cd
+Homepage: https://github.com/ublue-os/uupd
+Description: centralized update service for Universal Blue images
+ uupd performs scheduled and on-demand updates of flatpak applications,
+ distrobox containers, Brew packages, firmware and bootc/rpm-ostree based
+ host systems. The package includes the systemd service and timer units,
+ the polkit rule for unprivileged activation and the default configuration
+ under /usr/lib/uupd, which may be overridden from /etc/uupd/config.json.
+
+Package: voxtype-meetings-gtk4
+Architecture: amd64
+Version: 1.3.2-1
+Priority: optional
+Section: sound
+Source: voxtype
+Maintainer: Peter Jackson <pete@peteonrails.com>
+Installed-Size: 4095
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.0.0), libpango-1.0-0 (>= 1.14.0), voxtype (= 1.3.2-1)
+Filename: pool/resolute/voxtype-meetings-gtk4_1.3.2-1_amd64.deb
+Size: 1669896
+MD5sum: 95f9a0aa831f0fc7635a39bd9b9aa03c
+SHA1: a0cf98115b92a8123a0869a1663e05d3bab01648
+SHA256: fb6d7c9fea249e5ba1eafa62c4f572604e0f87f15433789b8e484e7d1973bb70
+SHA512: e0ba8bed5fe875e5b3475a0442821292869f2ae703b40c247952947757073542f7640716f09580ecf0905126ff78f38fdc4367c87b896ae1e267434615ff77c4
+Homepage: https://github.com/peteonrails/voxtype
+Description: GTK4 meetings window for Voxtype
+ The GTK4 meetings window: the live transcript, past meetings, notes and
+ the assistant in a normal window. `voxtype meeting view` opens it on
+ desktops without Quickshell, and uses the Quickshell view when that is
+ installed.
+
+Package: voxtype-osd-gtk4
+Architecture: amd64
+Version: 1.3.2-1
+Priority: optional
+Section: sound
+Source: voxtype
+Maintainer: Peter Jackson <pete@peteonrails.com>
+Installed-Size: 2552
+Depends: libc6 (>= 2.43), libcairo2 (>= 1.10.0), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.0.0), libgtk4-layer-shell0 (>= 1.0.2), voxtype (= 1.3.2-1)
+Filename: pool/resolute/voxtype-osd-gtk4_1.3.2-1_amd64.deb
+Size: 889674
+MD5sum: 542d3113bcd422e7359541c675f37a6f
+SHA1: 1816e2e0db9968c5f4c8107523b2bb466d2c488a
+SHA256: f234c45bbd49ae1ce54305a8e46686371db38bf6936c4788858b5e100432073e
+SHA512: d423f3ef146d8684e4f9acf978e15a2306e0f956d3c578250e6c04611896afe406e8ff69fe16ae5ca64bcdf51979c6649ba7b569842bf0f16ee6217dfa867423
+Homepage: https://github.com/peteonrails/voxtype
+Description: GTK4 waveform OSD for Voxtype
+ The GTK4 frontend for voxtype-osd: a layer-shell overlay that shows the
+ recording waveform. voxtype-osd uses it automatically when it is
+ installed and falls back to the other frontends when it is not.
+
+Package: voxtype
+Architecture: amd64
+Version: 1.3.2-1
+Priority: optional
+Section: sound
+Maintainer: Peter Jackson <pete@peteonrails.com>
+Installed-Size: 169938
+Depends: libasound2t64 (>= 1.0.29), libc6 (>= 2.43), libgcc-s1 (>= 4.2), libstdc++6 (>= 12), libvulkan1 (>= 1.2.131.2), curl
+Recommends: wtype, wl-clipboard, voxtype-osd-gtk4 (= 1.3.2-1), voxtype-meetings-gtk4 (= 1.3.2-1)
+Suggests: ydotool, libnotify-bin, pipewire
+Filename: pool/resolute/voxtype_1.3.2-1_amd64.deb
+Size: 36387598
+MD5sum: 886d2c666369095cb45f584af357f22c
+SHA1: 6073c9c0e8caf7d6205c22d9be03e882b3d9d900
+SHA256: af4ceaaa6eeac655dad31025d59ea9a0811fd4840e46881b135bcff88fbe2a72
+SHA512: 123fa5e99c4ba54242f3fdc53587e4773386473f9fab6c49fe642e2f9387c070ee80398691512ca134c5c4e23cb4b06c29e2b903e835e782a9c45622c9900378
+Homepage: https://github.com/peteonrails/voxtype
+Description: Push-to-talk voice-to-text for Linux
+ Voxtype is a push-to-talk voice-to-text daemon for Linux.
+ Optimized for Wayland, works on X11 too.
+ Hold a hotkey while speaking, release to transcribe and output text at
+ your cursor position.
+ .
+ Features:
+  - Works on any Linux desktop using kernel-level input (evdev)
+  - Fully offline transcription using whisper.cpp, plus Parakeet and
+    Cohere GGUF models through transcribe.cpp
+  - On-screen waveform while recording (voxtype-osd)
+  - Fallback chain: wtype (Wayland, CJK support), ydotool (X11), clipboard
+  - Configurable hotkeys, models, and output modes
+ .
+ Note: User must be in the 'input' group for hotkey detection.
+ .
+ This package includes the AVX2 and Vulkan builds, the GGUF
+ workers, the OSD launcher, the Quickshell OSD frontend and its audio
+ bridge, OSD styles and the Omarchy Settings plugin. The GTK4 OSD frontend
+ is in voxtype-osd-gtk4, and the GTK4 meetings window in
+ voxtype-meetings-gtk4.
+

@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: resolute
+Components: main
+Date: Tue, 22 Dec 2026 21:07:50 +0000
+Description: Gems prebuilt Debian packages (resolute)
+Label: Gems
+Origin: Gems
+Suite: resolute
+MD5Sum:
+ 06ca27760b9944f580b1d254d6a07f33            19958 main/binary-amd64/Packages
+ f2e7d201c8c19ea439331bd55541260f             7550 main/binary-amd64/Packages.gz
+ af2b02202739136a568e314741d87051             7152 main/binary-amd64/Packages.xz
+SHA1:
+ 278482a6b63ceaccd46f38a4ff48c75ee9f3d778            19958 main/binary-amd64/Packages
+ ca302b5faa104f685da9b76c3d570488b0a48ef4             7550 main/binary-amd64/Packages.gz
+ 1145dc128f250b9ffbec11abd3a2cc9bbbeb8381             7152 main/binary-amd64/Packages.xz
+SHA256:
+ b2a43968af0917df4b2afc3b0825e02fd281af44364bfb0d4cabae940e1c0f49            19958 main/binary-amd64/Packages
+ abc18ac6e68bb6e7a410b61898dcd65f8f2f629547b31c01fec2a2f39ca4dfa1             7550 main/binary-amd64/Packages.gz
+ 25923e68d4e7c1cd0d91efb7623f85126f9449245a3fd19519a0f39c1c6a87ea             7152 main/binary-amd64/Packages.xz
+SHA512:
+ 02c7f48b3afd01e2f31d5b151d8cf0aabe7cd82994cfe63211030bafa45063d0d92d9a550af6d63754a09ada7b31c62280cc31376bab4cd3a91976f8963351f0            19958 main/binary-amd64/Packages
+ bc4df1fea17c7e93e1dbf15214e9cb46cfb1fd0c1aa36622c123251fe507637866ea977611e4a7f5c94d5a80a868de438f32e25a7666b256095e234b684414e9             7550 main/binary-amd64/Packages.gz
+ 44b2015535477c48daf30371880218801678b0fea15a90a58c1090e372ee9b68a4585f219af58a8c21da214db088d167fa4217ff0a93414b8623dc5af184505c             7152 main/binary-amd64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRlKsy1HcK/NxWLfjUOy9sXrun45wUCayrmpgAKCRAOy9sXrun4
+59SMAQDH6pg/xfimXWCq+CzYnxOjk6n871szxt9pWYjyJL8jywEAmqwhKjdXYQKI
+dzREwTyCfAfl1gyFbyRoLWN/CVZiYws=
+=b7Cc
+-----END PGP SIGNATURE-----

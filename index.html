@@ -2,7 +2,7 @@
 <meta charset="utf-8">
 <title>Gems Debian repository</title>
 <h1>Gems Debian repository</h1>
-<p>Signed APT repository for amd64. Suites: stable testing sid.</p>
+<p>Signed APT repository for amd64. Suites: stable testing sid resolute stonking.</p>
 <pre>sudo install -m 0755 -d /etc/apt/keyrings
 curl -fsSL https://quinn.tarxz.zip/gems/repo.gpg | sudo gpg --dearmor -o /etc/apt/keyrings/gems.gpg
 echo "deb [signed-by=/etc/apt/keyrings/gems.gpg arch=amd64] https://quinn.tarxz.zip/gems stable main" | sudo tee /etc/apt/sources.list.d/gems.list

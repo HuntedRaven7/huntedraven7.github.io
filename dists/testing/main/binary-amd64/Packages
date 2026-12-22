@@ -113,11 +113,11 @@ Maintainer: Gems Maintainers <gems@users.noreply.github.com>
 Installed-Size: 4758
 Depends: curl, git, procps, sudo, zstd
 Filename: pool/testing/homebrew_7.0.21-1_amd64.deb
-Size: 4835604
-MD5sum: 69e6f3653594204cf6e9ff4b7fb3ebbb
-SHA1: cf12940c144c25ccd560ed2eb32daba8b3306954
-SHA256: b80fbb53988c4f1c79416c7dd068de009f73034c83460875e0c9715353f04085
-SHA512: e6697950d52c77fc46f86a7a297a9820c08813532d7130d30a5567b2f30324d0fd5af3c8403f2afde6a1c25490af84c6ee252329643eb66e3d043e9f21b5cdd6
+Size: 4835608
+MD5sum: 82199d641da948019300071c61d2d5a2
+SHA1: bf8c7bdc8037d4714bc4b42df1e94c7210a79754
+SHA256: 4bcf459690e245b8afc3964f35aa9660f31e2e1fb5e4fef9952352b4fe9c7cca
+SHA512: 20ab8b0b13048cec316b2377c97c79826a32018b7e02c2f44b6e1ec70967aa39a26b4f90d6411571d443b144e6e5fe7fad6324066fedb3e52b6063d944ea2a44
 Description: package manager for Linux, prebuilt for bootc images
  Homebrew is a package manager that installs software without relying on the
  distribution package manager. This package ships a pinned Homebrew tree and
@@ -186,11 +186,11 @@ Installed-Size: 2562
 Depends: libc6 (>= 2.44), libpam0g (>= 0.99.7.1), libxcb1, libpam-runtime, xauth
 Recommends: brightnessctl, xserver-xorg
 Filename: pool/testing/ly_1.5.1-1_amd64.deb
-Size: 779212
-MD5sum: 290b7a675472f7d303bc2871597826e0
-SHA1: 40955c88cb8f4c9cd7af6017a82cf2e8de4a6ac7
-SHA256: 5dc3f008a0eeef10f3680b724e096ab63eb558af78e347423f33f38384140169
-SHA512: 484fbb2bce446ecc2c8aa2d8fce0813fea72ee792e46d1e8063c0335c0cdc7727de04f11fb02d1341e2a57ccd2c10d26f240861e1b787dc34b8180d1ed6e1e5a
+Size: 779488
+MD5sum: 8ee5db4d9992fc615ff6906e707667f9
+SHA1: d8ddfad47722a4814c9a31f0042b1f9e2cc3aa4c
+SHA256: 993356139706ff96019e3bec4efe13cc76bf80d88132fd861ee0fce4d40b9944
+SHA512: 8596e27f65043bd0986b027f95a02e977895da81d173d2a96d413ca96f9db07dcf1fbe43b8bc1857f52f7ab22d2535d014df58b599452586705fb4d4ee82da89
 Description: lightweight TUI display manager
  Ly is a small display manager with a ncurses-like terminal interface. It
  supports Linux and BSD, can launch X11 and Wayland sessions, and integrates
