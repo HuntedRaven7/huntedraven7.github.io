@@ -64,23 +64,23 @@ Description: D-Bus activated proxy for a safer Homebrew setup
  It ships the client, daemon, D-Bus and polkit policy, systemd units, and
  shell integration from the upstream project.
 
-Package: debknife
+Package: geode
 Architecture: all
-Version: 0.1.0-1
+Version: 0.2.0-1
 Priority: optional
 Section: admin
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 128
+Installed-Size: 148
 Depends: python3-urwid, python3:any, podman, skopeo, cryptsetup-bin, util-linux (>= 2.38), openssl, coreutils (>= 9.1), sudo
-Filename: pool/sid/debknife_0.1.0-1_all.deb
-Size: 28972
-MD5sum: ff88ca35e3391db3432750b2ef1e7e55
-SHA1: 42542ef93e4051adaec65d3d4290ed276b3fe86a
-SHA256: 36189db258e251aac23c0b6010b8fc72dcc8cfe8de7c3e21391a707b51c7485e
-SHA512: 93bb33e3943d398a1e517193228bd2db57940f7d02b25ae01e4b38297d7eab3e274e21fabe6f77d8c10e23b9597682c60758d4ae569a9703129c65a153be0fe1
-Homepage: https://github.com/HuntedRaven7/debknife
+Filename: pool/sid/geode_0.2.0-1_all.deb
+Size: 33508
+MD5sum: e02121decdd0f2b7c7f451eedbe2a8be
+SHA1: 1907f1c5ffad38c5a9624ba745de4556f64691f2
+SHA256: c71148eb4f9cbd35c4bbe50fad968580081db9c452b90cc2b738161d1e160b37
+SHA512: 9eddd875af787378278178dffba5e5ae5d8fd50fd23fe8b03e8eb33b6b54aa7d86a5e8287aea305263ad58d079b8edde190e12e0465d74f9b5a533e193e5004e
+Homepage: https://github.com/HuntedRaven7/geode
 Description: Archinstall-style TUI installer for bootc composefs images
- debknife boots from a Debian 13 live ISO, checks a bootc-compatible container
+ Geode boots from a Debian 13 live ISO, checks a bootc-compatible container
  image from any OCI registry, partitions the target disk (GPT/DPS, optional
  LUKS), and invokes bootc install to-disk or to-filesystem. Machine-local
  configuration such as hostname, locale, users and SSH keys is injected into
@@ -138,11 +138,11 @@ Maintainer: Gems Maintainers <gems@users.noreply.github.com>
 Installed-Size: 4758
 Depends: curl, git, procps, sudo, zstd
 Filename: pool/sid/homebrew_7.0.21-1_amd64.deb
-Size: 4835608
-MD5sum: ddaeed8e674fffc62fb73ab3e6a9916b
-SHA1: 6eca8aabf1b77ae5aa7450ab7ce21c532fb011f8
-SHA256: 3cd47e9628472f1e2965b887666ec360316f9ecc89e7bd5ee0d367a322632e11
-SHA512: d54d06434dd337dd98cb31aedcd957b3fa3f7bb8bc47d460c0476d6b7f29da951846a58664337691a56c8fcadac7404abc8b6724c036dc7ff51650af370b6c77
+Size: 4835604
+MD5sum: 362f42351f307a3409929fe3f72f2cd4
+SHA1: 2e03320245e2ea44c5225642094ba0ecf15e13d3
+SHA256: 3a71ce2ff8ba44a0e9a83c61969a7f3d93b28d9e56d8260d87361f94b506f781
+SHA512: 72ba3d78c121a29e0281e882221405d16900187154bf4990fa462876b321a4220daaa41fb7d83040251435e4bce179783fb51314806887d02b6f61d3f5b10af8
 Description: package manager for Linux, prebuilt for bootc images
  Homebrew is a package manager that installs software without relying on the
  distribution package manager. This package ships a pinned Homebrew tree and
@@ -207,15 +207,15 @@ Version: 1.5.1-1
 Priority: optional
 Section: x11
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 2560
+Installed-Size: 2557
 Depends: libc6 (>= 2.44), libpam0g (>= 0.99.7.1), libxcb1, libpam-runtime, xauth
 Recommends: brightnessctl, xserver-xorg
 Filename: pool/sid/ly_1.5.1-1_amd64.deb
-Size: 769376
-MD5sum: b31d6cb02da7cb85b4e30f92733f36e8
-SHA1: 2c7e958727c3cd671f3f43b71edd2fc15b2cd63c
-SHA256: 77f5c0743c1fcb8a17e32d330d019d332ac4edcbb64e2d141bb82b02f9102de1
-SHA512: 1da7201509ceabfe52491ab115c58b6a0f01ffefa25a65247496a307a71d281c8e4623835743a7474d8ed4bedb715bd1028566fc5f8b261ff150244d0e28f15d
+Size: 768496
+MD5sum: 245fe271093c1baf87f3c95b12528bfc
+SHA1: db8896ef417a20dae66f316b8584cf855983433e
+SHA256: 0ee72556cab89cc48b79f0994ebc9ac30a233b45da62a2a7b5f70b960dcf5fd5
+SHA512: d4ae57a20592d2ca9a3bbe2271e9c5cedf50672ede669b1f88ceae577140ac2211d0390ed85aac9d0618867057c550adc32b0b39ba06efc997e2a222b8ff8e09
 Description: lightweight TUI display manager
  Ly is a small display manager with a ncurses-like terminal interface. It
  supports Linux and BSD, can launch X11 and Wayland sessions, and integrates

@@ -64,23 +64,23 @@ Description: D-Bus activated proxy for a safer Homebrew setup
  It ships the client, daemon, D-Bus and polkit policy, systemd units, and
  shell integration from the upstream project.
 
-Package: debknife
+Package: geode
 Architecture: all
-Version: 0.1.0-1
+Version: 0.2.0-1
 Priority: optional
 Section: admin
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 129
+Installed-Size: 149
 Depends: python3-urwid, python3:any, podman, skopeo, cryptsetup-bin, util-linux (>= 2.38), openssl, coreutils (>= 9.1), sudo
-Filename: pool/resolute/debknife_0.1.0-1_all.deb
-Size: 29502
-MD5sum: 0abbb55320dd58a1426702b350fe435c
-SHA1: 6daa315b1a000ccd55866cc7450098b5c1f0a8dc
-SHA256: 80abe896701be1eb75905d6497ce10c05cab7c643d76d11d066269be96ff0c09
-SHA512: 122a1e567e483d490a13ecdfeddad7e599057455b1d3d91962873bf12986b90b0861a82e485b66976808dc76d134bffd21a783075c5c21d45e5c84de25e76157
-Homepage: https://github.com/HuntedRaven7/debknife
+Filename: pool/resolute/geode_0.2.0-1_all.deb
+Size: 34108
+MD5sum: d63da53249d524108ce236e4f936e362
+SHA1: 296093b9d50b790b8b2ffbf7882e8fbf0af1df41
+SHA256: 984ba5cbfd5b1a1aaad230b7157a161f91148992c330bf3d51f0f8d143b6cf8b
+SHA512: 1e99ca28ae0fd46f564f5320557d3ac72e2daf0ccab2769a326c6ed699327e89cf0dadf523cc62fd2895cd225673be53edd3a32809357fead084fc4c054b69c2
+Homepage: https://github.com/HuntedRaven7/geode
 Description: Archinstall-style TUI installer for bootc composefs images
- debknife boots from a Debian 13 live ISO, checks a bootc-compatible container
+ Geode boots from a Debian 13 live ISO, checks a bootc-compatible container
  image from any OCI registry, partitions the target disk (GPT/DPS, optional
  LUKS), and invokes bootc install to-disk or to-filesystem. Machine-local
  configuration such as hostname, locale, users and SSH keys is injected into
@@ -95,14 +95,14 @@ Version: 7.0.21-1
 Priority: optional
 Section: utils
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 4757
+Installed-Size: 4748
 Depends: curl, git, procps, sudo, zstd
 Filename: pool/resolute/homebrew_7.0.21-1_amd64.deb
-Size: 4832996
-MD5sum: 8dca062b89c5126ebefdd2767f86b4a3
-SHA1: 22814f6851e26e6841b64fe8b72a35554bc9f66b
-SHA256: 7a5363c4db9c9efe5b89d8835dcc57e19fb7027efaa2979f1afc7e5fc09ed434
-SHA512: c72e0de055610c7f9ce3213712c7b35a6bd58837a0a1ecda970ee0ac7c7d5da5061e0f4c47da3e0c7181e33e8c0f43f0b271902bbb6d2a3970ac58030d11dedf
+Size: 4826946
+MD5sum: 40c273a26a789b2780e32bebb1c95cc6
+SHA1: 3004666b273eed0948cbb5ba158a083fbccbdc86
+SHA256: 299e3176f1594e0d355e1456967ff5c8dfe4f2239d5bac372ef6632df46fd444
+SHA512: f534d4104e0692a44e96deafae5c35fa1cda2b4ef76fea3e1c58d907db544940685027cf9d8968ae017fd922d3d0878b0d7e198c8609847a3cfe532a591a1b20
 Description: package manager for Linux, prebuilt for bootc images
  Homebrew is a package manager that installs software without relying on the
  distribution package manager. This package ships a pinned Homebrew tree and
@@ -122,11 +122,11 @@ Maintainer: Michael Lloyd <michael@micl.dev>
 Installed-Size: 100
 Depends: libcpptrace1 (= 1.0.4-2+gems1), libzstd-dev
 Filename: pool/resolute/libcpptrace-dev_1.0.4-2+gems1_amd64.deb
-Size: 37118
-MD5sum: 7b53a3f6546118a124642e3750902df2
-SHA1: a721d7726f7acd466e55de2f1e005a73884c1850
-SHA256: 00d9c6b48d3cbf1abd044556895a6b984a51983b35bf682d1d150962ea21c76d
-SHA512: 85405b5c791db235ab6515b20f004b7ec66266199ee992f9cc0921e39e7633916f59ad992f387a7f4060a7f0a558747db4c81e6010941d92420c58c40f0b8c39
+Size: 37110
+MD5sum: adbea71ab6fa699f1b6a284a9a48892b
+SHA1: b903ecc64843d33f812097b6b92e5a8ee86ffcf6
+SHA256: e8a9c8f2ca937710289f78107433b5e0792a92791998640bdbaa2833ad437c9b
+SHA512: 2bb6bfb2becce86a89e8ab462bc101b3ae05859feb3f7e95fc2e358f53896354fb34996e058188d5272f85235e5b187de24a260042d5479c4664bfecc54c1e74
 Homepage: https://github.com/jeremy-rifkin/cpptrace
 Description: simple, portable, and self-contained C++ stacktrace library
  Cpptrace is a simple and portable C++ stacktrace library supporting
@@ -144,11 +144,11 @@ Maintainer: Michael Lloyd <michael@micl.dev>
 Installed-Size: 462
 Depends: libc6 (>= 2.35), libdwarf1 (>= 1:0.11.1), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14), libunwind8
 Filename: pool/resolute/libcpptrace1_1.0.4-2+gems1_amd64.deb
-Size: 171966
-MD5sum: 32ed7611560fe45d866a5eb0563752cc
-SHA1: 332adfb3197eab1d216dc78186318f8079e3c4aa
-SHA256: d1fb4d8d0322cb652e720fd8d34fe9864ba568797767b2200bcb5e8c15e6d107
-SHA512: 83ae0839051e2b79267c75369d342104f534a633b2e7ed3fb28ab5d6f839e7d5575299d3b0f8ab55350ce4bf19dfe56770f3a5dd7209ee015be8fa6cd798a899
+Size: 171620
+MD5sum: 35698623816a2787d3db435a048842a0
+SHA1: cce2eada3cbd14e12c9dfd7e8107a3c82838b6be
+SHA256: 43e2d4431ac391fa79f70a9fbd921cd5138ee60d339c515915a3f79fab57924a
+SHA512: aaf7a56891ddaa65e54819e2e4a0041509f40d2a17bf371ba5332735a0fca8e9ebf4fb6789b1ae760499fd3818e346f237a3bc6cfb4297c091b4356d0b7c1040
 Homepage: https://github.com/jeremy-rifkin/cpptrace
 Description: simple, portable, and self-contained C++ stacktrace library
  Cpptrace is a simple and portable C++ stacktrace library supporting
@@ -167,11 +167,11 @@ Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
 Installed-Size: 484
 Depends: libcap-dev, libdisplay-info-dev, libdrm-dev (>= 2.4.114), libegl-dev, libgbm-dev, libgles2-mesa-dev, libinput-dev, liblcms2-dev, libliftoff-dev (>= 0.4.0), libpixman-1-dev, libseat-dev, libsystemd-dev, libudev-dev, libvulkan-dev, libwayland-dev (>= 1.22), libwlroots-0.20 (= 0.20.2-1+gems1), libx11-xcb-dev, libxcb-composite0-dev, libxcb-dri3-dev, libxcb-errors-dev, libxcb-ewmh-dev, libxcb-icccm4-dev, libxcb-image0-dev, libxcb-present-dev, libxcb-render-util0-dev, libxcb-render0-dev, libxcb-res0-dev, libxcb-shm0-dev, libxcb-xfixes0-dev, libxcb-xinput-dev, libxcb1-dev, libxkbcommon-dev, wayland-protocols (>= 1.41)
 Filename: pool/resolute/libwlroots-0.20-dev_0.20.2-1+gems1_amd64.deb
-Size: 77048
-MD5sum: 0236ca041292421abf27d89cd6f82c0e
-SHA1: db22d60572e6333d9120ef5269ce43d7d2e9d88e
-SHA256: 1529ffc587377fa1c84b17e220abdcdd2c23da53b0fd5c51ef81a7159195bf2b
-SHA512: a1e22161c8d4082cf428b2925b7e64be2922ccd37879abb512c4c63148dd95ab7220d6c64cd4a3d8b8ba1a05130f69420c86fb7a5174eb67786e6eb965b72294
+Size: 77092
+MD5sum: 6db027e3ea4e7c9c3ff0d5c5fb9f2b54
+SHA1: 56da59c8352da39af4d2173ec52a1eaae3d94d98
+SHA256: 2c80b66cd90441ee0ef38320f29c57e167f0eb6e62ef32a509abfb7baa8f66ae
+SHA512: 72dc58ee698fae6f33e2b1b535e598ddf2c60525406704569d724dee2554662d671b26810ed6e712bcc5677c366aae69c66b632cb55bd81e5295ac5ccf596ac5
 Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
 Description: Modular wayland compositor library - development headers
  wlroots is a set of pluggable, composable modules to build a Wayland
@@ -189,11 +189,11 @@ Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
 Installed-Size: 430
 Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libegl1, libgles2, libwayland-client0 (>= 1.24), libwayland-egl1 (>= 1.24), libwayland-server0 (>= 1.24), libwlroots-0.20 (>= 0.20.0~), libxkbcommon0 (>= 1.8.0)
 Filename: pool/resolute/libwlroots-0.20-examples_0.20.2-1+gems1_amd64.deb
-Size: 69244
-MD5sum: 9b688224bb2f4c21eba9d2dde2fe6ed6
-SHA1: f7174a128f08ee576191eb44113d282986856622
-SHA256: 85d0acf00662823493899eddb6a9a4e861c3242569c68575d6c3c7496950dc90
-SHA512: df8c5ff5df6c7417b78aa003d553bad04e9c055e793ddbc97f2a380c57709e48693413ab020e0f8ea45069d23fb4bba10269b8db8f8e4b8b713f2f71820a9d9d
+Size: 69296
+MD5sum: a4da49fceddae7258d91d20b72a66b82
+SHA1: 9500fa10a4d85b94ae951c8531065820d56a8aeb
+SHA256: c2ae186752811c22c773002baf2077577a2c326f531dbac51cb8d22cf862e807
+SHA512: 182dd06f46e876dee5e9b56c2b5d00b7b653296bc1925133a806c7f47cbcba2845ac7dff06a081e10b9b2ba76998b492161a876f4f58a6b67957118f8c185517
 Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
 Description: Modular wayland compositor library - binaries
  wlroots is a set of pluggable, composable modules to build a Wayland
@@ -212,11 +212,11 @@ Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
 Installed-Size: 1416
 Depends: libc6 (>= 2.38), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.129), libegl1, libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.24), libwayland-server0 (>= 1.24.0), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-present0, libxcb-render-util0, libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shm0 (>= 1.10), libxcb-xfixes0 (>= 1.15), libxcb-xinput0 (>= 1.17.0), libxcb1, libxkbcommon0 (>= 1.8.0)
 Filename: pool/resolute/libwlroots-0.20_0.20.2-1+gems1_amd64.deb
-Size: 434564
-MD5sum: 693d3a9d23e0fa9b2d75490afbc29180
-SHA1: 47e773a84034cb8bf192e025188e22cc6de76af7
-SHA256: 503aa2dd612dcc06268263a49b16d2482d5dfce87aab6f6c5dc25fccd88eb718
-SHA512: 0b8430401d047474d56f8ced3b961f34fad745f6e04041fc8d70c4ef26997efc56dc79755e8d55dce013d5ecee57f1e76c1528d5707f14c7b96e34e647c45ab2
+Size: 435064
+MD5sum: afbc3097d0871a93428013340a36e756
+SHA1: a2fe49449183e9cd05ca9ed686fa2894aa85a0cc
+SHA256: 493831fea675e504fef1ea0858d2540bdef93a027b580d45ab44cb2873ef5dee
+SHA512: 355f064d55a0f9523e42efddc6f808b449510848dc0ac3f69f42e9e2c39db4f65308e56a726d068f95d40607877115613724408795fcdc8686437cfdb7f2901b
 Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
 Description: Modular wayland compositor library - shared library
  wlroots is a set of pluggable, composable modules to build a Wayland
@@ -230,15 +230,15 @@ Version: 1.5.1-1
 Priority: optional
 Section: x11
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 2560
+Installed-Size: 2590
 Depends: libc6 (>= 2.36), libpam0g (>= 0.99.7.1), libxcb1, libpam-runtime, xauth
 Recommends: brightnessctl, xserver-xorg
 Filename: pool/resolute/ly_1.5.1-1_amd64.deb
-Size: 825544
-MD5sum: e3502c373d4bf5da0f40c4562661c563
-SHA1: 32bb3487de46592921716d4c0db7633f20f86068
-SHA256: 5f5a55b441d46e4edd7d8639d963da1fdee61f4cd862c918068ca65f449d8dea
-SHA512: 8215ce4c903eba8fab83915a64b5417a6de1bc4fc2da5ac669a694efdfd23c4c8855d9f580d9878a8b2776d8112edb8af121b500486a7749cca8e976843d2f87
+Size: 837502
+MD5sum: 5bcbcf1f746c9391b9cf476661326d37
+SHA1: 664759cabe8e8459c1d8c495c947b6f680178ccd
+SHA256: 926f3e8e4762690e5e532c574cbe079325b61534fa0bc14ecdb971e07bf16438
+SHA512: 605a2aab172ffe5017994dbf00bfb9349ba448effd1a34d90e1688e57b2b4f11e7bb90a1491e419d5aff7783d32af480bb147f10d99c9fdaa8ecbbce9c88e392
 Description: lightweight TUI display manager
  Ly is a small display manager with a ncurses-like terminal interface. It
  supports Linux and BSD, can launch X11 and Wayland sessions, and integrates
