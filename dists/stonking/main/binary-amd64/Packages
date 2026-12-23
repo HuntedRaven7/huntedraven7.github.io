@@ -64,20 +64,45 @@ Description: D-Bus activated proxy for a safer Homebrew setup
  It ships the client, daemon, D-Bus and polkit policy, systemd units, and
  shell integration from the upstream project.
 
+Package: debknife
+Architecture: all
+Version: 0.1.0-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 128
+Depends: python3-urwid, python3:any, podman, skopeo, cryptsetup-bin, util-linux (>= 2.38), openssl, coreutils (>= 9.1), sudo
+Filename: pool/stonking/debknife_0.1.0-1_all.deb
+Size: 29398
+MD5sum: 1624f2b4356a9101d8dbcaf3cb1706fb
+SHA1: 706d7186bde3a87799130fc55598361458c82942
+SHA256: 4336e9717a65018cd901c5204067d00c8ce6749398f2c1ff553c5ec485dc03d8
+SHA512: f56694c0da07462db81a3a61c663e63f17f8e340ca96409763a29f727300050d8b04694b399b40f78b494ab7e7e9398773675ccbe60c72daf5ee0aae3981dfbd
+Homepage: https://github.com/HuntedRaven7/debknife
+Description: Archinstall-style TUI installer for bootc composefs images
+ debknife boots from a Debian 13 live ISO, checks a bootc-compatible container
+ image from any OCI registry, partitions the target disk (GPT/DPS, optional
+ LUKS), and invokes bootc install to-disk or to-filesystem. Machine-local
+ configuration such as hostname, locale, users and SSH keys is injected into
+ the installed deployment before first boot.
+ .
+ A TOML config baked into the ISO can pin a default image; when unset, the TUI
+ prompts for a container reference. Unattended installs are supported.
+
 Package: homebrew
 Architecture: amd64
 Version: 7.0.21-1
 Priority: optional
 Section: utils
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 4748
+Installed-Size: 4757
 Depends: curl, git, procps, sudo, zstd
 Filename: pool/stonking/homebrew_7.0.21-1_amd64.deb
-Size: 4826928
-MD5sum: 5da246d76ca35b925c719c56db234c65
-SHA1: 0b810bc5df50650719e49a801d8a7d3635ae8fe1
-SHA256: ead25e8cf2a66d2f266ebf7c85e691d25b33208f5e0fb118cc389e4afb3727b2
-SHA512: 85086971b253da2a43ae8361fca26d538846ef2b910fff37664ecf5c2bfb604c976b2ec8e3cb212b6355a9bb5780979e723455af02af82ad9f415c7b4104941e
+Size: 4832990
+MD5sum: 85507b750cf8269dd34f953cd6a4d403
+SHA1: 500ee6f90a9e362ec45e5ecb82ad3ec7d3426693
+SHA256: afa24f0ae4e9a2527343238ef9744de7218aea1782817058b6bdfb59319268f8
+SHA512: 5e8ac21050e8a320406b8510f02106a471d93a6d2f571016f0187d3c86845777ad36f24e533b08ef74ee6e216cbcaece204dcfbe1c9a77107ac5568d110f9356
 Description: package manager for Linux, prebuilt for bootc images
  Homebrew is a package manager that installs software without relying on the
  distribution package manager. This package ships a pinned Homebrew tree and

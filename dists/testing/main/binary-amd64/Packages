@@ -64,6 +64,31 @@ Description: D-Bus activated proxy for a safer Homebrew setup
  It ships the client, daemon, D-Bus and polkit policy, systemd units, and
  shell integration from the upstream project.
 
+Package: debknife
+Architecture: all
+Version: 0.1.0-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 128
+Depends: python3-urwid, python3:any, podman, skopeo, cryptsetup-bin, util-linux (>= 2.38), openssl, coreutils (>= 9.1), sudo
+Filename: pool/testing/debknife_0.1.0-1_all.deb
+Size: 28972
+MD5sum: ff88ca35e3391db3432750b2ef1e7e55
+SHA1: 42542ef93e4051adaec65d3d4290ed276b3fe86a
+SHA256: 36189db258e251aac23c0b6010b8fc72dcc8cfe8de7c3e21391a707b51c7485e
+SHA512: 93bb33e3943d398a1e517193228bd2db57940f7d02b25ae01e4b38297d7eab3e274e21fabe6f77d8c10e23b9597682c60758d4ae569a9703129c65a153be0fe1
+Homepage: https://github.com/HuntedRaven7/debknife
+Description: Archinstall-style TUI installer for bootc composefs images
+ debknife boots from a Debian 13 live ISO, checks a bootc-compatible container
+ image from any OCI registry, partitions the target disk (GPT/DPS, optional
+ LUKS), and invokes bootc install to-disk or to-filesystem. Machine-local
+ configuration such as hostname, locale, users and SSH keys is injected into
+ the installed deployment before first boot.
+ .
+ A TOML config baked into the ISO can pin a default image; when unset, the TUI
+ prompts for a container reference. Unattended installs are supported.
+
 Package: gir1.2-gtk4layershell-1.0
 Architecture: amd64
 Version: 1.3.0-1+gems1
@@ -110,14 +135,14 @@ Version: 7.0.21-1
 Priority: optional
 Section: utils
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 4758
+Installed-Size: 4749
 Depends: curl, git, procps, sudo, zstd
 Filename: pool/testing/homebrew_7.0.21-1_amd64.deb
-Size: 4835608
-MD5sum: 82199d641da948019300071c61d2d5a2
-SHA1: bf8c7bdc8037d4714bc4b42df1e94c7210a79754
-SHA256: 4bcf459690e245b8afc3964f35aa9660f31e2e1fb5e4fef9952352b4fe9c7cca
-SHA512: 20ab8b0b13048cec316b2377c97c79826a32018b7e02c2f44b6e1ec70967aa39a26b4f90d6411571d443b144e6e5fe7fad6324066fedb3e52b6063d944ea2a44
+Size: 4829112
+MD5sum: cbe83640f5544943b10556c57d271c5d
+SHA1: 391e21ece4f93c8b22a1a6af040c0579c7e0c8f8
+SHA256: 426940cace024166fbbbfc8466767b700415136f3b70d8397a07d5b37487ae3a
+SHA512: f0338d8bd0202fca4443a0a9569cf1d1f30d3cf1a8b32a76cd6607554ebb6723b9a8ac78fb62a18f233474ae4297490fb5d3d13bfa70a5fb754f609dae6e37c6
 Description: package manager for Linux, prebuilt for bootc images
  Homebrew is a package manager that installs software without relying on the
  distribution package manager. This package ships a pinned Homebrew tree and
@@ -182,15 +207,15 @@ Version: 1.5.1-1
 Priority: optional
 Section: x11
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 2562
+Installed-Size: 2590
 Depends: libc6 (>= 2.44), libpam0g (>= 0.99.7.1), libxcb1, libpam-runtime, xauth
 Recommends: brightnessctl, xserver-xorg
 Filename: pool/testing/ly_1.5.1-1_amd64.deb
-Size: 779488
-MD5sum: 8ee5db4d9992fc615ff6906e707667f9
-SHA1: d8ddfad47722a4814c9a31f0042b1f9e2cc3aa4c
-SHA256: 993356139706ff96019e3bec4efe13cc76bf80d88132fd861ee0fce4d40b9944
-SHA512: 8596e27f65043bd0986b027f95a02e977895da81d173d2a96d413ca96f9db07dcf1fbe43b8bc1857f52f7ab22d2535d014df58b599452586705fb4d4ee82da89
+Size: 780472
+MD5sum: a3261a97552e2baa83a6a0604870b4c8
+SHA1: 72542ac82eec437372ce3697a4032d474f51e259
+SHA256: a11affca0b5c2973d13bd493929d58e23f0a2768e0135acf0eaaaa6fb08f6919
+SHA512: b4df935b21be01ef2733826b92e2e97e73f95bdfd16122939e7bd3aad71a8c0d2b9f1114c4367f19883eeab3d1d4dc44d68b98792e87ff1afe772e40fd2ea952
 Description: lightweight TUI display manager
  Ly is a small display manager with a ncurses-like terminal interface. It
  supports Linux and BSD, can launch X11 and Wayland sessions, and integrates
