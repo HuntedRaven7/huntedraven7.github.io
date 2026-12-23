@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Pick up the latest Gems APT artifacts pushed to gems-artifacts.
+    - cron: '17 4 * * *'
 
 permissions:
   contents: read
