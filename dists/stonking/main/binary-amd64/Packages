@@ -98,11 +98,11 @@ Maintainer: Gems Maintainers <gems@users.noreply.github.com>
 Installed-Size: 4757
 Depends: curl, git, procps, sudo, zstd
 Filename: pool/stonking/homebrew_7.0.21-1_amd64.deb
-Size: 4832990
-MD5sum: 85507b750cf8269dd34f953cd6a4d403
-SHA1: 500ee6f90a9e362ec45e5ecb82ad3ec7d3426693
-SHA256: afa24f0ae4e9a2527343238ef9744de7218aea1782817058b6bdfb59319268f8
-SHA512: 5e8ac21050e8a320406b8510f02106a471d93a6d2f571016f0187d3c86845777ad36f24e533b08ef74ee6e216cbcaece204dcfbe1c9a77107ac5568d110f9356
+Size: 4832986
+MD5sum: ab5b816e03df5ec84c3cca1ac8d6bac8
+SHA1: 3dd8dd3a019fa69e946ffc3128de3691d74e5a06
+SHA256: baa48c5114a61f2f17457be23e903dd509d7894f5bfaffa621c745e4e5e5bf88
+SHA512: 0215842d2c299a0a030ade331db21b332c91eb21095b00a314910d96c51a123485a4b7974be7e7a3375857de1eba34abe6fa9be473355cf8f0c37bf8d43cfcd5
 Description: package manager for Linux, prebuilt for bootc images
  Homebrew is a package manager that installs software without relying on the
  distribution package manager. This package ships a pinned Homebrew tree and
@@ -118,15 +118,15 @@ Version: 1.5.1-1
 Priority: optional
 Section: x11
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 2560
+Installed-Size: 2562
 Depends: libc6 (>= 2.44), libpam0g (>= 0.99.7.1), libxcb1, libpam-runtime, xauth
 Recommends: brightnessctl, xserver-xorg
 Filename: pool/stonking/ly_1.5.1-1_amd64.deb
-Size: 825664
-MD5sum: 50fea17828aac3cc48f77c56a16ff34b
-SHA1: 5856f8b5e2f9d6ab801228374ce312331306508f
-SHA256: a2bb03fb3d5077017719414a3b5f62d8a07c299b85d35a953029761554160f1e
-SHA512: dc98de28cd8bbc0012d68e67c1d5e1f1dcdfad9fba1c17cda3ecd05a5f81d8f29df078663cf702b4dd689c6cc068f21ecdeecde922eca1dfcd9a6e07a8c4abf4
+Size: 836182
+MD5sum: 42e7a21f896cd7cac81095b690c9c3dc
+SHA1: be1814bb3a2c86a579ac27f25edc1b6770512a49
+SHA256: ecb17dd425e6d32a54a5662c474d99818b9c800deb789021eb3d066293c25c47
+SHA512: 12c8d3d6bf77d592c078b416c31bd4fb8503cde0cdf6339374e8976ec5019b978e1c2d75b10dc96f1e41ccfe7f3a8ae0591b98b594323cf85aca48bff182b3b4
 Description: lightweight TUI display manager
  Ly is a small display manager with a ncurses-like terminal interface. It
  supports Linux and BSD, can launch X11 and Wayland sessions, and integrates

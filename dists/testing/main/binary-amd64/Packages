@@ -135,14 +135,14 @@ Version: 7.0.21-1
 Priority: optional
 Section: utils
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 4749
+Installed-Size: 4758
 Depends: curl, git, procps, sudo, zstd
 Filename: pool/testing/homebrew_7.0.21-1_amd64.deb
-Size: 4829112
-MD5sum: cbe83640f5544943b10556c57d271c5d
-SHA1: 391e21ece4f93c8b22a1a6af040c0579c7e0c8f8
-SHA256: 426940cace024166fbbbfc8466767b700415136f3b70d8397a07d5b37487ae3a
-SHA512: f0338d8bd0202fca4443a0a9569cf1d1f30d3cf1a8b32a76cd6607554ebb6723b9a8ac78fb62a18f233474ae4297490fb5d3d13bfa70a5fb754f609dae6e37c6
+Size: 4835588
+MD5sum: 898326f7ea90c6eaef39e8f8ee9cb0fa
+SHA1: 395fe8e95b38ba4627a4060534715c3b4aa940f0
+SHA256: 3478f44f14c6479d96f6847694fac9a083ea90475d7c3c77eca81de08a43d351
+SHA512: 0a1fdece6b35ca71afdc6cb56a8b5b0d0f2d26649a9cb5a648d5a79ecd41fba41a6d0bbd8226ec7dbee617d4332765b17846d73c56d7a3028ae1fc2ca89787b1
 Description: package manager for Linux, prebuilt for bootc images
  Homebrew is a package manager that installs software without relying on the
  distribution package manager. This package ships a pinned Homebrew tree and
