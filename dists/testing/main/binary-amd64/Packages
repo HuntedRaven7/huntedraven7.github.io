@@ -66,18 +66,18 @@ Description: D-Bus activated proxy for a safer Homebrew setup
 
 Package: geode
 Architecture: all
-Version: 0.2.0-1
+Version: 0.3.0-1
 Priority: optional
 Section: admin
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
 Installed-Size: 148
 Depends: python3-urwid, python3:any, podman, skopeo, cryptsetup-bin, util-linux (>= 2.38), openssl, coreutils (>= 9.1), sudo
-Filename: pool/testing/geode_0.2.0-1_all.deb
-Size: 33508
-MD5sum: e02121decdd0f2b7c7f451eedbe2a8be
-SHA1: 1907f1c5ffad38c5a9624ba745de4556f64691f2
-SHA256: c71148eb4f9cbd35c4bbe50fad968580081db9c452b90cc2b738161d1e160b37
-SHA512: 9eddd875af787378278178dffba5e5ae5d8fd50fd23fe8b03e8eb33b6b54aa7d86a5e8287aea305263ad58d079b8edde190e12e0465d74f9b5a533e193e5004e
+Filename: pool/testing/geode_0.3.0-1_all.deb
+Size: 33556
+MD5sum: 91b8d52a03815a5cb64d1cc03b5d5563
+SHA1: 9c25aec206ab8fe4f1afdff0529c59b496e26520
+SHA256: a8ab14f4110797b4e9b3a2f9b892ec1dee5c2d5d0cd9236db0a98395c5e11cbe
+SHA512: 0bc65c54b7450e73af95ac1794740883e34fa6e3d0cb82c44f79c76f0910ec88501881ee73d18c3eddde5e80d561ee8c785d2e2ab92edf5862becc49cf4513b2
 Homepage: https://github.com/HuntedRaven7/geode
 Description: Archinstall-style TUI installer for bootc composefs images
  Geode boots from a Debian 13 live ISO, checks a bootc-compatible container
@@ -138,11 +138,11 @@ Maintainer: Gems Maintainers <gems@users.noreply.github.com>
 Installed-Size: 4758
 Depends: curl, git, procps, sudo, zstd
 Filename: pool/testing/homebrew_7.0.21-1_amd64.deb
-Size: 4835596
-MD5sum: 0380b3ac0878f2f3f1d1c5d3be453477
-SHA1: 976a8c14035d816dc2e4c5d1439a442ef8ade9b0
-SHA256: 8f568c8820f7293523ab20a886188e6d265367dcd3506d02de4621c2ef3c3ced
-SHA512: d1c659ee49c62ed263e42d445dd22a36e597f78fc62029f83d03274e759f5e7c98cf1fd542dad71e30bbc0d80699039ac86479635ac6195d0186ddf7d3e59b1e
+Size: 4835604
+MD5sum: a5237a9bda766db396a145690029dfb4
+SHA1: c4ac2498447bc1604a0c3a6c2d6318d10b04ae64
+SHA256: 7d0bfefc97361fda97a81b58511385e62e0a70bc8037dd1132fdc283d4590bf1
+SHA512: 1e4ed346bdcb245cac48a8d747d1f6d2c13a30eb21a6b9f294e912a2b0fe6f75898d68ce229c6ed21bb07b734c0bbf3ec24d841921b37bad5463617f271b27db
 Description: package manager for Linux, prebuilt for bootc images
  Homebrew is a package manager that installs software without relying on the
  distribution package manager. This package ships a pinned Homebrew tree and
@@ -201,21 +201,44 @@ Description: GTK4 layer shell protocol library - shared library
  .
  This package contains the shared libraries and the LD_PRELOAD helper.
 
+Package: lima
+Architecture: amd64
+Version: 2.3.1-1
+Priority: optional
+Section: admin
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 85064
+Depends: libc6 (>= 2.34), openssh-client, qemu-utils, rsync
+Recommends: qemu-system-x86, sshfs
+Filename: pool/testing/lima_2.3.1-1_amd64.deb
+Size: 31725252
+MD5sum: 1010b39861f805c176aea180ed013d24
+SHA1: 1254b56237d609caf7440ff0bf9964223e6c12a5
+SHA256: e53b1db77d595e7d79abd35ebc4a18857b1926052a5876fea9e5b42dcc56ab72
+SHA512: 0c77502c7eb4ff56a02a3bfb75f192f5eb44ec5eedf07b1681cfbe5ff244b08e0790d2e615de8ef75ba04f8e04718d222a01b4723ebafefd44fb1148bb78ce2f
+Homepage: https://lima-vm.io
+Description: Linux virtual machines with containerd and nerdctl
+ Lima launches Linux virtual machines with automatic file sharing and port
+ forwarding, similar to WSL2. It provides a command-line interface (limactl)
+ for managing instances, templates for common distributions, and guest agent
+ support for running container engines such as containerd and nerdctl inside
+ the VM.
+
 Package: ly
 Architecture: amd64
 Version: 1.5.1-1
 Priority: optional
 Section: x11
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 2590
+Installed-Size: 2560
 Depends: libc6 (>= 2.44), libpam0g (>= 0.99.7.1), libxcb1, libpam-runtime, xauth
 Recommends: brightnessctl, xserver-xorg
 Filename: pool/testing/ly_1.5.1-1_amd64.deb
-Size: 780472
-MD5sum: a3261a97552e2baa83a6a0604870b4c8
-SHA1: 72542ac82eec437372ce3697a4032d474f51e259
-SHA256: a11affca0b5c2973d13bd493929d58e23f0a2768e0135acf0eaaaa6fb08f6919
-SHA512: b4df935b21be01ef2733826b92e2e97e73f95bdfd16122939e7bd3aad71a8c0d2b9f1114c4367f19883eeab3d1d4dc44d68b98792e87ff1afe772e40fd2ea952
+Size: 769376
+MD5sum: b31d6cb02da7cb85b4e30f92733f36e8
+SHA1: 2c7e958727c3cd671f3f43b71edd2fc15b2cd63c
+SHA256: 77f5c0743c1fcb8a17e32d330d019d332ac4edcbb64e2d141bb82b02f9102de1
+SHA512: 1da7201509ceabfe52491ab115c58b6a0f01ffefa25a65247496a307a71d281c8e4623835743a7474d8ed4bedb715bd1028566fc5f8b261ff150244d0e28f15d
 Description: lightweight TUI display manager
  Ly is a small display manager with a ncurses-like terminal interface. It
  supports Linux and BSD, can launch X11 and Wayland sessions, and integrates
@@ -223,6 +246,27 @@ Description: lightweight TUI display manager
  .
  This package includes the Ly binary, systemd units, PAM configuration,
  default configuration, languages, and custom-session examples.
+
+Package: mise
+Architecture: amd64
+Version: 2026.12.15-1
+Priority: optional
+Section: utils
+Maintainer: Gems Maintainers <gems@users.noreply.github.com>
+Installed-Size: 274458
+Depends: libc6 (>= 2.44), libgcc-s1 (>= 4.2), libssl3t64 (>= 3.0.0)
+Filename: pool/testing/mise_2026.12.15-1_amd64.deb
+Size: 65659788
+MD5sum: 362f6a291a925b1170a86005e75369ce
+SHA1: 25e3a4e3d6bb42e0764f0d72ef1df8425907269b
+SHA256: 0d68b6ccbdfcaed6943a7bb1c824de6c18b2ed6f564f820d07829eda275d471f
+SHA512: c42bb4288d31fbe5d2d5dd0e9783c44804f39233235eacc8b0e4d1d5c8d28d99f56bff61df12631617812ce715fe14777fc223b05c3ea3d5faf64db78fe9fd8c
+Homepage: https://mise.jdx.dev
+Description: Dev tools, env vars, and tasks in one CLI
+ mise is a polyglot tool version manager, environment variable loader, and
+ task runner. It combines the functionality of asdf, direnv, and make in a
+ single fast CLI, supporting language runtimes, package managers, and
+ project-local task definitions.
 
 Package: quickshell
 Architecture: amd64

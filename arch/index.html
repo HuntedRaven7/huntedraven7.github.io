@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Gems Arch Linux repository</title>
+<h1>Gems Arch Linux repository</h1>
+<p>Pacman packages built by Gems CI from the pinned PKGBUILDs in <code>arch/</code>.</p>
+<pre>sudo pacman-key --init
+sudo pacman-key --populate
+# Add to /etc/pacman.conf:
+# [gems]
+# SigLevel = Never
+# Server = https://quinn.tarxz.zip/gems/arch
+sudo pacman -Sy</pre>
+<p>Database: <a href="gems.db.tar.gz">gems.db.tar.gz</a></p>
