@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, gems-artifacts]
   workflow_dispatch:
   schedule:
     # Pick up the latest Gems APT artifacts pushed to gems-artifacts.
@@ -22,6 +22,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Restore Gems APT repository
         run: |
           if git fetch --no-tags origin gems-artifacts 2>/dev/null; then
