@@ -3,11 +3,13 @@
 <title>Gems Arch Linux repository</title>
 <h1>Gems Arch Linux repository</h1>
 <p>Pacman packages built by Gems CI from the pinned PKGBUILDs in <code>arch/</code>.</p>
-<pre>sudo pacman-key --init
-sudo pacman-key --populate
+<pre>curl -fsSL https://quinn.tarxz.zip/gems/repo.gpg.asc -o /tmp/gems-key.asc
+sudo pacman-key --add /tmp/gems-key.asc
+sudo pacman-key --lsign-key 652ACCB51DC2BF37158B7E350ECBDB17AEE9F8E7
 # Add to /etc/pacman.conf:
 # [gems]
-# SigLevel = Never
+# SigLevel = Required DatabaseOptional
 # Server = https://quinn.tarxz.zip/gems/arch
 sudo pacman -Sy</pre>
-<p>Database: <a href="gems.db.tar.gz">gems.db.tar.gz</a></p>
+<p>Database: <a href="gems.db.tar.gz">gems.db.tar.gz</a> (<a href="gems.db.sig">signature</a>)</p>
+<p><a href="srcinfo/">Generated .SRCINFO files</a></p>

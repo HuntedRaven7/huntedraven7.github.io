@@ -4,31 +4,31 @@ Hash: SHA512
 Architectures: amd64
 Codename: forky
 Components: main
-Date: Thu, 24 Dec 2026 16:35:57 +0000
+Date: Fri, 25 Dec 2026 20:02:26 +0000
 Description: Gems prebuilt Debian packages (testing)
 Label: Gems
 Origin: Gems
 Suite: testing
 MD5Sum:
- fd2ffa394520cea81d22dd2446199f42            21056 main/binary-amd64/Packages
- 2816b76df5cc6480ebb66623cb2d18f5             8359 main/binary-amd64/Packages.gz
- ca17569a2108c3dda0fc26c7d551b48d             7904 main/binary-amd64/Packages.xz
+ 9037cfe6aeb9f496ccf72976c2344a1e            21056 main/binary-amd64/Packages
+ f4d50e9383effa7af39029210223363d             8358 main/binary-amd64/Packages.gz
+ 8f5f0d6cb20af3ffa3fe09e7f548e4b6             7912 main/binary-amd64/Packages.xz
 SHA1:
- c49a182a769a24f9b6377c7721db1ed04350eada            21056 main/binary-amd64/Packages
- 3049de2f5d66cfcfe237425ef3b34079608b9c21             8359 main/binary-amd64/Packages.gz
- 88847dbcaacfb198132ce75a2fde5cc165b4efb8             7904 main/binary-amd64/Packages.xz
+ 7c11dd51915e7eab3d6643df50af606d7ac9a8dc            21056 main/binary-amd64/Packages
+ 2a89f06e60e0c6e1d699b82c1de1569acdce0ebd             8358 main/binary-amd64/Packages.gz
+ ec297533886338aa54ec39b545d7bcb49b32e47e             7912 main/binary-amd64/Packages.xz
 SHA256:
- abf34282eab3e2a5a2bf7d432f3b04a0c3642cfaae55a9fd9e5f131ccf8b3b6c            21056 main/binary-amd64/Packages
- 5b6442f60a59949ad46bf6ec23f37e1e72ac0faccd35c0c6b7e2a226d604b4a8             8359 main/binary-amd64/Packages.gz
- 2ed220da71768219b3d36dd0a8979130b2ec38f79033149578c79b8eb6091103             7904 main/binary-amd64/Packages.xz
+ 1895271e51287c9c3f07175a4f5083d7486da45983a2454fb76fc3dbf5628b4c            21056 main/binary-amd64/Packages
+ 036619ff22d5f2010cb04466dbfbfff326983a750871d760656337516c2bfc01             8358 main/binary-amd64/Packages.gz
+ 78ceddbd13f2197da34cd0e263682cf0e5b65897933710df0f471502c2e73993             7912 main/binary-amd64/Packages.xz
 SHA512:
- 1b4cce1a275e8db1bed98b4c80737bb4b70c9c339345fa96b1943203fa308504ad2fa2fda52e7ea88e141ce95908b1dea699a205b11ed39df6bcffbf7a3dfead            21056 main/binary-amd64/Packages
- 7906b3cbffa823ccc92417df8f31e09fbf23b6abdaeac9626af32cc31a0f1bc320959775389fa4db33ff9da0d0a37f3227d92d803b1a0afd6ac7105518d52e97             8359 main/binary-amd64/Packages.gz
- 07a14a353ae20990cdf1c04e76fb0f25fb007f90633ba6f7320507d0263a481d99c97ee87190e1e503dd2ec798b5e63d8f5d0a148938e3f451957a90e05ff89d             7904 main/binary-amd64/Packages.xz
+ 4db36e0b8c4598629daf360673a22622aeb1b34cd4ff149e34f438efad637559695c705d76755520a00865d813b97fc830a60fe032fc5e05a20045ab9571de14            21056 main/binary-amd64/Packages
+ d40773928e89c44d011d122ddbac23c3caa86cc3807bc1d723d31db7fa246ce86e6d8172c5e082eb7160e13b85d54457433df69ea1ffef0496dad7689a86182d             8358 main/binary-amd64/Packages.gz
+ 132ceec46f6d587ef6e3dc7000bf21e84d3b5e686cb1e8353765727314d24df63ac828927cb39340b8e4d7d2ea013d46cf2f434d8c41a5f7604d65eac8738254             7912 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRlKsy1HcK/NxWLfjUOy9sXrun45wUCay1J7QAKCRAOy9sXrun4
-54geAQCQJPF99wYs1whTjYHP9e0ua7bZhXN/qMNY8MfZazZLSwD9FNhyHyZhVFYN
-RC1PZzk3mAkyg+4Gt2K1p9/ucGatPg0=
-=d5ps
+iHUEARYKAB0WIQRlKsy1HcK/NxWLfjUOy9sXrun45wUCay7L0gAKCRAOy9sXrun4
+55OiAQC5UeM4uElFwe4DvxMOyO5NLbh7ix6YWOzaTaQsK9TsIAD9GSZgl4f3iBpg
+1RlkFDsZnHSxYC0b3fqE/Dw4/QIcDw4=
+=mZqr
 -----END PGP SIGNATURE-----

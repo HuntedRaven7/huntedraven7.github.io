@@ -4,15 +4,15 @@ Version: 1.17.6-1
 Priority: optional
 Section: admin
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 33027
+Installed-Size: 32617
 Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.40.0), libostree-1-1 (>= 2025.3), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4), composefs, ostree (>= 2025.3), skopeo, systemd, zstd
 Recommends: bootupd, dracut-core, podman
 Filename: pool/resolute/bootc_1.17.6-1_amd64.deb
-Size: 8363406
-MD5sum: 7a5823c473a97a697e35c00df5d80282
-SHA1: b0993877a0051254466316650b1434f0d8867ed6
-SHA256: 806a9345d07ff67e08f4d36a97ad0146f94be62877f3783653154dab2f166553
-SHA512: 2f196df621455e3eedc087cbaa57ba567b698abc64d5862e057c5e06324faf8cf80e4131e651c0666c3e9b2893db6f17503f48046d55c26625d613d6ed8ee8a2
+Size: 8256346
+MD5sum: 9378dcea4b500fe62e6ffcf685794902
+SHA1: 1ccae8d15acc6fb86cdcbdfaed0497a8f3195548
+SHA256: 808012486a671d4fcd1db78d4206532f4d384c3ec9ec5de2a10a8044d11967f2
+SHA512: d45eae4cd6788527bf3cd288b2a50422a977212f681fe0b2c40e263d8bd51eea77fbb629892280226b08f408a81e8255b0f46fc18d5217c3e3f19d9953db5075
 Homepage: https://bootc.dev
 Description: Transactional, in-place OS updates using OCI images
  bootc applies OCI/Docker container images as bootable host systems and
@@ -28,15 +28,15 @@ Version: 0.4.1-1
 Priority: optional
 Section: admin
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 4013
+Installed-Size: 4016
 Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libssl3t64 (>= 3.0.0), systemd
 Recommends: efibootmgr, grub-common
 Filename: pool/resolute/bootupd_0.4.1-1_amd64.deb
-Size: 1404516
-MD5sum: 72a43f384a7d1ad253a2192c88b77e05
-SHA1: dbdffe49b9e5f05fcc94ee9137cc3f42d5ffc102
-SHA256: 0cc2301be38d5f49a9ba563cfd09e8577ff545059309857fd370fb1af148927f
-SHA512: 489d1de0c1137aa0d68ce5df1bc31c680d095f8f3eeeba6637205c21db4ae392aa9e835adf2ebe190bd8b7c6afbbf7b067e3bfea2aeab96c6e4eabbc8d51ba76
+Size: 1408724
+MD5sum: 8088e615c396111b2fe35914219f074d
+SHA1: edbd118ba844e4694d596041082611c6a700947d
+SHA256: 561314be14d0593b8515f6ab84847bd295b4dcf758d3b6a85f3e1d0dc8541627
+SHA512: d447d8f7827f2da0d2e10bbbfb11defaee0c5a7ffdd5d752efddf7bf528f5af2761cc342f8f6a1ae965bb9af9ccfd2abef5d7f9cf90e6b0310510d859ca02a54
 Homepage: https://github.com/coreos/bootupd
 Description: distribution-independent bootloader updater
  bootupd updates the platform firmware bootloader independently of the host
@@ -50,14 +50,14 @@ Version: 0.4.0-1
 Priority: optional
 Section: utils
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 9316
+Installed-Size: 9279
 Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), dbus, homebrew, polkit
 Filename: pool/resolute/brew-proxy_0.4.0-1_amd64.deb
-Size: 1822902
-MD5sum: 517ef245ecf364569a4c1df73a88635b
-SHA1: e03e31d4813be883e19353800e6f36185fe09153
-SHA256: 7b27d644f5c8d6a7ed051f14295a94dc6103218bf9b7e2a339d02d9440e5d084
-SHA512: 0bd8055e7ca36a3479bfe3b85e30aa5b29faa95c624f08e0bae98485294b47f535e3a133651c8b723959c22bf1781c4a6c6bd78956926b0ae797fd3a9c6abd99
+Size: 1805774
+MD5sum: e223f910c55101ee59ef791415b03bd8
+SHA1: e3b31d981f943624dc3a18bd42f70429a411f292
+SHA256: 52d0763e48c8de1fd79aa5f7a99897fa8fa9d9d3f42da2f733a72834e7cc07d8
+SHA512: ab262c1df51d5c5b5e3f96f40cfaa5cd4731e81a10f344e2d7668d76eb081104226527a03882dfb07350c59289c1b4b0f10f85d04910c6a924ae23cc0ea7d9f6
 Description: D-Bus activated proxy for a safer Homebrew setup
  brew-proxy runs Homebrew commands through a D-Bus service so that a desktop
  user does not need to grant the client direct access to the Homebrew prefix.
@@ -99,10 +99,10 @@ Installed-Size: 4757
 Depends: curl, git, procps, sudo, zstd
 Filename: pool/resolute/homebrew_7.0.21-1_amd64.deb
 Size: 4833002
-MD5sum: 6ebe8aaf3bb96959a87e076cf2e6ec8e
-SHA1: 67865d5adad97119d149c1c303abde5b4950284a
-SHA256: c4d0ec955c1080f8c744448d5f18613b996b6c40aca81fbea79659ff2af7ea6d
-SHA512: ec8e93def4af727b2025072a3b76d7005f5bc50e13a44b8d0e4948c4bb3429814bb27e9a68b70647153d7cc41f94bf3aa3db1e821a5b82c9fb9ffc3a84009e18
+MD5sum: 7e665f9461c3a37e57b492649d40186e
+SHA1: 3edbd86dfeacac902ccdc8bb1b95edf721567af9
+SHA256: 36a6cb4ba5fb0c777d37935721dcebcc34eac30298b4906ac1612a275b938756
+SHA512: 11d4d49d1c40d1f8ca689f31a8b0b15fcb232c85d18a46541d8cb2483fcb0f568485b2dd7da7694b0cb6ea966ecde0cf54d5c219d113dbdb7fba8471608167b7
 Description: package manager for Linux, prebuilt for bootc images
  Homebrew is a package manager that installs software without relying on the
  distribution package manager. This package ships a pinned Homebrew tree and
@@ -122,11 +122,11 @@ Maintainer: Michael Lloyd <michael@micl.dev>
 Installed-Size: 100
 Depends: libcpptrace1 (= 1.0.4-2+gems1), libzstd-dev
 Filename: pool/resolute/libcpptrace-dev_1.0.4-2+gems1_amd64.deb
-Size: 37122
-MD5sum: bd7fe248ee7458474829f3bd8ceb6e7b
-SHA1: 17e676036844ae8abe196184f117fedbf9e1591a
-SHA256: 29a8a2f25f0c62c0a2700f130555f9e12abf084062a739d46069630c1925e03d
-SHA512: 9f459285ca71870ffdbc6f1a178098bc8b401fc4ee45fe1238a24116690d3a6d849ec885c709ad1a3c406b56c91ade2f85d30199092cb209213e86db0178f19d
+Size: 37120
+MD5sum: bc89a247bda2e80411c3ada1deef45dc
+SHA1: e5f8757f0254b613d4c304b0d79db9b7ee52a28d
+SHA256: 93c69aedfa6260d4a7490e05e4f9f19a70fabf5084904e0a750debd74a0a0f44
+SHA512: a020a37cdbb6a468d21c8015ffb86218463657eea04aac1c395bd349a156ca7ed137c1c2bfe442d45fd470d6e2f61c30141ab429dd38249ddd9fb4d9ad2e8257
 Homepage: https://github.com/jeremy-rifkin/cpptrace
 Description: simple, portable, and self-contained C++ stacktrace library
  Cpptrace is a simple and portable C++ stacktrace library supporting
@@ -144,11 +144,11 @@ Maintainer: Michael Lloyd <michael@micl.dev>
 Installed-Size: 462
 Depends: libc6 (>= 2.35), libdwarf1 (>= 1:0.11.1), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14), libunwind8
 Filename: pool/resolute/libcpptrace1_1.0.4-2+gems1_amd64.deb
-Size: 171972
-MD5sum: 1ef5739dce903088f5bd9005209e46bb
-SHA1: d3462c0ef71d57acc86af588a420c136d1c89725
-SHA256: d40c32c897459e6e7830acf3a988db85885a71b6276b4ed69ec0abbac164bd51
-SHA512: 71ca32f8d91584a5ee134cd087f8b8abc19009d30e530dad97b527b87c7e0290d78c82135b42ad06fcf1ce3559959d898fe6863767273c2665a3deeb9a09f9a1
+Size: 171616
+MD5sum: 537e16282426c88e8f47ec6e4993bbfa
+SHA1: 4328b33ecc16476eb96b2171445c98f5f0ad8ff2
+SHA256: cc76d1ea9dce1426b29bcff14319474613b383a5a79d0a31d1adeb248f1d3e99
+SHA512: da107806b8dec086431c47b3c1f2ff65f49808ac19797d50ead97b6b9ebd1280a389a08d9e324d1154c30d2ab2eddcdd3d3e9385d145effc2288000211e0fa22
 Homepage: https://github.com/jeremy-rifkin/cpptrace
 Description: simple, portable, and self-contained C++ stacktrace library
  Cpptrace is a simple and portable C++ stacktrace library supporting
@@ -167,11 +167,11 @@ Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
 Installed-Size: 484
 Depends: libcap-dev, libdisplay-info-dev, libdrm-dev (>= 2.4.114), libegl-dev, libgbm-dev, libgles2-mesa-dev, libinput-dev, liblcms2-dev, libliftoff-dev (>= 0.4.0), libpixman-1-dev, libseat-dev, libsystemd-dev, libudev-dev, libvulkan-dev, libwayland-dev (>= 1.22), libwlroots-0.20 (= 0.20.2-1+gems1), libx11-xcb-dev, libxcb-composite0-dev, libxcb-dri3-dev, libxcb-errors-dev, libxcb-ewmh-dev, libxcb-icccm4-dev, libxcb-image0-dev, libxcb-present-dev, libxcb-render-util0-dev, libxcb-render0-dev, libxcb-res0-dev, libxcb-shm0-dev, libxcb-xfixes0-dev, libxcb-xinput-dev, libxcb1-dev, libxkbcommon-dev, wayland-protocols (>= 1.41)
 Filename: pool/resolute/libwlroots-0.20-dev_0.20.2-1+gems1_amd64.deb
-Size: 77088
-MD5sum: a292338d7600301f69250f4871f82206
-SHA1: 52ebf3ec325ee1c00b9660514a98dc3907a5691e
-SHA256: 58bcf4a92e6c81c44e53afb6e5639a10cd5c0b8afbdbef9213e79ae446beb9f8
-SHA512: eacdc87ceca558f74abf28da193d27b00da1af8704356ca9172e83a86030c55995f9d6e4e3f6b59b573bf9ef247ee9d4e6e21bdbb13dd63bfb87b1768cdc4ee6
+Size: 77048
+MD5sum: 7a880ac5a7c3520598de2bff7a58c0b4
+SHA1: 6c1a65b9014d45d87fdd49a477ddc49e23bf3e9f
+SHA256: 1cdd15d3e47b92bd46d0077211000643a553cb7cb08fa365da467a576091168f
+SHA512: 497f8c5056da738f891980a5aea1437eb184ef4128ea39154229b1737792df18e596c75b2bf827dc58461a1fd5cae63e381a6b67e890af87c6b7441138adcb5d
 Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
 Description: Modular wayland compositor library - development headers
  wlroots is a set of pluggable, composable modules to build a Wayland
@@ -189,11 +189,11 @@ Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
 Installed-Size: 430
 Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libegl1, libgles2, libwayland-client0 (>= 1.24), libwayland-egl1 (>= 1.24), libwayland-server0 (>= 1.24), libwlroots-0.20 (>= 0.20.0~), libxkbcommon0 (>= 1.8.0)
 Filename: pool/resolute/libwlroots-0.20-examples_0.20.2-1+gems1_amd64.deb
-Size: 69192
-MD5sum: 77c76853ed767f46252cdf0b839279d8
-SHA1: 06d1367a8e446270963a28c0da87c8c386c8f29b
-SHA256: 723fad5bcc1587cd3c8e250d016e052b6ddee997e8cd106656b13823be9641d0
-SHA512: e5a2ab369216ce1fd906f3230865e5a77348fc099d85d8337092c78934a3d2ecf6682a882539a7dc9b9b15f8e4559e410ff11a40050320ddba94f74fa334ed2d
+Size: 69200
+MD5sum: 17f45dd5e1afa2f61c2afa869a40b10b
+SHA1: f20ee353d8f2e0c357fe60feb1b9d791b6fb00f7
+SHA256: 198db09c6323815e3571098497c0f3f7dc2bc891b76f1dd0d73690ef5ef6120a
+SHA512: cb1ef2db90dd18f1526ab6cad69905f99b8a80a83e3d2d951ae0a09cf59921e42008c397a013d6352bb7374a782f62cc8f706b61d53d9a63e5ffdf72f0a15d75
 Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
 Description: Modular wayland compositor library - binaries
  wlroots is a set of pluggable, composable modules to build a Wayland
@@ -212,11 +212,11 @@ Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
 Installed-Size: 1416
 Depends: libc6 (>= 2.38), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.129), libegl1, libgbm1 (>= 21.1.0), libgles2, libinput10 (>= 1.26.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libpixman-1-0 (>= 0.44.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.24), libwayland-server0 (>= 1.24.0), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-present0, libxcb-render-util0, libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shm0 (>= 1.10), libxcb-xfixes0 (>= 1.15), libxcb-xinput0 (>= 1.17.0), libxcb1, libxkbcommon0 (>= 1.8.0)
 Filename: pool/resolute/libwlroots-0.20_0.20.2-1+gems1_amd64.deb
-Size: 435428
-MD5sum: eef864f6159d44e19375b7744f0150dd
-SHA1: 370a97d6aadf6d957274c406630dfda36394ce35
-SHA256: 603284ad3ae01069864bc1fa68b44201427f00fdfb508eb2b6ab115c1edc9e33
-SHA512: 25db4057d9475df4c12af5e64a62da09b40fd21fd72312de72b1356637dd84f191e8cbec17abba706ab586c6da5261478d3ec6ef4790f702ff8c457b61663b49
+Size: 434656
+MD5sum: 195b9071ceca0eff8e2c4dc6bd434e40
+SHA1: 7417f1e7aa6a6c7b851817482b642813d69164cf
+SHA256: db6057a713f4dd46ec27c523abc556d254b143be9f9c9c943cd5b5b2f2756d1e
+SHA512: 1df3eb2116d493a1ce8f92c89b2e6eccf31b03c8378021ed55df0493250e324a5ce716d54b5261ed54c8d1b94eb54fef340c78409a95eb3053a08a225592b208
 Homepage: https://gitlab.freedesktop.org/wlroots/wlroots/
 Description: Modular wayland compositor library - shared library
  wlroots is a set of pluggable, composable modules to build a Wayland
@@ -276,14 +276,14 @@ Version: 2026.12.15-1
 Priority: optional
 Section: utils
 Maintainer: Gems Maintainers <gems@users.noreply.github.com>
-Installed-Size: 268926
+Installed-Size: 269280
 Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libssl3t64 (>= 3.0.0)
 Filename: pool/resolute/mise_2026.12.15-1_amd64.deb
-Size: 69654240
-MD5sum: db80d65db729a6bb6c49219668dae8a1
-SHA1: 38638426295acc00889a13b64a206fb540b7d8c5
-SHA256: e83d0e1c9496fabf15925d20981940411086c4787ffedc0b6aa22ba15726d988
-SHA512: 5487bc8739720dba7bd8814fe12dc8a81029b68bfcc5e82628f1354f028d53e215216de14ecf47f56be40f7433219854cff2db8db50dcd5c013bf55a7e58ce72
+Size: 69422608
+MD5sum: 429935235a8a0d0b78c7637a1a4b020d
+SHA1: 05cb27eb4956cd257ecdbeee8e0f6acfaa6a0696
+SHA256: d646863b7ae946efeb8848ce8c5920607a5748a9d587b8a9bda3c51a5cda083a
+SHA512: 72035b0ea8583eb2768533e0d9621420658d70dc93c268c49f8e5fc717a593486c6046f88126454c930d7969ab5f0d7c7a5e34f4c548fc8881e9d5620368ff1c
 Homepage: https://mise.jdx.dev
 Description: Dev tools, env vars, and tasks in one CLI
  mise is a polyglot tool version manager, environment variable loader, and
@@ -370,14 +370,14 @@ Priority: optional
 Section: sound
 Source: voxtype
 Maintainer: Peter Jackson <pete@peteonrails.com>
-Installed-Size: 4095
+Installed-Size: 4100
 Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.0.0), libpango-1.0-0 (>= 1.14.0), voxtype (= 1.3.2-1)
 Filename: pool/resolute/voxtype-meetings-gtk4_1.3.2-1_amd64.deb
-Size: 1669896
-MD5sum: 95f9a0aa831f0fc7635a39bd9b9aa03c
-SHA1: a0cf98115b92a8123a0869a1663e05d3bab01648
-SHA256: fb6d7c9fea249e5ba1eafa62c4f572604e0f87f15433789b8e484e7d1973bb70
-SHA512: e0ba8bed5fe875e5b3475a0442821292869f2ae703b40c247952947757073542f7640716f09580ecf0905126ff78f38fdc4367c87b896ae1e267434615ff77c4
+Size: 1668794
+MD5sum: 2b110d43700d24229e7a65af8563d21a
+SHA1: d8201854ea55ec9214c49140e40bff99ba878d43
+SHA256: 5c69c548419f17d9fe7fc00b80eca3cedf5c68a403e77fe77111c1d4da112715
+SHA512: e04f8fd665474ba939f4927f2509b0b7ec625b3ed714d315f66d9881579f027aa80793ba9c7a03b30e9c44109c2765d53c91952229168d9f215add1a220be250
 Homepage: https://github.com/peteonrails/voxtype
 Description: GTK4 meetings window for Voxtype
  The GTK4 meetings window: the live transcript, past meetings, notes and
@@ -392,14 +392,14 @@ Priority: optional
 Section: sound
 Source: voxtype
 Maintainer: Peter Jackson <pete@peteonrails.com>
-Installed-Size: 2552
+Installed-Size: 2549
 Depends: libc6 (>= 2.43), libcairo2 (>= 1.10.0), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.0.0), libgtk4-layer-shell0 (>= 1.0.2), voxtype (= 1.3.2-1)
 Filename: pool/resolute/voxtype-osd-gtk4_1.3.2-1_amd64.deb
-Size: 889674
-MD5sum: 542d3113bcd422e7359541c675f37a6f
-SHA1: 1816e2e0db9968c5f4c8107523b2bb466d2c488a
-SHA256: f234c45bbd49ae1ce54305a8e46686371db38bf6936c4788858b5e100432073e
-SHA512: d423f3ef146d8684e4f9acf978e15a2306e0f956d3c578250e6c04611896afe406e8ff69fe16ae5ca64bcdf51979c6649ba7b569842bf0f16ee6217dfa867423
+Size: 889116
+MD5sum: c9c9db7a71ef81fd4cef950513b821b0
+SHA1: 4f5c710e7262e6eccd24102b581381d83f2d4de3
+SHA256: 6ac89d93b8d1fe71fdbf7c521aa81756ebb303d3e34b7c3e219074a6595bef72
+SHA512: 3247c30928710fa20c09605a452fc530cbddd1b7bb827c047dd658341a81c3072be5ece4872748ff02a4ce2b5535d7d511ed8ab7682419b556615e851d693147
 Homepage: https://github.com/peteonrails/voxtype
 Description: GTK4 waveform OSD for Voxtype
  The GTK4 frontend for voxtype-osd: a layer-shell overlay that shows the
@@ -412,16 +412,16 @@ Version: 1.3.2-1
 Priority: optional
 Section: sound
 Maintainer: Peter Jackson <pete@peteonrails.com>
-Installed-Size: 169938
+Installed-Size: 169724
 Depends: libasound2t64 (>= 1.0.29), libc6 (>= 2.43), libgcc-s1 (>= 4.2), libstdc++6 (>= 12), libvulkan1 (>= 1.2.131.2), curl
 Recommends: wtype, wl-clipboard, voxtype-osd-gtk4 (= 1.3.2-1), voxtype-meetings-gtk4 (= 1.3.2-1)
 Suggests: ydotool, libnotify-bin, pipewire
 Filename: pool/resolute/voxtype_1.3.2-1_amd64.deb
-Size: 36387598
-MD5sum: 886d2c666369095cb45f584af357f22c
-SHA1: 6073c9c0e8caf7d6205c22d9be03e882b3d9d900
-SHA256: af4ceaaa6eeac655dad31025d59ea9a0811fd4840e46881b135bcff88fbe2a72
-SHA512: 123fa5e99c4ba54242f3fdc53587e4773386473f9fab6c49fe642e2f9387c070ee80398691512ca134c5c4e23cb4b06c29e2b903e835e782a9c45622c9900378
+Size: 36322062
+MD5sum: ffa83640ef59b9b7d17944387c533b8e
+SHA1: cb0c70c58578cff72a113034cc29050d87a63c39
+SHA256: 8649d09c83979fcb28fa5571d405d3c071e93d4289da561eac12527e17043a93
+SHA512: 1aaddf0712a23fb11f3bed13a811677f1d52d494858710b9609641fc0e158a0fc994efa55e13d5459dedbe406997d2f3689b82530ab1635c34e52cab6c9c651c
 Homepage: https://github.com/peteonrails/voxtype
 Description: Push-to-talk voice-to-text for Linux
  Voxtype is a push-to-talk voice-to-text daemon for Linux.
