@@ -4,6 +4,8 @@ on:
   push:
     branches: [main, gems-artifacts]
   workflow_dispatch:
+  repository_dispatch:
+    types: [gems-artifacts-updated]
   schedule:
     # Pick up the latest Gems APT artifacts pushed to gems-artifacts.
     - cron: '17 4 * * *'
@@ -51,3 +53,14 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Purge Cloudflare cache
+        if: env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ZONE_ID != ''
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+        run: |
+          curl -fsSL -X POST \
+            -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
+            -H "Content-Type: application/json" \
+            "https://api.cloudflare.com/client/v4/zones/${CLOUDFLARE_ZONE_ID}/purge_cache" \
+            -d '{"purge_everything":true}'
