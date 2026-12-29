@@ -1,15 +1,15 @@
 pkgbase = fristad-keyring
 	pkgdesc = Pacman keyring for the Gems Fristad package repository
-	pkgver = 0.1.0
+	pkgver = 0.1.1
 	pkgrel = 1
 	url = https://github.com/HuntedRaven7/Fristad
 	arch = x86_64
 	license = MIT
 	makedepends = gnupg
 	depends = pacman
-	source = fristad-keyring-0.1.0.tar.gz::https://github.com/HuntedRaven7/Fristad/archive/refs/tags/v0.1.0.tar.gz
+	source = fristad-keyring-0.1.1.tar.gz::https://github.com/HuntedRaven7/Fristad/archive/refs/tags/v0.1.1.tar.gz
 	source = repo.gpg.asc::https://edward.tarxz.zip/gems/repo.gpg.asc
-	sha256sums = fea680b51e8dda025c700c2cfd015305a280ce089e38ad088b66844a9a883c68
+	sha256sums = 91e3619497ee6f0a397e65761cdc1531dd3bf4898e71f337cdc354d57faf7ee6
 	sha256sums = b59dbe8fbb409cc29c4b34fbf76196ff398ec98a6f85507cbd305bac07f22455
 
 pkgname = fristad-keyring
