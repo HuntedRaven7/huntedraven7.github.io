@@ -1,0 +1,21 @@
+pkgbase = bootupd
+	pkgdesc = Bootloader updater
+	pkgver = 0.4.1
+	pkgrel = 1
+	url = https://github.com/coreos/bootupd
+	arch = x86_64
+	arch = aarch64
+	arch = i686
+	arch = armv6h
+	arch = armv7h
+	license = Apache-2.0
+	makedepends = cargo
+	makedepends = make
+	depends = gcc-libs
+	depends = glibc
+	depends = grub
+	depends = efibootmgr
+	source = https://github.com/coreos/bootupd/archive/refs/tags/v0.4.1.tar.gz
+	sha256sums = ddfeb5c5a68a24b6da676bce1cc33dff30d066ec4eb2aec2d54da85e666f000f
+
+pkgname = bootupd

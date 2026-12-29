@@ -1,0 +1,25 @@
+pkgbase = geode
+	pkgdesc = Archinstall-style TUI installer for bootc composefs images
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://github.com/HuntedRaven7/geode
+	arch = any
+	license = Apache-2.0
+	makedepends = python-build
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = coreutils
+	depends = cryptsetup
+	depends = openssl
+	depends = podman
+	depends = python
+	depends = python-urwid
+	depends = skopeo
+	depends = sudo
+	depends = util-linux
+	optdepends = bootc: bootc install to-disk/to-filesystem inside the target image
+	source = geode-0.3.0.tar.gz::https://github.com/HuntedRaven7/geode/archive/refs/tags/v0.3.0.tar.gz
+	sha256sums = 222cacee88b15942b181d9b922e05a6952664f7bec862b16987bd21ec1a9c56c
+
+pkgname = geode

@@ -1,0 +1,24 @@
+pkgbase = lima
+	pkgdesc = Linux virtual machines, typically on macOS, for running containerd
+	pkgver = 2.3.1
+	pkgrel = 1
+	url = https://github.com/lima-vm/lima
+	arch = x86_64
+	license = Apache-2.0
+	makedepends = go
+	makedepends = git
+	makedepends = gzip
+	makedepends = tar
+	makedepends = gcc
+	makedepends = make
+	depends = glibc
+	depends = gcc-libs
+	optdepends = qemu-system-x86_64: default VM backend
+	optdepends = qemu-img: disk image tooling
+	optdepends = socket-activate: socket activation support
+	provides = limactl
+	conflicts = lima-bin
+	source = lima-2.3.1.tar.gz::https://github.com/lima-vm/lima/archive/v2.3.1.tar.gz
+	sha256sums = 5749c82356f6e6daedd1490b56ec74351df724789ba81c80eaee5b2e0e96bb99
+
+pkgname = lima

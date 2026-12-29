@@ -1,0 +1,13 @@
+pkgbase = fristad-settings
+	pkgdesc = System configuration and hardware fixups for Fristad
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/HuntedRaven7/Fristad
+	arch = x86_64
+	license = MIT
+	depends = archlinux-keyring
+	depends = fristad-keyring
+	source = fristad-settings-0.1.0.tar.gz::https://github.com/HuntedRaven7/Fristad/archive/refs/tags/v0.1.0.tar.gz
+	sha256sums = fea680b51e8dda025c700c2cfd015305a280ce089e38ad088b66844a9a883c68
+
+pkgname = fristad-settings

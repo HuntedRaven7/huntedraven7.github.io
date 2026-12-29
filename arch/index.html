@@ -3,13 +3,19 @@
 <title>Gems Arch Linux repository</title>
 <h1>Gems Arch Linux repository</h1>
 <p>Pacman packages built by Gems CI from the pinned PKGBUILDs in <code>arch/</code>.</p>
-<pre>curl -fsSL https://quinn.tarxz.zip/gems/repo.gpg.asc -o /tmp/gems-key.asc
+<p>Channels: <a href="stable/">stable</a> (default), <a href="testing/">testing</a> (dogfood first).
+The repository root <code>/gems/arch</code> is an alias to <code>stable</code>.</p>
+<pre>curl -fsSL https://edward.tarxz.zip/gems/repo.gpg.asc -o /tmp/gems-key.asc
 sudo pacman-key --add /tmp/gems-key.asc
 sudo pacman-key --lsign-key 652ACCB51DC2BF37158B7E350ECBDB17AEE9F8E7
 # Add to /etc/pacman.conf:
 # [gems]
 # SigLevel = Required DatabaseOptional
-# Server = https://quinn.tarxz.zip/gems/arch
+# Server = https://edward.tarxz.zip/gems/arch/stable   # x86_64 (alias: https://edward.tarxz.zip/gems/arch)
+# Server = https://edward.tarxz.zip/gems/arch/stable/aarch64   # aarch64
 sudo pacman -Sy</pre>
-<p>Database: <a href="gems.db.tar.gz">gems.db.tar.gz</a> (<a href="gems.db.sig">signature</a>)</p>
+<p>Databases: <a href="stable/gems.db.tar.gz">stable x86_64</a>,
+<a href="stable/aarch64/gems.db.tar.gz">stable aarch64</a>,
+<a href="testing/gems.db.tar.gz">testing x86_64</a>,
+<a href="testing/aarch64/gems.db.tar.gz">testing aarch64</a> (signed with <code>.sig</code>)</p>
 <p><a href="srcinfo/">Generated .SRCINFO files</a></p>
