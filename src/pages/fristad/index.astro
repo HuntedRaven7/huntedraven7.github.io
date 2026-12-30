@@ -1,0 +1,80 @@
+---
+import FristadLayout from '../../layouts/FristadLayout.astro';
+
+const logo = String.raw`
+        /\
+       /  \
+      / /\ \
+     / /  \ \
+    / / /\ \ \
+   /_/ /  \ \_\
+  ~ ~ ~    ~ ~ ~
+   ~  ~ ~ ~   ~
+`;
+const wordmark = String.raw`
+███████ ██████  ██ ███████ ████████  █████  ██████
+██      ██   ██ ██ ██         ██    ██   ██ ██   ██
+█████   ██████  ██ ███████    ██    ███████ ██   ██
+██      ██   ██ ██      ██    ██    ██   ██ ██   ██
+██      ██   ██ ██ ███████    ██    ██   ██ ██████
+`;
+const stats = [
+  ['2', 'tracks: mutable Arch and bootc images, same sources'],
+  ['6', 'image variants: desktop, gaming, server, each with NVIDIA'],
+  ['5', 'lifecycle checks before green: boot, install, upgrade, rollback, rebase'],
+  ['7d', 'soak in testing before stable moves'],
+];
+---
+
+<FristadLayout title="home" current="home">
+  <section class="hero">
+    <h1 class="sr-only">Fristad</h1>
+    <pre class="ascii-logo" aria-hidden="true">{logo}</pre>
+    <pre class="wordmark" aria-hidden="true">{wordmark}</pre>
+    <p class="tagline">Eyes on work instead of the config that breaks every 5 seconds.</p>
+    <p class="sub">
+      An Arch-based Hyprland desktop with sensible defaults and an update
+      story that doesn't turn Tuesday morning into a rescue mission.
+    </p>
+    <div class="btns">
+      <a class="btn primary" href="/fristad/setup/">Get Fristad</a>
+      <a class="btn" href="/fristad/why/">Why it exists</a>
+    </div>
+    <div class="cmd">
+      <span><span class="prompt">$</span><code id="install-cmd">curl -fsSL https://edward.tarxz.zip/fristad/install | bash</code></span>
+      <button type="button" id="copy-cmd">copy</button>
+    </div>
+    <p class="note">Pre-v1: the setup endpoint and image publishing aren't live yet. Follow along on <a href="https://github.com/HuntedRaven7/Fristad">GitHub</a>.</p>
+  </section>
+
+  <section class="stats" aria-label="Fristad in numbers">
+    {stats.map(([num, label]) => (
+      <div><div class="num">{num}</div><div class="label">{label}</div></div>
+    ))}
+  </section>
+
+  <section>
+    <h2>Two tracks, one desktop</h2>
+    <ul>
+      <li><strong>Mutable</strong> — plain Arch with pacman, set up by a curl-bootstrapped TUI. Tinker freely; it's your machine.</li>
+      <li><strong>Bootc</strong> — versioned, signed images. Updates are whole deployments; the previous one is still there at boot if anything goes wrong.</li>
+    </ul>
+    <h2>What's in the box</h2>
+    <ul>
+      <li>Hyprland with a reworked bar; extras like weather, media, and VPN panels are toggles, not plugins.</li>
+      <li>No settings app, ever — <code>ujust</code> recipes in the terminal and the same recipes in the menu.</li>
+      <li>Brew for the user, pacman for the system, so your tools survive rebases.</li>
+      <li>Freshness automation: upstream drift tracked weekly, stable only after green checks and a soak.</li>
+    </ul>
+    <p>Desktop, NVIDIA, gaming, and an agent-driven server image share one matrix — see <a href="/fristad/images/">images</a>.</p>
+  </section>
+
+  <script>
+    const btn = document.getElementById('copy-cmd');
+    btn?.addEventListener('click', async () => {
+      await navigator.clipboard.writeText(document.getElementById('install-cmd')?.textContent ?? '');
+      btn.textContent = 'copied';
+      setTimeout(() => (btn.textContent = 'copy'), 1500);
+    });
+  </script>
+</FristadLayout>

@@ -1,0 +1,68 @@
+---
+import '../styles/fristad.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  ask?: string;
+  current?: string;
+  frontmatter?: { title?: string; description?: string; ask?: string; current?: string };
+}
+const fm = Astro.props.frontmatter ?? {};
+const title = Astro.props.title ?? fm.title ?? 'Fristad';
+const description =
+  Astro.props.description ?? fm.description ??
+  'Eyes on work instead of the config that breaks every 5 seconds.';
+const ask = Astro.props.ask ?? fm.ask;
+const current = Astro.props.current ?? fm.current ?? title.toLowerCase();
+
+const pages = [
+  ['home', '/fristad/'],
+  ['why', '/fristad/why/'],
+  ['setup', '/fristad/setup/'],
+  ['images', '/fristad/images/'],
+  ['status', '/fristad/status/'],
+  ['changelog', '/fristad/changelog/'],
+  ['faq', '/fristad/faq/'],
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1a1b26" />
+    <meta name="description" content={description} />
+    <link rel="icon" href="data:," />
+    <title>{title === 'home' ? 'Fristad' : `${title} · Fristad`}</title>
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <a class="mark" href="/fristad/" aria-label="Fristad home">[F]</a>
+        <nav aria-label="Fristad">
+          {pages.map(([name, href], i) => (
+            <a href={href} aria-current={current === name ? 'page' : undefined}>
+              <span class="n">[{i + 1}]</span>{name}
+            </a>
+          ))}
+        </nav>
+        <div class="links">
+          <a href="https://github.com/HuntedRaven7/Fristad">github</a>
+          <a href="https://github.com/HuntedRaven7/Fristad/issues">issues</a>
+          <a href="https://github.com/HuntedRaven7/huntedraven7.github.io">site source</a>
+        </div>
+        <p class="theme">Tokyo Night</p>
+      </aside>
+      <main>
+        {ask && <p class="ask">{ask}</p>}
+        <slot />
+        <footer>
+          <span>© 2026 Edward · Fristad is pre-v1, built in the open</span>
+          <span><a href="/">edward.tarxz.zip</a> · <a href="https://github.com/HuntedRaven7/Fristad">github</a></span>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>

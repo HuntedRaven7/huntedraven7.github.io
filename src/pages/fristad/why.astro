@@ -1,0 +1,73 @@
+---
+import FristadLayout from '../../layouts/FristadLayout.astro';
+---
+
+<FristadLayout title="why" current="why" ask="Why does Fristad exist, and how is it different?">
+  <h1>Why this exists</h1>
+  <p>
+    A rolling release shouldn't be a coin flip. Everyone who runs Arch knows
+    the ritual: a routine update lands, something breaks, and the rest of the
+    day goes to fixing config instead of doing the work.
+  </p>
+  <p><em>“Eyes on work instead of the config that breaks every 5 seconds.”</em></p>
+  <p>
+    Fristad ships the same desktop two ways. <strong>Mutable</strong> is plain
+    Arch with pacman, for people who want to tinker. <strong>Bootc</strong> is
+    a versioned, signed image: updates arrive as a whole new deployment, and
+    if anything is wrong you pick the previous entry at boot and carry on.
+    Both come from the same sources, so switching is a rebase, not a migration.
+  </p>
+
+  <div class="compare">
+    <div class="panel bad">
+      <h3>classic mutable system</h3>
+      <ul>
+        <li>Patched in place, package by package</li>
+        <li>Half-updated states when something fails</li>
+        <li>Recovery is snapshots you set up yourself, or reinstalling</li>
+        <li>Every machine drifts into its own snowflake</li>
+      </ul>
+    </div>
+    <div class="panel good">
+      <h3>fristad bootc image</h3>
+      <ul>
+        <li>Whole deployments, swapped at reboot</li>
+        <li>Previous deployment kept; rollback at boot</li>
+        <li>Signed digests, green checks, a soak before stable</li>
+        <li>Same image on every machine, every time</li>
+      </ul>
+    </div>
+  </div>
+  <p>Same Arch underneath. A completely different failure model.</p>
+
+  <h2>Fristad and Omarchy</h2>
+  <p>
+    Fristad started as a hardfork of <a href="https://omarchy.org">Omarchy</a>
+    and owes it a real debt: the Hyprland desktop, the shell, and a lot of the
+    taste came from there. But Fristad is independent — <strong>not affiliated
+    with, endorsed by, or attached to DHH or the Omacom Foundation</strong> —
+    and it makes its own calls.
+  </p>
+  <div class="cols">
+    <div>
+      <h3>Done differently here</h3>
+      <ul>
+        <li>Dual track from day one, including gaming and server variants</li>
+        <li>No oma- apps, no plugin system — extras are bar toggles</li>
+        <li>No manual, no settings app: setup TUI, <code>ujust</code>, menu</li>
+        <li>Stock Arch Hyprland/Quickshell, adapted rather than patched</li>
+        <li>Own package factory (Gems) and freshness automation</li>
+      </ul>
+    </div>
+    <div>
+      <h3>How upstream fits in</h3>
+      <ul>
+        <li>Omarchy tracked weekly; good changes cherry-picked with credit</li>
+        <li>Anything against Fristad's direction stays out</li>
+        <li>Omarchy's name, logos, and wallpapers stay Omarchy's</li>
+        <li>Want DHH's vision as shipped? Omarchy is right there, and it's great</li>
+      </ul>
+    </div>
+  </div>
+  <p>Same roots, different project.</p>
+</FristadLayout>
