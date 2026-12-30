@@ -107,3 +107,33 @@ table{border-collapse:collapse}td,th{border:1px solid var(--line);padding:.3rem 
 .prose pre{background:var(--bg-alt);border:1px solid var(--line);padding:.8rem 1rem;overflow-x:auto}
 .prose table{margin:1rem 0}
 .prose th{color:var(--accent);font-weight:600}
+/* Why page: editorial two-column section with comparison card */
+.why{max-width:72rem;margin:0 auto;padding:3rem 1.5rem 3.5rem}
+.why__grid{display:grid;gap:2.5rem}
+@media (min-width:60rem){.why__grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:start}}
+.why__eyebrow{display:flex;align-items:center;gap:.6rem;text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;color:var(--dim);margin:0 0 1.2rem}
+.why__eyebrow::before{content:"";width:1.6rem;height:.2rem;background:var(--blue)}
+.why__headline{font-size:clamp(2rem,5vw,3.4rem);line-height:1.08;text-transform:uppercase;color:var(--fg-strong);margin:0 0 1.5rem}
+.why__headline span{color:var(--c-cyan)}
+.why__copy p,.why__diff p{margin:0 0 1rem;max-width:42rem}
+.why__tagline{color:var(--fg-strong);font-size:1.1rem;border-left:.25rem solid var(--accent);padding-left:1rem}
+.why__card{background:var(--bg-alt);border:2px solid var(--fg-strong);border-radius:.9rem;box-shadow:.55rem .55rem 0 var(--fg-strong);padding:1.4rem}
+.why__panel{border:1px solid var(--line);border-radius:.6rem;padding:1rem 1.2rem}
+.why__panel h2{margin:0 0 .7rem;font-size:.95rem;text-transform:uppercase;letter-spacing:.08em}
+.why__panel ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.why__panel li::before{margin-right:.6rem;font-weight:700}
+.why__panel--bad{background:color-mix(in srgb,var(--c-red) 9%,var(--bg-alt))}
+.why__panel--bad h2{color:var(--c-red)}
+.why__panel--bad li::before{content:"✕";color:var(--c-red)}
+.why__panel--good{background:color-mix(in srgb,var(--c-green) 10%,var(--bg-alt))}
+.why__panel--good h2{color:var(--c-green)}
+.why__panel--good li::before{content:"✓";color:var(--c-green)}
+.why__arrow{text-align:center;color:var(--dim);font-size:1.3rem;margin:.7rem 0}
+.why__caption{text-align:center;color:var(--dim);font-size:.85rem;margin:1rem 0 0}
+.why__diff{margin-top:4rem;border-top:1px solid var(--line);padding-top:2.5rem}
+.why__subhead{font-size:clamp(1.5rem,3.5vw,2.2rem);line-height:1.15;text-transform:uppercase;color:var(--fg-strong);margin:0 0 1.2rem}
+.why__cols{display:grid;gap:2rem;margin:1.5rem 0}
+@media (min-width:60rem){.why__cols{grid-template-columns:1fr 1fr}}
+.why__cols h3{color:var(--accent);margin:0 0 .6rem}
+.why__cols ul{margin:0;padding-left:1.1rem;display:grid;gap:.45rem}
+.why code{color:var(--base0D)}
