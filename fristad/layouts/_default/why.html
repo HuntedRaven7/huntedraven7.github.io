@@ -1,67 +1,59 @@
 {{ define "main" }}
 {{ partial "page-hero.html" . }}
-<section class="why">
-  <div class="why__grid">
-    <div class="why__copy">
-      <p class="why__eyebrow">Why this exists</p>
-      <h1 class="why__headline">A rolling release shouldn't be a <span>coin flip.</span></h1>
-      <p>Everyone who runs Arch knows the ritual: a routine update lands, and suddenly the graphics driver, the audio stack, or the one app your whole workflow hangs on is broken. The rest of the day goes to fixing config instead of doing the work the computer was for.</p>
-      <p class="why__tagline">&ldquo;{{ site.Params.tagline }}&rdquo;</p>
-      <p>Fristad ships the same desktop two ways. The <strong>mutable track</strong> is plain Arch with pacman, for people who want to tinker. The <strong>bootc track</strong> is a versioned, signed image: updates arrive as a whole new deployment next to the old one, you reboot into it, and if anything is wrong you pick the previous entry at boot and carry on. No half-updated in-between state, no reinstall as a recovery plan.</p>
-      <p>Both tracks are built from the same package lists and configs, so switching between them is a rebase, not a migration.</p>
-    </div>
-    <aside class="why__card" aria-label="Mutable system compared with the Fristad bootc image">
-      <div class="why__panel why__panel--bad">
-        <h2>Classic mutable system</h2>
-        <ul>
-          <li>Patched in place, package by package</li>
-          <li>Half-updated states when something fails</li>
-          <li>Recovery means snapshots you set up yourself, or reinstalling</li>
-          <li>Every machine drifts into its own snowflake</li>
-        </ul>
-      </div>
-      <p class="why__arrow" aria-hidden="true">&darr;</p>
-      <div class="why__panel why__panel--good">
-        <h2>Fristad bootc image</h2>
-        <ul>
-          <li>Whole deployments, swapped at reboot</li>
-          <li>Previous deployment kept, rollback at boot</li>
-          <li>Pinned, signed digests with a soak before stable</li>
-          <li>Same image on every machine, every time</li>
-        </ul>
-      </div>
-      <p class="why__caption">Same Arch underneath. A completely different failure model.</p>
-    </aside>
-  </div>
+<article class="page-content prose why">
+  <h2>A rolling release shouldn't be a coin flip.</h2>
+  <p>Everyone who runs Arch knows the ritual: a routine update lands, and suddenly the graphics driver, the audio stack, or the one app your whole workflow hangs on is broken. The rest of the day goes to fixing config instead of doing the work the computer was for.</p>
+  <blockquote><p>&ldquo;{{ site.Params.tagline }}&rdquo;</p></blockquote>
+  <p>Fristad ships the same desktop two ways. The <strong>mutable track</strong> is plain Arch with pacman, for people who want to tinker. The <strong>bootc track</strong> is a versioned, signed image: updates arrive as a whole new deployment next to the old one, you reboot into it, and if anything is wrong you pick the previous entry at boot and carry on. No half-updated in-between state, no reinstall as a recovery plan.</p>
+  <p>Both tracks are built from the same package lists and configs, so switching between them is a rebase, not a migration.</p>
 
-  <div class="why__diff">
-    <p class="why__eyebrow">Fristad and Omarchy</p>
-    <h2 class="why__subhead">A hardfork, on its own road.</h2>
-    <p>Fristad started as a hardfork of <a href="https://omarchy.org">Omarchy</a>, and it owes that project a real debt: the Hyprland desktop, the shell, and a lot of the taste came from there. But Fristad is an independent project. It is <strong>not affiliated with, endorsed by, or attached to DHH or the Omacom Foundation</strong>, and it makes its own calls about where to go next.</p>
-    <div class="why__cols">
-      <div>
-        <h3>What Fristad does differently</h3>
-        <ul>
-          <li>Dual track from day one: mutable Arch <em>and</em> bootc images, including gaming and server variants</li>
-          <li>No oma- apps and no plugin system &mdash; the useful extras are built into the bar as toggles instead</li>
-          <li>No manual and no settings app: a curl setup TUI, <code>ujust</code> recipes, and the menu</li>
-          <li>Stock Arch Hyprland/Quickshell, adapted to upstream rather than patched</li>
-          <li>Its own package factory (Gems) and freshness automation, so it never quietly falls behind</li>
-        </ul>
-      </div>
-      <div>
-        <h3>How upstream fits in</h3>
-        <ul>
-          <li>Omarchy is tracked weekly for drift, and good changes are cherry-picked with credit</li>
-          <li>Anything that conflicts with Fristad's direction stays out, however good it is</li>
-          <li>Omarchy's name, logos, and wallpapers stay Omarchy's &mdash; Fristad ships its own identity</li>
-          <li>If you want DHH's vision as he ships it, Omarchy is right there and it's great</li>
-        </ul>
-      </div>
+  <div class="why__compare" aria-label="Mutable system compared with the Fristad bootc image">
+    <div class="why__panel why__panel--bad">
+      <h3>Classic mutable system</h3>
+      <ul>
+        <li>Patched in place, package by package</li>
+        <li>Half-updated states when something fails</li>
+        <li>Recovery means snapshots you set up yourself, or reinstalling</li>
+        <li>Every machine drifts into its own snowflake</li>
+      </ul>
     </div>
-    <p>Same roots, different project. Fristad exists for people who like that desktop but want the update story, the scope, and the roadmap decided here.</p>
+    <div class="why__panel why__panel--good">
+      <h3>Fristad bootc image</h3>
+      <ul>
+        <li>Whole deployments, swapped at reboot</li>
+        <li>Previous deployment kept, rollback at boot</li>
+        <li>Pinned, signed digests with a soak before stable</li>
+        <li>Same image on every machine, every time</li>
+      </ul>
+    </div>
   </div>
-</section>
+  <p class="why__caption">Same Arch underneath. A completely different failure model.</p>
+
+  <h2>A hardfork, on its own road.</h2>
+  <p>Fristad started as a hardfork of <a href="https://omarchy.org">Omarchy</a>, and it owes that project a real debt: the Hyprland desktop, the shell, and a lot of the taste came from there. But Fristad is an independent project. It is <strong>not affiliated with, endorsed by, or attached to DHH or the Omacom Foundation</strong>, and it makes its own calls about where to go next.</p>
+  <div class="why__cols">
+    <div>
+      <h3>What Fristad does differently</h3>
+      <ul>
+        <li>Dual track from day one: mutable Arch <em>and</em> bootc images, including gaming and server variants</li>
+        <li>No oma- apps and no plugin system &mdash; the useful extras are built into the bar as toggles instead</li>
+        <li>No manual and no settings app: a curl setup TUI, <code>ujust</code> recipes, and the menu</li>
+        <li>Stock Arch Hyprland/Quickshell, adapted to upstream rather than patched</li>
+        <li>Its own package factory (Gems) and freshness automation, so it never quietly falls behind</li>
+      </ul>
+    </div>
+    <div>
+      <h3>How upstream fits in</h3>
+      <ul>
+        <li>Omarchy is tracked weekly for drift, and good changes are cherry-picked with credit</li>
+        <li>Anything that conflicts with Fristad's direction stays out, however good it is</li>
+        <li>Omarchy's name, logos, and wallpapers stay Omarchy's &mdash; Fristad ships its own identity</li>
+        <li>If you want DHH's vision as he ships it, Omarchy is right there and it's great</li>
+      </ul>
+    </div>
+  </div>
+  <p>Same roots, different project. Fristad exists for people who like that desktop but want the update story, the scope, and the roadmap decided here.</p>
+</article>
 {{ $hero := resources.Get "js/hero.js" | minify | fingerprint }}
 <script src="{{ $hero.RelPermalink }}" defer></script>
 {{ end }}

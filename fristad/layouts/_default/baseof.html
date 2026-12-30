@@ -6,7 +6,7 @@
 <title>{{ if .IsHome }}Fristad{{ else }}{{ .Title }} · Fristad{{ end }}</title>
 <meta name="description" content="{{ site.Params.tagline }}">
 <link rel="icon" href="{{ "img/logo.png" | relURL }}">
-<script>try{var t=localStorage.getItem("fristad-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var d=document.documentElement,t=localStorage.getItem("fristad-theme");if(t)d.dataset.theme=t;if(localStorage.getItem("fristad-side")==="hidden")d.classList.add("side-hidden")}catch(e){}</script>
 {{ $css := slice (resources.Get "css/themes.css") (resources.Get "css/main.css") | resources.Concat "css/site.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 </head>
@@ -16,15 +16,26 @@
 <div id="background-body" role="presentation" aria-hidden="true"></div>
 <div class="term">
   <div class="pane">
-    <nav class="side" aria-label="Sections">{{ partial "sidebar.html" . }}</nav>
+    <nav class="side" id="side" aria-label="Sections">{{ partial "sidebar.html" . }}</nav>
     <main class="page__body" id="main">{{ block "main" . }}{{ end }}</main>
   </div>
+</div>
+<button type="button" class="side-tab" id="side-tab" aria-label="Show sidebar" aria-controls="side" title="Show sidebar">&#x203A;</button>
+<div class="theme-pill js-only" role="group" aria-label="Color theme">
+  <span class="theme-pill__dot" aria-hidden="true"></span>
+  <select class="theme-pick" id="theme-pick" aria-label="Color theme">{{ range hugo.Data.themes.theme }}<option value="{{ .id }}">{{ .name }}</option>{{ end }}</select>
 </div>
 <script>
 (function(){var s=document.getElementById("theme-pick");if(!s)return;var h=document.documentElement;
 s.value=h.dataset.theme||"tokyo-night";
 s.addEventListener("change",function(){h.dataset.theme=s.value;try{localStorage.setItem("fristad-theme",s.value)}catch(e){}
 window.dispatchEvent(new Event("fristad-theme"))});})();
+(function(){var h=document.documentElement,hide=document.getElementById("side-hide"),tab=document.getElementById("side-tab");if(!hide||!tab)return;
+function set(hidden){h.classList.toggle("side-hidden",hidden);hide.setAttribute("aria-expanded",!hidden);tab.setAttribute("aria-expanded",!hidden);
+try{localStorage.setItem("fristad-side",hidden?"hidden":"shown")}catch(e){}}
+hide.addEventListener("click",function(){set(true);tab.focus()});
+tab.addEventListener("click",function(){set(false);hide.focus()});
+set(h.classList.contains("side-hidden"));})();
 </script>
 </body>
 </html>

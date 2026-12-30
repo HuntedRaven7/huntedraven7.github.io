@@ -1,12 +1,12 @@
 {{ $cur := . }}
+<div class="side__top">
+  <a class="side__logo" href="{{ "/" | relURL }}" aria-label="Fristad home"><img src="{{ "img/logo.png" | relURL }}" alt=""></a>
+  <button type="button" class="side__hide" id="side-hide" aria-label="Hide sidebar" aria-controls="side" title="Hide sidebar">&#x2039;&#x2039;</button>
+</div>
 <ul class="side__list">
   {{ range $i, $e := site.Menus.main }}
   {{ $on := or ($cur.IsMenuCurrent "main" $e) ($cur.HasMenuCurrent "main" $e) }}
-  <li><a class="item{{ if $on }} active{{ end }}" href="{{ $e.URL }}" {{ if $on }}aria-current="page"{{ end }} style="--c:var(--c-{{ $e.Params.color | default "accent" }})">
-    <span class="item__row"><span class="badge" aria-hidden="true">{{ $e.Params.code }}</span><span class="item__name">{{ $e.Name }}</span></span>
-    <span class="item__desc">{{ $e.Params.desc }}</span>
-    <span class="item__meta"><span aria-hidden="true">▭</span> ~/fristad{{ if ne $e.Name "home" }}/{{ $e.Name }}{{ end }}</span>
-  </a></li>
+  <li><a class="item{{ if $on }} active{{ end }}" href="{{ $e.URL }}" {{ if $on }}aria-current="page"{{ end }} title="{{ $e.Params.desc }}"><span class="item__n" aria-hidden="true">[{{ add $i 1 }}]</span><span class="item__name"> {{ $e.Name }}</span></a></li>
   {{ end }}
 </ul>
 <div class="side__foot">
@@ -14,9 +14,5 @@
   <ul class="side__links">
     {{ range site.Params.links }}<li><a href="{{ .url }}" rel="me">{{ .name }}</a></li>{{ end }}
   </ul>
-  <div class="side__section side__theme"><span>Theme</span>
-    <noscript><span>tokyo-night</span></noscript>
-    <select class="theme-pick js-only" id="theme-pick" aria-label="Color theme">{{ range hugo.Data.themes.theme }}<option value="{{ .id }}">{{ .name }}</option>{{ end }}</select>
-  </div>
   <div class="side__status"><span>edward.tarxz.zip</span></div>
 </div>
