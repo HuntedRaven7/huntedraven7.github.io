@@ -13,9 +13,17 @@ disableKinds = ["taxonomy", "term", "RSS"]
     color = "accent"
     desc = "The hero and install command"
 [[menu.main]]
+  name = "why"
+  pageRef = "/why"
+  weight = 2
+  [menu.main.params]
+    code = "WY"
+    color = "cyan"
+    desc = "Why Fristad exists, and how it differs"
+[[menu.main]]
   name = "setup"
   pageRef = "/setup"
-  weight = 2
+  weight = 3
   [menu.main.params]
     code = "ST"
     color = "blue"
@@ -23,7 +31,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 [[menu.main]]
   name = "images"
   pageRef = "/images"
-  weight = 3
+  weight = 4
   [menu.main.params]
     code = "IM"
     color = "green"
@@ -31,7 +39,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 [[menu.main]]
   name = "status"
   pageRef = "/status"
-  weight = 4
+  weight = 5
   [menu.main.params]
     code = "SS"
     color = "cyan"
@@ -39,7 +47,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 [[menu.main]]
   name = "changelog"
   pageRef = "/changelog"
-  weight = 5
+  weight = 6
   [menu.main.params]
     code = "CL"
     color = "red"
@@ -47,7 +55,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 [[menu.main]]
   name = "faq"
   pageRef = "/faq"
-  weight = 6
+  weight = 7
   [menu.main.params]
     code = "FQ"
     color = "link"
