@@ -13,3 +13,7 @@ pnpm-debug.log*
 # astro
 .astro/
 .DS_Store
+# hugo (fristad)
+fristad/public/
+fristad/resources/
+fristad/.hugo_build.lock

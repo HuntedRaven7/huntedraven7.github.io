@@ -1,0 +1,27 @@
+[[theme]]
+id = "tokyo-night"
+name = "Tokyo Night"
+
+[[theme]]
+id = "catppuccin"
+name = "Catppuccin Mocha"
+
+[[theme]]
+id = "rose-pine"
+name = "Rosé Pine"
+
+[[theme]]
+id = "gruvbox"
+name = "Gruvbox Dark"
+
+[[theme]]
+id = "nord"
+name = "Nord"
+
+[[theme]]
+id = "everforest"
+name = "Everforest"
+
+[[theme]]
+id = "kanagawa"
+name = "Kanagawa"

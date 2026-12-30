@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ if .IsHome }}Fristad{{ else }}{{ .Title }} · Fristad{{ end }}</title>
+<meta name="description" content="{{ site.Params.tagline }}">
+<link rel="icon" href="{{ "img/logo.png" | relURL }}">
+<script>try{var t=localStorage.getItem("fristad-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+{{ $css := slice (resources.Get "css/themes.css") (resources.Get "css/main.css") | resources.Concat "css/site.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+</head>
+<body>
+<script>document.documentElement.classList.add("js")</script>
+<a class="skip" href="#main">Skip to content</a>
+<div id="background-body" role="presentation" aria-hidden="true"></div>
+<div class="term">
+  <div class="pane">
+    <nav class="side" aria-label="Sections">{{ partial "sidebar.html" . }}</nav>
+    <main class="page__body" id="main">{{ block "main" . }}{{ end }}</main>
+  </div>
+</div>
+<script>
+(function(){var s=document.getElementById("theme-pick");if(!s)return;var h=document.documentElement;
+s.value=h.dataset.theme||"tokyo-night";
+s.addEventListener("change",function(){h.dataset.theme=s.value;try{localStorage.setItem("fristad-theme",s.value)}catch(e){}
+window.dispatchEvent(new Event("fristad-theme"))});})();
+</script>
+</body>
+</html>

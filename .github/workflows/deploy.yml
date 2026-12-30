@@ -40,6 +40,12 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      # Fristad site (Hugo) is served under /fristad, stitched into Astro's output
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.173.2'
+      - name: Build Fristad site
+        run: hugo --source fristad --destination ../dist/fristad --minify
       - uses: actions/upload-pages-artifact@v4
         with:
           path: ./dist

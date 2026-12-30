@@ -1,0 +1,30 @@
+{{ define "main" }}
+<section class="hero">
+  <h1 class="sr-only">Fristad</h1>
+  <img class="logo" data-quiet src="{{ "img/logo.png" | relURL }}" alt="">
+  <div class="wordmark-slot" data-wordmark>
+    <pre class="wordmark" aria-hidden="true">{{ partial "wordmark.txt" . }}</pre>
+  </div>
+  <p class="tagline" data-quiet>{{ site.Params.tagline }}<span class="cursor" aria-hidden="true"></span></p>
+  <div class="cmds" data-quiet>
+    {{ range $i, $c := site.Params.commands }}
+    {{ if $i }}<p class="cmds__or">or…</p>{{ end }}
+    <div class="cmd">
+      <span class="cmd__label">{{ $c.label }}</span>
+      <span class="prompt" aria-hidden="true">$</span> <code>{{ $c.cmd }}</code>
+      <button type="button" class="js-only copy" aria-label="Copy {{ $c.label }} command">copy</button>
+    </div>
+    {{ end }}
+  </div>
+</section>
+{{ $hero := resources.Get "js/hero.js" | minify | fingerprint }}
+<script src="{{ $hero.RelPermalink }}" defer></script>
+<script>
+document.querySelectorAll('.cmd .copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    navigator.clipboard.writeText(b.parentNode.querySelector('code').textContent);
+    b.textContent = 'copied'; setTimeout(function () { b.textContent = 'copy'; }, 1500);
+  });
+});
+</script>
+{{ end }}
