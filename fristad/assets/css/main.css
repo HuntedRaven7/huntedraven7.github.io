@@ -60,7 +60,7 @@ table{border-collapse:collapse}td,th{border:1px solid var(--line);padding:.3rem 
 @media print{.hero__canvas{display:none}body{background:#fff;color:#000}.side,.skip,#background-body{display:none}.term{border:0}}
 
 /* content padding inside panes (hero fills its pane edge to edge) */
-.page__body:has(>.hero:not(.hero--page)){overflow:hidden}
+/* home hero fills first screen; content below scrolls */
 .theme-pick{font:inherit;font-size:inherit;background:transparent;color:var(--fg);text-align:right;border:0;cursor:pointer;padding:0 .2rem}
 .theme-pick option{background:var(--bg-alt);color:var(--fg)}
 .theme-pick:focus-visible{outline:2px solid var(--accent)}
@@ -137,3 +137,14 @@ table{border-collapse:collapse}td,th{border:1px solid var(--line);padding:.3rem 
 .why__cols h3{color:var(--accent);margin:0 0 .6rem}
 .why__cols ul{margin:0;padding-left:1.1rem;display:grid;gap:.45rem}
 .why code{color:var(--base0D)}
+
+.prose blockquote{margin:1.2rem 0;padding:.8rem 1.1rem;border-left:.25rem solid var(--accent);background:var(--bg-alt);color:var(--fg-strong)}
+.prose blockquote p{margin:0}
+.prose ul,.prose ol{display:grid;gap:.45rem;margin:0 0 1rem;padding-left:1.3rem}
+.prose li::marker{color:var(--accent)}
+.prose h3{color:var(--accent);margin:1.6rem 0 .5rem;text-transform:uppercase;letter-spacing:.06em}
+.prose table{width:100%;font-size:.92rem}
+.prose td,.prose th{padding:.5rem .8rem}
+.prose tr:nth-child(even) td{background:var(--bg-alt)}
+.prose a{text-decoration-color:var(--accent);text-underline-offset:.2em}
+.home-content{border-top:1px solid var(--line)}

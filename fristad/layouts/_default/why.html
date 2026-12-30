@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{ partial "page-hero.html" . }}
 <section class="why">
   <div class="why__grid">
     <div class="why__copy">
@@ -61,4 +62,6 @@
     <p>Same roots, different project. Fristad exists for people who like that desktop but want the update story, the scope, and the roadmap decided here.</p>
   </div>
 </section>
+{{ $hero := resources.Get "js/hero.js" | minify | fingerprint }}
+<script src="{{ $hero.RelPermalink }}" defer></script>
 {{ end }}

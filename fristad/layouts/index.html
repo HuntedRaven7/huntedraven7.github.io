@@ -17,6 +17,7 @@
     {{ end }}
   </div>
 </section>
+<article class="page-content prose home-content">{{ .Content }}</article>
 {{ $hero := resources.Get "js/hero.js" | minify | fingerprint }}
 <script src="{{ $hero.RelPermalink }}" defer></script>
 <script>
