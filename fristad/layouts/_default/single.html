@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="hero hero--page">
+  <div class="wordmark-slot" data-wordmark="{{ .Title }}" style="--cols:{{ sub (mul (len .Title) 6) 1 }}">
+    <h1 class="wordmark wordmark--text">{{ .Title }}</h1>
+  </div>
+  {{ with .Params.ask }}<p class="tagline" data-quiet>{{ . }}<span class="cursor" aria-hidden="true"></span></p>{{ end }}
+</section>
+<article class="page-content prose">{{ .Content }}</article>
+{{ $hero := resources.Get "js/hero.js" | minify | fingerprint }}
+<script src="{{ $hero.RelPermalink }}" defer></script>
+{{ end }}

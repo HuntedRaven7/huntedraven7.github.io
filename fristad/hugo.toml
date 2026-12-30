@@ -1,0 +1,72 @@
+baseURL = "https://edward.tarxz.zip/fristad/"
+title = "Fristad"
+locale = "en"
+disableKinds = ["taxonomy", "term", "RSS"]
+[params]
+  tagline = "Eyes on work instead of the config that breaks every 5 seconds"
+[[menu.main]]
+  name = "home"
+  pageRef = "/"
+  weight = 1
+  [menu.main.params]
+    code = "HM"
+    color = "accent"
+    desc = "The hero and install command"
+[[menu.main]]
+  name = "setup"
+  pageRef = "/setup"
+  weight = 2
+  [menu.main.params]
+    code = "ST"
+    color = "blue"
+    desc = "archinstall, curl one-liner, bootc rebase"
+[[menu.main]]
+  name = "images"
+  pageRef = "/images"
+  weight = 3
+  [menu.main.params]
+    code = "IM"
+    color = "green"
+    desc = "Variants and channels"
+[[menu.main]]
+  name = "status"
+  pageRef = "/status"
+  weight = 4
+  [menu.main.params]
+    code = "SS"
+    color = "cyan"
+    desc = "Build health and mirrors"
+[[menu.main]]
+  name = "changelog"
+  pageRef = "/changelog"
+  weight = 5
+  [menu.main.params]
+    code = "CL"
+    color = "red"
+    desc = "Pulled from Fristad releases"
+[[menu.main]]
+  name = "faq"
+  pageRef = "/faq"
+  weight = 6
+  [menu.main.params]
+    code = "FQ"
+    color = "link"
+    desc = "Questions and answers"
+
+[[params.links]]
+  name = "github"
+  url = "https://github.com/HuntedRaven7/Fristad"
+[[params.links]]
+  name = "issues"
+  url = "https://github.com/HuntedRaven7/Fristad/issues"
+[[params.links]]
+  name = "site source"
+  url = "https://github.com/HuntedRaven7/huntedraven7.github.io"
+
+# Commands shown in the hero, each with a copy button
+[[params.commands]]
+  label = "fresh install"
+  cmd = "curl -fsSL https://edward.tarxz.zip/fristad/install | bash"
+[[params.commands]]
+  label = "already on bootc"
+  cmd = "bootc switch ghcr.io/huntedraven7/fristad:stable"
